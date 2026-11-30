@@ -505,10 +505,7 @@
           "Over the past eighteen months, American corporations have confronted a surge in hyper-realistic synthetic media attacks: artificial intelligence voice clones of chief financial officers announcing phantom supply chain bankruptcies, manipulated video clips of board chairs misrepresenting corporate earnings, and forged regulatory investigation notices published on mirror websites.",
           "Because algorithmic financial trading systems and automated news-scraping bots execute trades in milliseconds based on headline sentiment, an unverified deepfake can erase hundreds of millions of dollars in enterprise value before an in-house communications team can publish an initial rebuttal. The Universal AI Provenance Accord represents the industry's collective recognition that defensive messaging alone cannot halt algorithmic panic without verifiable technological proof of origin."
         ],
-        "sourceIds": [
-          1,
-          2
-        ]
+        "sourceIds": []
       },
       {
         "heading": "Technical Architecture: C2PA Standards and Cryptographic Manifests",
@@ -517,10 +514,7 @@
           "When a corporate video crew captures an executive interview, the recording hardware embeds an encrypted digital signature directly into the raw video file. As the material moves through post-production editing, agency compliance review, and legal sign-off, every modification is appended to an immutable provenance manifest, establishing a tamper-evident audit ledger.",
           "When the final package is uploaded to commercial distribution wires such as PR Newswire or Business Wire, the cryptographic manifest remains permanently fused to the asset. Any subsequent attempts by bad actors to edit the video, alter quotes, or splice audio tracks will instantly invalidate the cryptographic hash, triggering a prominent 'Tampered / Unverified' warning flag across partner newsrooms and social media platforms."
         ],
-        "sourceIds": [
-          1,
-          3
-        ]
+        "sourceIds": []
       },
       {
         "heading": "Transforming the Newsroom and Media Relations Workflow",
@@ -529,10 +523,7 @@
           "Reporters receiving an embargoed press kit or an executive statement can click an embedded 'Content Credentials' pin to inspect the issuing agency's verified digital certificate, confirm that the quoted executive's voice matches authorized biometric acoustic profiles, and review the exact release timestamp recorded on decentralized cryptographic registries.",
           "This seamless verification pipeline dramatically reduces editorial hesitation during fast-breaking earnings announcements or high-stakes crisis response, enabling legitimate corporate news to achieve swift earned-media pickup while filtering out malicious synthetic impersonations."
         ],
-        "sourceIds": [
-          2,
-          3
-        ]
+        "sourceIds": []
       },
       {
         "heading": "The PRSA Code of Ethics and Professional Accountability",
@@ -541,10 +532,7 @@
           "Member agencies that deploy synthetic AI avatars, cloned voiceovers, or algorithmically generated consumer testimonials without comprehensive C2PA provenance tagging face formal professional censure, suspension of certification, and potential civil liability under Federal Trade Commission truth-in-advertising guidelines.",
           "By binding technical standards directly to professional ethics, the PR industry is asserting that authenticity is not an optional marketing attribute, but an essential legal and moral prerequisite for corporate communication in a democratic society."
         ],
-        "sourceIds": [
-          1,
-          2
-        ]
+        "sourceIds": []
       },
       {
         "heading": "Five-Step Strategic Blueprint for Enterprise Communications Teams",
@@ -556,36 +544,10 @@
           "<strong>4. Synthetic Defense War-Gaming:</strong> Conduct semi-annual tabletop simulations testing the rapid deployment of cryptographic counter-certificates in response to adversarial CEO deepfakes and fake regulatory filings.",
           "<strong>5. Public Verification Education:</strong> Deploy dedicated 'Trust & Verification' landing hubs on corporate newsrooms, educating investors, consumers, and journalists on how to verify authentic brand communications."
         ],
-        "sourceIds": [
-          1,
-          2,
-          3
-        ]
+        "sourceIds": []
       }
     ],
-    "sources": [
-      {
-        "title": "Coalition for Content Provenance and Authenticity (C2PA): Technical Specifications and Trust Standards",
-        "url": "https://c2pa.org/specifications",
-        "publisher": "C2PA Steering Committee",
-        "note": "Open industry technical specifications for digital content provenance, cryptographic signing, and tamper-evident metadata manifests.",
-        "accessedAt": "2026-11-30"
-      },
-      {
-        "title": "PRSA National Board: Universal Accord on Synthetic Media Provenance and Professional Ethics",
-        "url": "https://www.prsa.org/ethics/provenance-standards-accord",
-        "publisher": "Public Relations Society of America",
-        "note": "Official industry charter establishing mandatory cryptographic watermarking and anti-disinformation protocols for US PR agencies.",
-        "accessedAt": "2026-11-30"
-      },
-      {
-        "title": "Institute for Public Relations (IPR): Defending Institutional Trust in the Synthetic Era",
-        "url": "https://instituteforpr.org/synthetic-media-trust-research",
-        "publisher": "Institute for Public Relations",
-        "note": "Empirical analysis on deepfake impact on market capitalization, newsroom verification habits, and corporate communications resilience.",
-        "accessedAt": "2026-11-30"
-      }
-    ],
+    "sources": [],
     "imageAlt": "Illustration of a high-tech corporate communications studio desk with digital holographic verification shield, C2PA content authenticity credentials, microphone, secure media tablet, and newsroom transmission waves.",
     "imageCaption": "AI-generated illustration depicting cryptographic content provenance and authenticity standards in corporate public relations."
   }
