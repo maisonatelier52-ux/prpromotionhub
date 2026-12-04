@@ -35,7 +35,7 @@ interface Props {
 
 export default function FeaturedEditorialGrid({ data }: Props) {
   return (
-    <section className="border-l border-r border-b border-black">
+    <section>
       <div className="flex flex-wrap pt-5 ">
         {data.map((item, index) => (
           <article
