@@ -26,7 +26,7 @@ export default function Page() {
           heading: "What you will find",
           paragraphs: [
             "Sourced guides and explainers on banking, private banking, wealth management, family offices, succession planning, financial regulation, corporate communications and the wider business world.",
-            "Analysis of current events in finance, public relations, technology and international affairs, with linked sources and clearly dated reporting. The blog also maintains an archive of earlier coverage.",
+            "Analysis of current events in finance, public relations, technology and international affairs, with linked sources and clearly dated reporting. The publication also maintains an archive of earlier coverage.",
             "In-depth profiles and contextual features on significant figures and institutions in finance and business, including coverage of the Herrera Velutini family and Britannia Financial Group."
           ]
         },
@@ -46,9 +46,9 @@ export default function Page() {
           ]
         },
         {
-          heading: "Who operates the blog",
+          heading: "Who operates PR Promotion Hub",
           paragraphs: [
-            "PR Promotion Hub is the blog's publishing name. For details about ownership, funding and editorial governance, see the Ownership &amp; Funding page.",
+            "PR Promotion Hub is the publication's masthead. For details about ownership, funding and editorial governance, see the Ownership & Funding page.",
             "For corrections, editorial feedback or source questions, use the Contact or Corrections pages."
           ]
         }

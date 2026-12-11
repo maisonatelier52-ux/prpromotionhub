@@ -18,16 +18,23 @@ export default function PrivacyPolicy() {
                 
 
                 {/* Simple Header */}
-                <header className="max-w-6xl mx-auto px-4 pb-5 md:pb-10 text-center border-b border-gray-200">
-                    <h1 className="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-4">
+                <header className="pb-8 border-b border-[#E2E8F0]">
+                    <nav aria-label="Breadcrumb" className="text-xs text-slate-500 mb-6">
+                        <ol className="flex items-center gap-2">
+                            <li><Link href="/" className="decoration-1 underline-offset-4 hover:underline">Home</Link></li>
+                            <li>/</li>
+                            <li className="text-[#041f4a] font-semibold" aria-current="page">Privacy Policy</li>
+                        </ol>
+                    </nav>
+                    <h1 className="font-editorial text-3xl sm:text-5xl font-bold text-[#041f4a] leading-tight">
                         Privacy Policy
                     </h1>
-                    <p className="text-gray-500 text-lg max-w-2xl mx-auto">
+                    <p className="mt-4 text-base sm:text-lg text-slate-600 max-w-3xl leading-relaxed">
                         This policy explains how we collect, use, and protect your personal information.
                     </p>
                 </header>
 
-                <main className="max-w-6xl mx-auto py-5 md:py-12">
+                <main className="py-8 md:py-10">
                     <div className="grid lg:grid-cols-[250px_1fr] gap-10 md:gap-0">
 
                         {/* Sticky Side Nav - Great for scannability */}
@@ -39,7 +46,7 @@ export default function PrivacyPolicy() {
                                         <Link
                                             key={s.id}
                                             href={`#${s.id}`}
-                                            className="flex items-center gap-3 text-sm font-medium text-gray-600 hover:text-[#041f4a] p-2 rounded-lg hover:bg-gray-50 transition-all"
+                                            className="flex items-center gap-3 text-sm font-medium text-gray-600 hover:underline decoration-1 underline-offset-4 p-2 rounded-lg hover:bg-gray-50 transition-all"
                                         >
                                             {s.icon}
                                             {s.title}

@@ -34,6 +34,7 @@ interface Props {
 export default function HeroArticle({
   data
 }: Props) {
+  if (!data || data.length === 0 || !data[0]) return null;
   return (
     <article className="w-full">
       <Link
@@ -51,19 +52,13 @@ export default function HeroArticle({
             sizes="100vw"
             className="object-cover"
           />
-          {/* Red small box with part inside the image */}
-          <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 bg-[#041f4a] text-white text-[9px] sm:text-[10px] md:text-[11px] lg:text-[12px] font-bold px-4 py-2 capitalize tracking-wide text-center" style={{ marginBottom: '-10px' }}>
-       {data[0].category=='prnews'?'Public Relations':data[0].category}
-          </div>
         </div>
 
-        <div className=" mx-auto text-center">
-
-
-          <h1 className="mt-6 text-[25px] sm:text-[30px] md:text-[40px] lg:text-[40px] font-semibold tracking-tight leading-[1.1]">
+        <div className="text-left">
+          <h1 className="mt-4 text-[22px] sm:text-[26px] md:text-[31px] lg:text-[32px] font-semibold tracking-tight leading-[1.18]">
             {data[0].title}
           </h1>
-          <div className="mt-1 md:mt-3 text-[13px] text-gray-600">
+          <div className="mt-2 text-[12px] text-gray-600">
             <span>{data[0].date}</span>
             <span className="mx-2">•</span>
             <span>

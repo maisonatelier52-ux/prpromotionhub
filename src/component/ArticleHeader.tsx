@@ -24,11 +24,11 @@ export default function ArticleHeader({ article }: { article: Article }) {
         <nav aria-label="Breadcrumb" className="mb-3 text-xs text-slate-500">
           <ol className="flex items-center flex-wrap gap-1 sm:gap-1.5">
             <li>
-              <Link href="/" className="hover:text-[#041f4a] transition-colors">Home</Link>
+              <Link href="/" className="hover:underline decoration-1 underline-offset-4 transition-colors">Home</Link>
             </li>
             <li className="text-slate-300">/</li>
             <li>
-              <Link href={`/${article.category}`} className="hover:text-[#041f4a] capitalize transition-colors">{category}</Link>
+              <Link href={`/${article.category}`} className="hover:underline decoration-1 underline-offset-4 capitalize transition-colors">{category}</Link>
             </li>
             <li className="text-slate-300">/</li>
             <li className="text-slate-800 font-medium truncate max-w-[220px] sm:max-w-xs md:max-w-md" aria-current="page">
@@ -63,7 +63,7 @@ export default function ArticleHeader({ article }: { article: Article }) {
         {/* Publication Meta — Modern US News Hairline Rule Strip */}
         <div className="border-y border-slate-200/90 py-2.5 flex items-center text-xs text-slate-500 font-sans">
           <div className="flex items-center gap-2">
-            <span className="font-semibold text-[#041f4a]">By Editorial Team</span>
+            <span className="font-semibold text-[#041f4a]">By {article.author?.name || "Editorial Team"}</span>
             <span className="text-slate-300">·</span>
             <span>
               Published <time dateTime={toISODate(article.date)} className="font-medium text-slate-800">{dateLabel(article.date)}</time>
@@ -82,11 +82,11 @@ export default function ArticleHeader({ article }: { article: Article }) {
       <nav aria-label="Breadcrumb" className="mb-3 text-xs text-slate-500">
         <ol className="flex items-center flex-wrap gap-1 sm:gap-1.5">
           <li>
-            <Link href="/" className="hover:text-[#041f4a] transition-colors">Home</Link>
+            <Link href="/" className="hover:underline decoration-1 underline-offset-4 transition-colors">Home</Link>
           </li>
           <li className="text-slate-300">/</li>
           <li>
-            <Link href={`/${article.category}`} className="hover:text-[#041f4a] capitalize transition-colors">{category}</Link>
+            <Link href={`/${article.category}`} className="hover:underline decoration-1 underline-offset-4 capitalize transition-colors">{category}</Link>
           </li>
           <li className="text-slate-300">/</li>
           <li className="text-slate-800 font-medium truncate max-w-[220px] sm:max-w-xs md:max-w-md" aria-current="page">
@@ -95,11 +95,11 @@ export default function ArticleHeader({ article }: { article: Article }) {
         </ol>
       </nav>
 
-      {/* Category Pill */}
-      <div className="flex flex-wrap items-center gap-2.5 mb-3 text-xs sm:text-sm">
+      {/* Category Kicker */}
+      <div className="mb-2">
         <Link
           href={`/${article.category}`}
-          className="bg-[#041f4a] hover:bg-blue-900 transition-colors capitalize text-white font-semibold px-2.5 py-0.5 rounded-sm shadow-xs"
+          className="inline-block text-[11px] sm:text-xs font-bold uppercase tracking-[0.14em] text-[#041f4a] hover:underline decoration-1 underline-offset-4"
         >
           {category}
         </Link>
@@ -121,7 +121,7 @@ export default function ArticleHeader({ article }: { article: Article }) {
 
       {/* Author & Publication Meta */}
       <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] sm:text-xs text-slate-500 pt-0.5 pb-1">
-        <span className="font-semibold text-[#041f4a]">By Editorial Team</span>
+        <span className="font-semibold text-[#041f4a]">By {article.author?.name || "Editorial Team"}</span>
         <span className="text-slate-300">·</span>
         <p>
           Published <time dateTime={toISODate(article.date)}>{dateLabel(article.date)}</time>

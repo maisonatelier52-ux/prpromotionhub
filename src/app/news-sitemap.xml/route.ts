@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { allArticles } from "@/utils/newsData";
 import { articleUrl } from "@/utils/seo";
 import { BRAND_NAME } from "@/utils/siteConfig";
-import { parseDate } from "@/utils/newsUtils";
+import { parseDate, toISODate } from "@/utils/newsUtils";
 
 export const dynamic = "force-static";
 
@@ -17,7 +17,7 @@ export async function GET() {
 
   const xmlItems = recentArticles.map((article) => {
     const loc = articleUrl(article);
-    const pubDate = article.updatedAt || new Date(article.date).toISOString().slice(0, 10);
+    const pubDate = toISODate(article.updatedAt || article.date);
     const titleClean = (article.title || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
     return `  <url>

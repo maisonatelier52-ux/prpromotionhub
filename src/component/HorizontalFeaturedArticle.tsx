@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { getCategoryLabel } from "@/utils/siteConfig";
 
 interface Author {
   name: string;
@@ -90,13 +91,15 @@ export default function HorizontalFeaturedArticle({ data }: Props) {
 
           {/* Content */}
           <div>
-            <span className="bg-[#041f4a] capitalize text-white text-xs font-bold px-8 py-1 mb-2 w-fit hidden md:inline-block">
-              {data.category}
+            <span className="text-[11px] font-bold uppercase tracking-widest text-[#041f4a] mb-1.5 hidden md:inline-block">
+              {getCategoryLabel(data.category)}
             </span>
-            <h3 className="text-[24px] font-semibold tracking-tight leading-[1.1]">
+            <h3 className="text-[18px] font-semibold tracking-tight leading-[1.2]">
               {data.title}
             </h3>
-            <p className=" line-clamp-2">{data.shortdescription}</p>
+            <p className="mt-1.5 text-[13px] text-[#666666] leading-snug line-clamp-4">
+              {data.description || data.shortdescription}
+            </p>
             <div className="mt-2 text-[12px] text-gray-600">
               <div>{data.date}</div>
               <div className="mt-1">

@@ -50,7 +50,7 @@ export default function MobileHeader() {
             <Link
               key={item.link}
               href={item.link}
-              className="hover:text-[#102b4a] transition-colors"
+              className="hover:underline decoration-1 underline-offset-4 transition-colors"
             >
               {item.label}
             </Link>

@@ -40,6 +40,7 @@ const LOAD_MORE_COUNT = 6;
 
 export default function LatestNewsWithStickyPromo({ data, sidebarArticles }: Props) {
   const [visibleCount, setVisibleCount] = useState(INITIAL_COUNT);
+  if ((!data || data.length === 0) && (!sidebarArticles || sidebarArticles.length === 0)) return null;
 
   const showMore = () => {
     setVisibleCount((prev) => prev + LOAD_MORE_COUNT);
@@ -47,11 +48,11 @@ export default function LatestNewsWithStickyPromo({ data, sidebarArticles }: Pro
 
   return (
     <div className="w-full mb-8 mt-8">
-      <div className="flex flex-col lg:flex-row gap-8 md:gap-15">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
 
         {/* LEFT SECTION */}
-        <div className="relative w-full">
-          <CategorySectionHeader title="More posts" />
+        <div className="relative w-full lg:col-span-2">
+          <CategorySectionHeader title="More Industry Coverage" />
 
           <div className="mt-4">
             {data.slice(0, visibleCount).map((item, index) => (
@@ -70,7 +71,7 @@ export default function LatestNewsWithStickyPromo({ data, sidebarArticles }: Pro
               <button
                 onClick={showMore}
                 className="flex items-center cursor-pointer gap-2 text-gray-500 text-sm font-medium
-                 hover:text-[#041f4a] transition-colors"
+                 hover:underline decoration-1 underline-offset-4 transition-colors"
               >
                 Show More <span>→</span>
               </button>
@@ -96,7 +97,7 @@ export default function LatestNewsWithStickyPromo({ data, sidebarArticles }: Pro
         </div>
 
         {/* RIGHT SECTION */}
-        <div className="w-full lg:w-1/3">
+        <div className="w-full lg:col-span-1">
           <div className="sticky top-10">
             <ArticleCard data={sidebarArticles && sidebarArticles.length > 0 ? sidebarArticles : data.slice(0, 3)} title="More to read" />
           </div>

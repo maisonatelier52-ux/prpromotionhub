@@ -34,19 +34,17 @@ interface Props {
 
 
 export default function FeaturedEditorialGrid({ data }: Props) {
+  if (!data || data.length === 0) return null;
   return (
     <section>
-      <div className="flex flex-wrap pt-5 ">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 pt-5">
         {data.map((item, index) => (
           <article
             key={item.slug}
-            className="
-            relative flex p-2 
-            w-full md:w-1/2 lg:w-1/4
-          "
+            className="relative flex py-2"
           >
             <div className="flex gap-4 w-full">
-              <div className="relative w-18 h-16 sm:w-22 sm:h-20 md:w-24 md:h-26 lg:w-27 lg:h-35 shrink-0">
+              <div className="relative w-18 h-14 sm:w-22 sm:h-18 md:w-24 md:h-22 lg:w-27 lg:h-28 shrink-0">
                 <Link
                   href={`/${item.category}/${item.slug}`}
                   title={item.title}
@@ -59,16 +57,13 @@ export default function FeaturedEditorialGrid({ data }: Props) {
                     fill
                     sizes="(max-width: 640px) 72px, (max-width: 768px) 88px, (max-width: 1024px) 96px, 108px"
                     loading="lazy"
-                    className="object-cover"
+                    className="object-cover object-top"
                   />
                 </Link>
               </div>
               <div className="relative flex flex-col gap-2 overflow-hidden">
                 <span className="absolute top-3 right-0 text-[30px] md:text-[40px] lg:text-[60px] font-serif font-bold text-black opacity-[0.08] leading-none select-none ">
                   {String(index + 1).padStart(2, "0")}
-                </span>
-                <span className="bg-[#041f4a] text-white text-xs font-bold px-2 py-1 w-fit hidden md:inline-block capitalize">
-                  {item.category}
                 </span>
 
                 <h2 className="relative z-10 text-[14px] font-semibold leading-snug">

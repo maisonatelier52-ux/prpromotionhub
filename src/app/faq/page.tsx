@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
 import PolicyPage from "@/component/PolicyPage";
 export const metadata: Metadata = {
-  "title": "Questions about the blog",
-  "description": "How to read the posts, use their references and suggest corrections.",
+  "title": "Frequently Asked Questions",
+  "description": "How to read our reporting, verify cited sources, and submit editorial corrections.",
   "alternates": {
     "canonical": "/faq/"
   }
 };
-export default function Page() { return <PolicyPage title="Questions about the blog" intro="How to read the posts, use their references and suggest corrections." sections={[
+export default function Page() { return <PolicyPage title="Frequently Asked Questions" intro="How to read our reporting, verify cited sources, and submit editorial corrections." sections={[
   {
-    "heading": "What kind of blog is this?",
+    "heading": "What does PR Promotion Hub cover?",
     "paragraphs": [
-      "PR Promotion Hub publishes practical guides, explainers and sourced perspectives. Its topics include public relations, finance, technology, business, entertainment and public affairs."
+      "PR Promotion Hub publishes sourced reporting, research briefings, and executive analysis across public relations, finance, technology, leadership, research & guides, and profiles."
     ]
   },
   {

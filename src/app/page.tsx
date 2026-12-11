@@ -52,15 +52,15 @@ export default function Home() {
 
   const hotBarArticle = posts[0];
   const featuredEditorialArticles = posts.slice(1, 5);
-  const heroArticles = posts.slice(5, 17);
-  const editorialArticles = posts.slice(17, 21);
-  const perspectivesArticles = posts.slice(21, 24);
-  const travelArticles = posts.slice(24, 28);
-  const moreToExploreArticles = posts.slice(28, 31);
-  // Pick exactly 3 distinct non-repeating articles for "MORE TO READ" sidebar
-  const sidebarArticles = posts.slice(31, 34);
+  const heroArticles = posts.slice(5, 19);
+  const editorialArticles = posts.slice(19, 23);
+  const perspectivesArticles = posts.slice(23, 26);
+  const travelArticles = posts.slice(26, 30);
+  const moreToExploreArticles = posts.slice(30, 33);
+  // Pick 5 distinct non-repeating articles for "MORE TO READ" sidebar
+  const sidebarArticles = posts.slice(33, 38);
   // Feed receives the remaining non-repeating articles
-  const latestNewsArticles = posts.slice(34);
+  const latestNewsArticles = posts.slice(38);
 
   const schema = {
     "@context": "https://schema.org",
@@ -82,10 +82,19 @@ export default function Home() {
       <FeaturedEditorialGrid data={featuredEditorialArticles} />
       <HeroSection data={heroArticles} />
       <EditorialGrid data={editorialArticles} />
-      <div className="mx-auto mt-8"><CategorySectionHeader title="Perspectives" /><SecondSection data={perspectivesArticles} /></div>
+      {perspectivesArticles.length > 0 && (
+        <div className="mx-auto mt-8"><CategorySectionHeader title="Leadership & Strategy" /><SecondSection data={perspectivesArticles} /></div>
+      )}
       <TravelSectionWithSubscribe data={travelArticles} />
-      <div className="mx-auto mt-8"><CategorySectionHeader title="More to explore" /><SecondSection data={moreToExploreArticles} /></div>
+      {moreToExploreArticles.length > 0 && (
+        <div className="mx-auto mt-8"><CategorySectionHeader title="Global Finance & Markets" /><SecondSection data={moreToExploreArticles} /></div>
+      )}
       <LatestNewsWithStickyPromo data={latestNewsArticles} sidebarArticles={sidebarArticles} />
+      {posts.length === 0 && (
+        <div className="py-16 text-center text-slate-600">
+          <p className="text-lg font-medium">No articles published yet.</p>
+        </div>
+      )}
     </div>
   </main>;
 }

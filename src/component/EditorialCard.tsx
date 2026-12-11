@@ -32,11 +32,11 @@ export default function EditorialCard({
 
         {/* Text */}
         <div className="flex-1">
-          <h3 className="text-[18px] font-semibold leading-[1.2] tracking-tight hover:underline cursor-pointer">
+          <h3 className="text-[15px] font-semibold leading-snug tracking-tight hover:underline cursor-pointer">
             {title}
           </h3>
 
-          <div className="mt-2 text-[12px] text-gray-600">
+          <div className="mt-1.5 text-[12px] text-gray-600">
             <div>{date}</div>
             <div className="mt-1">
               By{" "}
@@ -69,7 +69,7 @@ export default function EditorialCard({
 > 
       <div className="hidden lg:block">
         {/* Image */}
-        <div className="relative w-full h-46 mb-3">
+        <div className="relative w-full h-60 mb-3 overflow-hidden">
           <Image
             src={image}
             alt={imageAlt ?? title}
@@ -77,17 +77,17 @@ export default function EditorialCard({
             fill
             sizes="(max-width: 1024px) 100vw, 33vw"
             loading="lazy"
-            className="object-cover"
+            className="object-cover object-top"
           />
         </div>
 
         {/* Title */}
-        <h3 className="text-[18px] font-semibold leading-[1.2] tracking-tight hover:underline cursor-pointer">
+        <h3 className="text-[15px] font-semibold leading-snug tracking-tight hover:underline cursor-pointer">
           {title}
         </h3>
 
         {/* Meta */}
-        <div className="mt-2 text-[12px] text-gray-600">
+        <div className="mt-1.5 text-[12px] text-gray-600">
           <div>{date}</div>
           <div className="mt-1">
             By{" "}

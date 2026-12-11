@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
 import PolicyPage from "@/component/PolicyPage";
 export const metadata: Metadata = {
-  "title": "Blog information",
-  "description": "Read the site’s methodology, blog standards and disclosure pages to understand this edition.",
+  "title": "Legal & Publication Information",
+  "description": "Read our editorial standards, source methodology, and corporate governance disclosures.",
   "alternates": {
     "canonical": "/legal/"
   }
 };
-export default function Page() { return <PolicyPage title="Blog information" intro="Read the site’s methodology, blog standards and disclosure pages to understand this edition." sections={[
+export default function Page() { return <PolicyPage title="Legal & Publication Information" intro="Read our editorial standards, source methodology, and corporate governance disclosures." sections={[
   {
     "heading": "Identity and ownership",
     "paragraphs": [
-      "PR Promotion Hub is the blog’s publishing name. This review did not verify an operating legal entity, corporate registration or ownership of every asset. The ownership and funding page explains which disclosures still require documentation."
+      "PR Promotion Hub is the publication’s operating imprint. This review did not verify an operating legal entity, corporate registration or ownership of every asset. The ownership and funding page explains which disclosures still require documentation."
     ]
   },
   {

@@ -93,14 +93,16 @@ export default function CategoryCard({ data }: Props) {
 
                     {/* Content */}
                     <div>
-                        <h2 className="text-[24px] font-semibold tracking-tight leading-[1.1]">
+                        <h2 className="text-[18px] font-semibold tracking-tight leading-[1.2]">
                             {data.title}
                         </h2>
-                        <p className="tracking-tight leading-[1.1] text-[14px] text-[#666] mt-1">{data.shortdescription}</p>
+                        <p className="mt-1.5 text-[13px] text-[#666666] leading-snug line-clamp-4">
+                            {data.description || data.shortdescription}
+                        </p>
 
-                        <div className="mt-2   text-[12px] text-gray-600">
+                        <div className="mt-2 text-[12px] text-gray-600">
                             <div>{data.date}</div>
-                            <div className="">
+                            <div className="mt-1">
                                 By{" "}
                                 <span className="text-[#041f4a] font-medium">
                                     {data.author.name}

@@ -37,7 +37,7 @@ export default function VerifiedSourcesPanel({ sources }: Props) {
         </div>
         <Link
           href="/source-methodology/"
-          className="text-xs text-slate-500 hover:text-[#041f4a] underline hidden sm:block"
+          className="text-xs text-slate-500 hover:underline decoration-1 underline-offset-4 underline hidden sm:block"
         >
           Our Sourcing Methodology &rarr;
         </Link>
@@ -54,7 +54,7 @@ export default function VerifiedSourcesPanel({ sources }: Props) {
               href={source.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-semibold text-[#041f4a] hover:text-[#2563eb] underline underline-offset-2 transition inline-flex items-center gap-1"
+              className="font-semibold text-[#041f4a] hover:underline decoration-1 underline-offset-4 underline underline-offset-2 transition inline-flex items-center gap-1"
             >
               <span>{source.title}</span>
               <ExternalLink className="w-3 h-3 text-slate-400 shrink-0" />
@@ -72,7 +72,7 @@ export default function VerifiedSourcesPanel({ sources }: Props) {
         <span>Factual inaccuracy or broken reference?</span>
         <Link
           href="/corrections/"
-          className="font-bold text-[#041f4a] hover:text-[#2563eb] underline"
+          className="font-bold text-[#041f4a] hover:underline decoration-1 underline-offset-4 underline"
         >
           Submit a correction &rarr;
         </Link>

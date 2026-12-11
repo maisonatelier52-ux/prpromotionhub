@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import PolicyPage from "@/component/PolicyPage";
 export const metadata: Metadata = {
   "title": "Sources and methodology",
-  "description": "How the blog’s posts use sources, distinguish interpretation and explain uncertainty.",
+  "description": "How PR Promotion Hub articles use primary sources, distinguish interpretation, and document uncertainty.",
   "alternates": {
     "canonical": "/source-methodology/"
   }
 };
-export default function Page() { return <PolicyPage title="Sources and methodology" intro="How the blog’s posts use sources, distinguish interpretation and explain uncertainty." sections={[
+export default function Page() { return <PolicyPage title="Sources and methodology" intro="How PR Promotion Hub articles use primary sources, distinguish interpretation, and document uncertainty." sections={[
   {
     "heading": "What this edition contains",
     "paragraphs": [

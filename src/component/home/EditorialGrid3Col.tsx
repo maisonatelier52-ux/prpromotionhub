@@ -25,7 +25,7 @@ export default function EditorialGrid3Col({ articles }: Props) {
         </div>
         <Link
           href="/public-relations/"
-          className="text-xs font-bold text-[#041f4a] hover:text-[#2563eb] uppercase tracking-wider hidden sm:block"
+          className="text-xs font-bold text-[#041f4a] hover:underline decoration-1 underline-offset-4 uppercase tracking-wider hidden sm:block"
         >
           View All Verticals &rarr;
         </Link>
@@ -55,7 +55,7 @@ export default function EditorialGrid3Col({ articles }: Props) {
                 <div className="flex items-center justify-between text-[11px] text-slate-500 mb-2">
                   <Link
                     href={`/${art.category}/`}
-                    className="font-bold text-[#041f4a] uppercase tracking-wider hover:text-[#2563eb] hover:underline"
+                    className="font-bold text-[#041f4a] uppercase tracking-wider decoration-1 underline-offset-4 hover:underline"
                   >
                     {categoryLabel}
                   </Link>
@@ -77,7 +77,7 @@ export default function EditorialGrid3Col({ articles }: Props) {
                 <span className="font-medium text-slate-800">
                   By {art.author?.name || "Editorial Team"}
                 </span>
-                <span className="text-black font-semibold group-hover:text-[#041f4a]">
+                <span className="text-black font-semibold group-hover:underline decoration-1 underline-offset-4">
                   Read &rarr;
                 </span>
               </div>

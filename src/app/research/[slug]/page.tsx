@@ -4,17 +4,29 @@ import Link from "next/link";
 import Image from "next/image";
 import { RESEARCH_REPORTS } from "@/utils/researchData";
 import { BRAND_NAME, SITE_URL } from "@/utils/siteConfig";
+import { newsByCategory, findArticle } from "@/utils/newsData";
+import ArticlePage, { generateMetadata as generateArticleMetadata } from "@/app/[category]/[slug]/page";
+
+export const dynamicParams = false;
 
 type Props = { params: Promise<{ slug: string }> };
 
 export async function generateStaticParams() {
-  return RESEARCH_REPORTS.map((r) => ({ slug: r.slug }));
+  const reportParams = RESEARCH_REPORTS.map((r) => ({ slug: r.slug }));
+  const researchArticles = (newsByCategory["research"] || []).map((a) => ({ slug: a.slug }));
+  return [...new Map([...reportParams, ...researchArticles].map((item) => [item.slug, item])).values()];
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const report = RESEARCH_REPORTS.find((r) => r.slug === slug);
-  if (!report) return {};
+  if (!report) {
+    const article = findArticle("research", slug);
+    if (article) {
+      return generateArticleMetadata({ params: Promise.resolve({ category: "research", slug }) });
+    }
+    return {};
+  }
 
   const pageUrl = `${SITE_URL}/research/${report.slug}/`;
 
@@ -35,15 +47,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ReportDetailPage({ params }: Props) {
   const { slug } = await params;
   const report = RESEARCH_REPORTS.find((r) => r.slug === slug);
-  if (!report) notFound();
+  if (!report) {
+    const article = findArticle("research", slug);
+    if (article) {
+      return <ArticlePage params={Promise.resolve({ category: "research", slug })} />;
+    }
+    notFound();
+  }
 
   return (
     <main id="main-content" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <nav aria-label="Breadcrumb" className="text-xs text-slate-500 mb-6">
         <ol className="flex items-center gap-2">
-          <li><Link href="/" className="hover:text-[#041f4a] hover:underline">Home</Link></li>
+          <li><Link href="/" className="decoration-1 underline-offset-4 hover:underline">Home</Link></li>
           <li>/</li>
-          <li><Link href="/research/" className="hover:text-[#041f4a] hover:underline">Research</Link></li>
+          <li><Link href="/research/" className="decoration-1 underline-offset-4 hover:underline">Research</Link></li>
           <li>/</li>
           <li className="text-[#041f4a] font-semibold" aria-current="page">{report.title}</li>
         </ol>

@@ -18,7 +18,7 @@ export default function ResearchReportsSection() {
         </div>
         <Link
           href="/research/"
-          className="text-xs font-bold text-[#041f4a] hover:text-[#2563eb] uppercase tracking-wider mt-2 sm:mt-0"
+          className="text-xs font-bold text-[#041f4a] hover:underline decoration-1 underline-offset-4 uppercase tracking-wider mt-2 sm:mt-0"
         >
           Browse Full Research Archive &rarr;
         </Link>
@@ -63,7 +63,7 @@ export default function ResearchReportsSection() {
               <div className="pt-2">
                 <Link
                   href={`/research/${report.slug}/`}
-                  className="inline-flex items-center text-xs font-bold text-[#041f4a] hover:text-[#2563eb] transition"
+                  className="inline-flex items-center text-xs font-bold text-[#041f4a] hover:underline decoration-1 underline-offset-4 transition"
                 >
                   Download Report PDF &rarr;
                 </Link>

@@ -32,9 +32,10 @@ interface Props {
 
 
 export default function EditorialGrid({ data }: Props) {
+  if (!data || data.length === 0) return null;
   return (
     <section className="mx-auto mt-8">
-      <CategorySectionHeader title="Ideas & context" />
+      <CategorySectionHeader title="Finance, PR & Technology" />
 
       <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 mt-5">
         {data.map((item, index) => (

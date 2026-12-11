@@ -2,14 +2,14 @@ import Link from "next/link";
 
 export default function TrendingKeywordsBar() {
   const trendingTopics = [
-    { label: "Crisis Communication", href: "/reputation/", count: "24 Analysis Pieces" },
-    { label: "AI in Public Relations", href: "/technology/", count: "18 Reports" },
-    { label: "Corporate Reputation", href: "/corporate-affairs/", count: "31 Guides" },
-    { label: "CEO Positioning", href: "/corporate-affairs/", count: "12 Profiles" },
+    { label: "Crisis Communication", href: "/public-relations/", count: "24 Analysis Pieces" },
+    { label: "AI & Tech Media", href: "/technology/", count: "18 Reports" },
+    { label: "Corporate Reputation", href: "/public-relations/", count: "31 Guides" },
+    { label: "CEO Positioning", href: "/leadership/", count: "12 Profiles" },
     { label: "Media Relations 2026", href: "/public-relations/", count: "19 Frameworks" },
-    { label: "MarTech Intelligence", href: "/marketing/", count: "15 Benchmarks" },
-    { label: "Financial Disclosures", href: "/business/", count: "22 Briefings" },
-    { label: "Brand Defense & Risk", href: "/reputation/", count: "16 Studies" },
+    { label: "Executive Profiles", href: "/profiles/", count: "15 Benchmarks" },
+    { label: "Finance & Banking", href: "/finance/", count: "22 Briefings" },
+    { label: "Research & Guides", href: "/research/", count: "16 Studies" },
   ];
 
   return (
@@ -27,7 +27,7 @@ export default function TrendingKeywordsBar() {
             <Link
               key={topic.label}
               href={topic.href}
-              className="inline-flex items-center gap-1.5 bg-white border border-slate-200 hover:border-[#2563eb] px-3 py-1.5 rounded-full text-xs font-medium text-slate-700 hover:text-[#041f4a] transition shadow-2xs"
+              className="inline-flex items-center gap-1.5 bg-white border border-slate-200 hover:border-[#2563eb] px-3 py-1.5 rounded-full text-xs font-medium text-slate-700 hover:underline decoration-1 underline-offset-4 transition shadow-2xs"
             >
               <span>{topic.label}</span>
               <span className="text-[10px] text-slate-400 font-normal">({topic.count.split(" ")[0]})</span>

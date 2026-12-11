@@ -79,9 +79,9 @@ export default async function AuthorProfilePage({ params }: Props) {
 
       <nav aria-label="Breadcrumb" className="text-xs text-slate-500 mb-6">
         <ol className="flex items-center gap-2">
-          <li><Link href="/" className="hover:text-[#041f4a] hover:underline">Home</Link></li>
+          <li><Link href="/" className="decoration-1 underline-offset-4 hover:underline">Home</Link></li>
           <li>/</li>
-          <li><Link href="/authors/" className="hover:text-[#041f4a] hover:underline">Authors</Link></li>
+          <li><Link href="/authors/" className="decoration-1 underline-offset-4 hover:underline">Authors</Link></li>
           <li>/</li>
           <li className="text-[#041f4a] font-semibold" aria-current="page">{author.name}</li>
         </ol>
@@ -156,7 +156,7 @@ export default async function AuthorProfilePage({ params }: Props) {
                   href={author.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold hover:text-[#2563eb] transition"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold hover:underline decoration-1 underline-offset-4 transition"
                 >
                   <FaLinkedinIn className="text-sm text-[#041f4a]" /> LinkedIn Profile
                 </a>
@@ -166,14 +166,14 @@ export default async function AuthorProfilePage({ params }: Props) {
                   href={author.twitter}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold hover:text-[#2563eb] transition"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold hover:underline decoration-1 underline-offset-4 transition"
                 >
                   <FaTwitter className="text-sm text-[#041f4a]" /> @{author.twitter.split("/").pop()}
                 </a>
               )}
               <a
                 href={`mailto:${author.email}`}
-                className="inline-flex items-center gap-1.5 text-xs font-semibold hover:text-[#2563eb] transition"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold hover:underline decoration-1 underline-offset-4 transition"
               >
                 <FaEnvelope className="text-sm text-[#041f4a]" /> {author.email}
               </a>
@@ -206,7 +206,7 @@ export default async function AuthorProfilePage({ params }: Props) {
                 </div>
 
                 <Link href={`/${art.category}/${art.slug}/`}>
-                  <h3 className="font-editorial text-lg font-bold text-[#041f4a] group-hover:text-[#2563eb] transition leading-snug">
+                  <h3 className="font-editorial text-lg font-bold text-[#041f4a] group-hover:underline decoration-1 underline-offset-4 transition leading-snug">
                     {art.title}
                   </h3>
                 </Link>
@@ -219,7 +219,7 @@ export default async function AuthorProfilePage({ params }: Props) {
               <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold">
                 <Link
                   href={`/${art.category}/${art.slug}/`}
-                  className="text-[#041f4a] hover:text-[#2563eb] transition"
+                  className="text-[#041f4a] hover:underline decoration-1 underline-offset-4 transition"
                 >
                   Read Analysis &rarr;
                 </Link>

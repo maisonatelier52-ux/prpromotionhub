@@ -31,7 +31,7 @@ export default function CorrectionsPage() {
   ];
 
   return (
-    <main id="main-content" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <main id="main-content" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <nav aria-label="Breadcrumb" className="text-xs text-gray-500 mb-6">
         <ol className="flex items-center gap-2">
           <li><Link href="/" className="hover:underline">Home</Link></li>
@@ -82,7 +82,7 @@ export default function CorrectionsPage() {
           </ol>
           <div className="pt-3">
             <span className="text-xs font-bold block text-slate-900">Dedicated Corrections Desk:</span>
-            <a href="mailto:corrections@prpromotionhub.com" className="text-sm font-semibold text-[#2563eb] hover:text-[#041f4a] underline">
+            <a href="mailto:corrections@prpromotionhub.com" className="text-sm font-semibold text-[#2563eb] hover:underline decoration-1 underline-offset-4 underline">
               corrections@prpromotionhub.com
             </a>
           </div>

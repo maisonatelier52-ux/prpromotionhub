@@ -31,10 +31,12 @@ interface Props {
 }
 
 export default function EditorialGrid2x2({ data }: Props) {
+  const items = (data || []).filter(Boolean);
+  if (items.length === 0) return null;
   return (
     <section className="mx-auto">
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
-        {data.map((item) => (
+        {items.map((item) => (
           <div
             key={item.slug}
             className="

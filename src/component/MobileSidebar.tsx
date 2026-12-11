@@ -4,21 +4,11 @@ import NewsCard from './NewsCard';
 import { FaFacebookF, FaInstagram, FaMediumM, FaReddit, FaTwitter } from 'react-icons/fa';
 import { SiSubstack } from 'react-icons/si';
 
-import prnewsData from '../../public/data/prnews.json';
-import financeData from '../../public/data/finance.json';
-import usData from '../../public/data/us.json';
-import worldData from '../../public/data/world.json';
-import entertainmentData from '../../public/data/entertainment.json';
-import technologyData from '../../public/data/technology.json';
+import { CATEGORY_LABELS } from '@/utils/siteConfig';
+import { allArticles } from '@/utils/newsData';
+import { getSortedNews } from '@/utils/newsUtils';
 
-const latestNews = [
-  prnewsData?.[0],
-  financeData?.[0],
-  worldData?.[0],
-  usData?.[0],
-  technologyData?.[0],
-  entertainmentData?.[0],
-].filter(Boolean);
+const latestNews = getSortedNews([allArticles]).slice(0, 6);
 
 interface Props {
   onClose: () => void;
@@ -46,13 +36,8 @@ export default function MobileSidebar({ onClose }: Props) {
           <h3 className="text-sm mb-3 uppercase">Home</h3>
           <ul className="space-y-3 text-[16px] ml-5">
             {[
-              ['/', 'Blog'],
-              ['/prnews', 'Public Relations'],
-              ['/world', 'World'],
-              ['/us', 'U.S'],
-              ['/finance', 'Finance'],
-              ['/technology', 'Technology'],
-              ['/entertainment', 'Entertainment'],
+              ['/', 'Home'],
+              ...Object.entries(CATEGORY_LABELS).map(([slug, label]) => [`/${slug}`, label]),
             ].map(([href, label]) => (
               <li key={href}>
                 <Link href={href} onClick={onClose}>

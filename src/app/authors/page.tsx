@@ -20,19 +20,18 @@ export default function AuthorsIndexPage() {
     <main id="main-content" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <nav aria-label="Breadcrumb" className="text-xs text-slate-500 mb-6">
         <ol className="flex items-center gap-2">
-          <li><Link href="/" className="hover:text-[#041f4a] hover:underline">Home</Link></li>
+          <li><Link href="/" className="decoration-1 underline-offset-4 hover:underline">Home</Link></li>
           <li>/</li>
           <li className="text-[#041f4a] font-semibold" aria-current="page">Authors &amp; Editorial Board</li>
         </ol>
       </nav>
 
       <header className="border-b border-[#E2E8F0] pb-8 mb-12">
-        <span className="accent-badge mb-3">E-E-A-T Verified Byline Directory</span>
         <h1 className="font-editorial text-3xl sm:text-5xl font-bold text-[#041f4a] leading-tight">
           Editorial Board &amp; Expert Contributors
         </h1>
         <p className="mt-4 text-base sm:text-lg text-slate-600 max-w-3xl leading-relaxed">
-          Our contributors combine decades of on-the-ground corporate communications advisory, financial markets reporting, and digital technology research.
+          Our contributors bring practical expertise across public relations, finance, technology, executive leadership, research, and founder profiles.
         </p>
       </header>
 
@@ -66,7 +65,7 @@ export default function AuthorsIndexPage() {
               <div>
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                   <Link href={`/authors/${author.slug}/`} className="hover:underline">
-                    <h2 className="font-editorial text-xl font-bold text-[#041f4a] group-hover:text-[#2563eb] transition">
+                    <h2 className="font-editorial text-xl font-bold text-[#041f4a] group-hover:underline decoration-1 underline-offset-4 transition">
                       {author.name}
                     </h2>
                   </Link>
@@ -76,7 +75,7 @@ export default function AuthorsIndexPage() {
                         href={author.linkedin}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-sm hover:text-[#2563eb] transition"
+                        className="text-sm hover:underline decoration-1 underline-offset-4 transition"
                         aria-label={`${author.name} LinkedIn Profile`}
                       >
                         <FaLinkedinIn />
@@ -85,7 +84,7 @@ export default function AuthorsIndexPage() {
                         href={author.twitter}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-sm hover:text-[#2563eb] transition"
+                        className="text-sm hover:underline decoration-1 underline-offset-4 transition"
                         aria-label={`${author.name} Twitter Profile`}
                       >
                         <FaTwitter />
@@ -98,7 +97,7 @@ export default function AuthorsIndexPage() {
                   {author.role}
                 </p>
 
-                <p className="text-xs text-slate-600 mt-2 leading-relaxed line-clamp-3">
+                <p className="text-xs text-slate-600 mt-2 leading-relaxed">
                   {author.bio}
                 </p>
 
@@ -115,11 +114,10 @@ export default function AuthorsIndexPage() {
                 </div>
               </div>
 
-              <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between text-xs">
-                <span className="text-slate-500 text-[11px]">{author.education}</span>
+              <div className="mt-4 pt-3 border-t border-slate-200 flex items-center justify-end text-xs">
                 <Link
                   href={`/authors/${author.slug}/`}
-                  className="font-bold text-[#041f4a] hover:text-[#2563eb] inline-flex items-center gap-1 transition"
+                  className="font-bold text-[#041f4a] hover:underline decoration-1 underline-offset-4 inline-flex items-center gap-1 transition"
                 >
                   View Profile &amp; Articles &rarr;
                 </Link>

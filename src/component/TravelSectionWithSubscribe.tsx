@@ -31,12 +31,14 @@ interface Props {
 }
 
 export default function TravelSectionWithSubscribe({ data }: Props) {
+  const items = (data || []).filter(Boolean).slice(0, 4);
+  if (items.length === 0) return null;
   return (
     <section className="mx-auto mt-8">
-      <CategorySectionHeader title="From the blog" />
+      <CategorySectionHeader title="Executive & Founder Profiles" />
       <div className="mt-8">
         <EditorialGrid2x2
-          data={[data[0], data[1], data[2], data[3]]}
+          data={items}
         />
       </div>
     </section>

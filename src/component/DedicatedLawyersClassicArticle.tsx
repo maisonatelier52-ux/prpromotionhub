@@ -32,13 +32,13 @@ export default function DedicatedLawyersClassicArticle({ article, clusterArticle
       <nav aria-label="Breadcrumb" className="mb-5 text-xs text-slate-500 font-sans">
         <ol className="flex items-center flex-wrap gap-1.5 sm:gap-2">
           <li>
-            <Link href="/" className="hover:text-[#041f4a] transition-colors">
+            <Link href="/" className="hover:underline decoration-1 underline-offset-4 transition-colors">
               Home
             </Link>
           </li>
           <li className="text-slate-300">/</li>
           <li>
-            <Link href={`/${article.category}`} className="hover:text-[#041f4a] capitalize transition-colors">
+            <Link href={`/${article.category}`} className="hover:underline decoration-1 underline-offset-4 capitalize transition-colors">
               {category}
             </Link>
           </li>
@@ -80,7 +80,7 @@ export default function DedicatedLawyersClassicArticle({ article, clusterArticle
         {/* Publication Meta Strip — Refined Classic Hairline Bar */}
         <div className="border-y border-slate-200 py-2.5 flex flex-wrap items-center justify-between gap-y-2 text-xs font-serif text-slate-500">
           <div className="flex items-center gap-2.5">
-            <span className="font-sans font-semibold text-[#041f4a]">By Editorial Team</span>
+            <span className="font-sans font-semibold text-[#041f4a]">By {article.author?.name || "Paige Kendall"}</span>
             <span className="text-slate-300">·</span>
             <span className="font-sans font-medium text-slate-800">Published</span>
             <time dateTime={toISODate(article.date)} className="text-slate-800 font-semibold">
@@ -245,7 +245,7 @@ export default function DedicatedLawyersClassicArticle({ article, clusterArticle
                 </div>
                 <Link
                   href="/source-methodology/"
-                  className="text-xs font-sans text-blue-700 hover:text-[#041f4a] hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-sans text-blue-700 decoration-1 underline-offset-4 hover:underline inline-flex items-center gap-1"
                 >
                   <span>Sourcing Methodology</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
@@ -260,7 +260,7 @@ export default function DedicatedLawyersClassicArticle({ article, clusterArticle
                         href={source.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="font-medium text-[#041f4a] hover:text-blue-700 underline underline-offset-2 transition leading-snug break-words inline-flex items-center gap-1.5"
+                        className="font-medium text-[#041f4a] hover:underline decoration-1 underline-offset-4 underline underline-offset-2 transition leading-snug break-words inline-flex items-center gap-1.5"
                       >
                         <span>{source.title}</span>
                         <ExternalLink className="w-3.5 h-3.5 text-blue-500 shrink-0" />
@@ -271,7 +271,7 @@ export default function DedicatedLawyersClassicArticle({ article, clusterArticle
                         href={source.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[11.5px] text-blue-600/90 hover:text-blue-800 hover:underline break-all"
+                        className="text-[11.5px] text-blue-600/90 decoration-1 underline-offset-4 hover:underline break-all"
                       >
                         {source.url}
                       </a>
@@ -318,7 +318,7 @@ export default function DedicatedLawyersClassicArticle({ article, clusterArticle
                     </span>
                   </div>
                   <div className="p-3.5 flex flex-col justify-between flex-1">
-                    <h3 className="font-serif text-[13.5px] font-bold text-slate-900 group-hover:text-blue-700 transition-colors line-clamp-2 leading-snug">
+                    <h3 className="font-serif text-[13.5px] font-bold text-slate-900 group-hover:underline decoration-1 underline-offset-4 transition-colors line-clamp-2 leading-snug">
                       {item.title}
                     </h3>
                     <div className="mt-3 pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500 font-sans">

@@ -19,6 +19,25 @@ export default function ArticleWithDescr({
           ))}
         </section>
       )) : (data.description || data.shortdescription || '').split(/\n\s*\n/).map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+      {data.source && (
+        <p className="mt-6 pt-4 border-t border-slate-200 text-xs text-slate-500">
+          Source:{" "}
+          <a
+            href={data.source}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-slate-700 hover:underline decoration-1 underline-offset-4"
+          >
+            {data.source.includes("apnews.com")
+              ? "Associated Press (AP News)"
+              : data.source.includes("prnewswire.com")
+              ? "PR Newswire"
+              : data.source.includes("entrepreneur.com")
+              ? "Entrepreneur"
+              : data.source}
+          </a>
+        </p>
+      )}
     </article>
   );
 }

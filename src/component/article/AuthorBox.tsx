@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { FaLinkedinIn, FaTwitter } from "react-icons/fa";
 import { getAuthorBySlug } from "@/utils/authorsData";
 
@@ -9,82 +8,66 @@ interface Props {
 }
 
 export default function AuthorBox({ authorSlug, fallbackName }: Props) {
-  const author = getAuthorBySlug(authorSlug || "pr-promotion-hub");
+  const author = getAuthorBySlug(authorSlug || "wesley-dean");
+  const displayName = fallbackName || author.name;
 
   return (
-    <div className="my-10 p-6 bg-[#F8FAFC] border border-[#E2E8F0] rounded-lg">
-      <div className="flex flex-col sm:flex-row gap-5 items-start sm:items-center">
-        <div className="w-20 h-20 rounded-full overflow-hidden relative flex-shrink-0 border-2 border-white shadow-xs bg-[#041f4a]">
-          {author.avatar ? (
-            <Image
-              src={author.avatar}
-              alt={author.name}
-              fill
-              sizes="80px"
-              className="object-cover"
-            />
-          ) : (
-            <div className="w-full h-full flex items-center justify-center font-editorial font-bold text-xl text-white select-none">
-              {author.name.split(" ").map(n => n[0]).join("")}
-            </div>
-          )}
+    <aside className="my-8 border-y border-slate-200 bg-slate-50/60 px-5 sm:px-6 py-5">
+      <div className="flex items-start justify-between gap-4">
+        <div>
+          <span className="block text-[10px] font-bold uppercase tracking-[0.14em] text-slate-400 mb-1">
+            About the Author
+          </span>
+          <Link href={`/authors/${author.slug}/`} className="group inline-block">
+            <h3 className="text-lg sm:text-xl font-bold text-slate-950 tracking-tight group-hover:underline decoration-1 underline-offset-4">
+              {displayName}
+            </h3>
+          </Link>
+          <p className="text-xs sm:text-[13px] font-medium text-[#041f4a] mt-0.5">
+            {author.role}
+          </p>
         </div>
 
-        <div className="flex-1 space-y-1.5">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 block">
-                Written By
-              </span>
-              <Link href={`/authors/${author.slug}/`} className="group">
-                <h3 className="font-editorial text-lg font-bold text-[#041f4a] group-hover:text-[#2563eb] transition">
-                  {fallbackName || author.name}
-                </h3>
-              </Link>
-            </div>
-
+        {(author.linkedin || author.twitter) && (
+          <div className="flex items-center gap-2.5 pt-1 shrink-0">
             {author.linkedin && (
-              <div className="flex items-center gap-2">
-                <a
-                  href={author.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-slate-500 hover:text-[#2563eb] text-sm"
-                  aria-label={`${author.name} LinkedIn`}
-                >
-                  <FaLinkedinIn />
-                </a>
-                <a
-                  href={author.twitter}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-slate-500 hover:text-[#2563eb] text-sm"
-                  aria-label={`${author.name} Twitter`}
-                >
-                  <FaTwitter />
-                </a>
-              </div>
+              <a
+                href={author.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-8 h-8 rounded-full border border-slate-200 bg-white text-slate-500 hover:text-slate-900 hover:border-slate-300 flex items-center justify-center text-xs transition-colors"
+                aria-label={`${displayName} LinkedIn`}
+              >
+                <FaLinkedinIn />
+              </a>
+            )}
+            {author.twitter && (
+              <a
+                href={author.twitter}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-8 h-8 rounded-full border border-slate-200 bg-white text-slate-500 hover:text-slate-900 hover:border-slate-300 flex items-center justify-center text-xs transition-colors"
+                aria-label={`${displayName} Twitter`}
+              >
+                <FaTwitter />
+              </a>
             )}
           </div>
-
-          <p className="text-xs uppercase tracking-wider font-semibold text-[#041f4a]">
-            {author.role} • {author.experience}
-          </p>
-
-          <p className="text-xs text-slate-600 leading-relaxed pt-1">
-            {author.bio}
-          </p>
-
-          <div className="pt-2">
-            <Link
-              href={`/authors/${author.slug}/`}
-              className="text-xs font-bold text-[#041f4a] hover:text-[#2563eb] underline underline-offset-2"
-            >
-              View Full Editorial Profile &amp; Published Research &rarr;
-            </Link>
-          </div>
-        </div>
+        )}
       </div>
-    </div>
+
+      <p className="mt-3 text-sm text-slate-600 leading-relaxed">
+        {author.bio}
+      </p>
+
+      <div className="mt-3.5 pt-3 border-t border-slate-200/70 flex items-center justify-end text-xs">
+        <Link
+          href={`/authors/${author.slug}/`}
+          className="font-semibold text-slate-900 hover:underline decoration-1 underline-offset-4"
+        >
+          View author profile &rarr;
+        </Link>
+      </div>
+    </aside>
   );
 }

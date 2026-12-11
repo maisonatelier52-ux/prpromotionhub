@@ -71,10 +71,10 @@ export default function ArticleCard({ data, title = "MORE TO READ" }: Props) {
                   <span className="text-[10px] font-bold tracking-wider uppercase text-[#041f4a] bg-blue-50/80 px-2 py-0.5 rounded-sm border border-blue-100/80 w-fit">
                     {item.category}
                   </span>
-                  <ArrowUpRight className="w-3.5 h-3.5 text-slate-300 group-hover:text-[#041f4a] transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 shrink-0" />
+                  <ArrowUpRight className="w-3.5 h-3.5 text-slate-300 group-hover:text-slate-600 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 shrink-0" />
                 </div>
 
-                <h3 className="text-[13px] sm:text-[13.5px] font-semibold text-slate-900 group-hover:text-blue-700 leading-snug line-clamp-2 transition-colors font-sans">
+                <h3 className="text-[15px] font-semibold text-slate-900 group-hover:underline decoration-1 underline-offset-4 leading-snug line-clamp-2 transition-colors font-sans">
                   {item.title}
                 </h3>
 

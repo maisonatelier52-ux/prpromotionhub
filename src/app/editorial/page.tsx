@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
 import PolicyPage from "@/component/PolicyPage";
 export const metadata: Metadata = {
-  "title": "Blog standards",
-  "description": "Guidelines for useful posts, fair attribution and clearly expressed opinions.",
+  "title": "Editorial Standards",
+  "description": "Guidelines for accurate reporting, fair attribution, and transparent editorial analysis.",
   "alternates": {
     "canonical": "/editorial/"
   }
 };
-export default function Page() { return <PolicyPage title="Blog standards" intro="Guidelines for useful posts, fair attribution and clearly expressed opinions." sections={[
+export default function Page() { return <PolicyPage title="Editorial Standards" intro="Guidelines for accurate reporting, fair attribution, and transparent editorial analysis." sections={[
   {
     "heading": "Facts and interpretation",
     "paragraphs": [
-      "A blog can offer a point of view while making the basis for that view clear. Factual claims need support. Predictions, estimates, allegations and provisional figures retain those qualifications. Interpretation should be recognizable as interpretation."
+      "An editorial publication can offer a point of view while making the basis for that view clear. Factual claims need support. Predictions, estimates, allegations and provisional figures retain those qualifications. Interpretation should be recognizable as interpretation."
     ]
   },
   {

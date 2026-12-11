@@ -21,6 +21,7 @@ export interface Article {
   sources?: { title: string; url: string; publisher?: string; note?: string; accessedAt?: string }[];
   metaDescription?: string;
   primaryKeyword?: string;
+  source?: string;
   author: {
     name: string;
     role: string;

@@ -34,15 +34,18 @@ interface Props {
 
 
 export default function HeroSection({ data }: Props) {
+  if (!data || data.length === 0) return null;
+  const heroItems = data.slice(0, 4).filter(Boolean);
+  const latestItems = data.slice(4, 14).filter(Boolean);
   return (
     <section className="mx-auto  mt-8">
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 md:gap-15">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
         <div className="lg:col-span-2">
-          <HeroArticle data={[data[0], data[1], data[2],data[3]]} />
+          <HeroArticle data={heroItems} />
         </div>
 
         <div className="lg:col-span-1">
-          <LatestNewsList data={[data[4], data[5], data[6], data[7],data[8],data[9],data[10],data[11]]} />
+          <LatestNewsList data={latestItems} />
         </div>
       </div>
     </section>

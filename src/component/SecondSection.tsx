@@ -34,10 +34,12 @@ interface Props {
 
 
 export default function SecondSection({ data }: Props) {
+  const items = (data || []).filter(Boolean);
+  if (items.length === 0) return null;
   return (
     <section>
    
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-15 mt-5">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 mt-5">
         {/* Left: Main Hero Article */}
         <div className="lg:col-span-2">
           <SecondArticle
@@ -48,6 +50,7 @@ export default function SecondSection({ data }: Props) {
             author={data[0].author}
             date={data[0].date}
             shortdescription={data[0].shortdescription}
+            description={data[0].description}
             slug={data[0].slug}
           />
         </div>

@@ -50,11 +50,11 @@ export default function BelowHeroArticle({ data }: Props) {
 
       {/* TEXT */}
       <div className="flex-1">
-        <h2 className="text-[18px] font-semibold leading-tight hover:underline cursor-pointer">
+        <h2 className="text-[15px] font-semibold leading-snug hover:underline cursor-pointer">
           {item.title}
         </h2>
 
-        <div className="mt-2 text-[12px] text-gray-600">
+        <div className="mt-1.5 text-[12px] text-gray-600">
           <div>{item.date}</div>
           <div className="mt-1">
             By{" "}
@@ -105,11 +105,11 @@ export default function BelowHeroArticle({ data }: Props) {
               />
             </div>
 
-            <h2 className="text-[17px] font-semibold tracking-tight leading-[1.2] hover:underline cursor-pointer">
+            <h2 className="text-[15px] font-semibold tracking-tight leading-snug hover:underline cursor-pointer">
               {item.title}
             </h2>
 
-            <div className="mt-2 text-[12px] text-gray-600">
+            <div className="mt-1.5 text-[12px] text-gray-600">
               <div>{item.date}</div>
               <div className="mt-1">
                 By{" "}

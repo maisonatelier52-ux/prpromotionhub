@@ -48,7 +48,7 @@ export default function LeadEditorialHero({ leadStory, secondaryStories }: Props
           {/* Author Byline Meta (Clean OG Style without avatar) */}
           <div className="text-xs text-slate-600 flex flex-wrap items-center gap-x-2 gap-y-1 py-1">
             <span className="font-bold text-[#041f4a]">
-              By Editorial Team
+              By {leadStory.author?.name || "Editorial Team"}
             </span>
             <span className="text-slate-300">·</span>
             <span className="text-slate-500">
@@ -90,7 +90,7 @@ export default function LeadEditorialHero({ leadStory, secondaryStories }: Props
               <div className="flex items-center justify-between text-[11px] text-slate-500">
                 <Link
                   href={`/${story.category}/`}
-                  className="font-bold text-[#041f4a] uppercase tracking-wider hover:text-[#2563eb] hover:underline"
+                  className="font-bold text-[#041f4a] uppercase tracking-wider decoration-1 underline-offset-4 hover:underline"
                 >
                   {CATEGORY_LABELS[story.category] || story.category}
                 </Link>
@@ -109,7 +109,7 @@ export default function LeadEditorialHero({ leadStory, secondaryStories }: Props
 
               <div className="flex items-center justify-between pt-1 text-[11px] text-slate-500">
                 <span>By {story.author?.name || "Editorial Team"}</span>
-                <span className="font-semibold text-black group-hover:text-[#041f4a]">4 min read &rarr;</span>
+                <span className="font-semibold text-black group-hover:underline decoration-1 underline-offset-4">4 min read &rarr;</span>
               </div>
             </article>
           ))}

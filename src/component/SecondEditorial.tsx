@@ -32,11 +32,11 @@ export default function SecondEditorial({
         <div className="flex gap-4 lg:hidden">
           {/* Text */}
           <div className="flex-1">
-            <h3 className="text-[18px] md:text-[20px] font-semibold leading-[1.2] tracking-tight hover:underline cursor-pointer">
+            <h3 className="text-[15px] font-semibold leading-snug tracking-tight hover:underline cursor-pointer">
               {title}
             </h3>
 
-            <div className="mt-2 text-[12px] text-gray-600">
+            <div className="mt-1.5 text-[12px] text-gray-600">
               <div>{date}</div>
               <div className="mt-1">
                 By{" "}
@@ -67,18 +67,18 @@ export default function SecondEditorial({
       >
         <div className="hidden lg:block group">
           {/* Image */}
-          <div className="relative w-full aspect-[16/10] mb-2 overflow-hidden">
+          <div className="relative w-full h-60 mb-3 overflow-hidden">
             <Image
               src={image}
               alt={imageAlt ?? title}
               title={title}
               fill
-              className="object-cover group-hover:scale-105 transition-transform duration-300"
+              className="object-cover object-top group-hover:scale-105 transition-transform duration-300"
             />
           </div>
 
           {/* Title */}
-          <h3 className="text-[16px] font-semibold leading-[1.25] tracking-tight group-hover:underline cursor-pointer">
+          <h3 className="text-[15px] font-semibold leading-snug tracking-tight group-hover:underline cursor-pointer">
             {title}
           </h3>
 
