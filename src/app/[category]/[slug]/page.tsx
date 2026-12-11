@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Article from "@/component/Article";
-import WhatsHotBar from "@/component/WhatsHotBar";
 import { newsByCategory, allArticles, archiveRoutes, findArticle } from "@/utils/newsData";
 import { getSortedNews, toISODate } from "@/utils/newsUtils";
 import { SITE_URL } from "@/utils/siteConfig";
@@ -177,7 +176,6 @@ export default async function DetailPage({ params }: Props) {
 
   return <main id="main-content">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
-    <WhatsHotBar data={otherPosts[0]} />
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-5 mb-10">
       <Article article={article} popularNews={sidebarArticles} clusterArticles={clusterArticles} />
     </div>

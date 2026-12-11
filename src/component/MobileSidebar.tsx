@@ -4,7 +4,6 @@ import NewsCard from './NewsCard';
 import { FaFacebookF, FaInstagram, FaMediumM, FaReddit, FaTwitter } from 'react-icons/fa';
 import { SiSubstack } from 'react-icons/si';
 
-import { CATEGORY_LABELS } from '@/utils/siteConfig';
 import { allArticles } from '@/utils/newsData';
 import { getSortedNews } from '@/utils/newsUtils';
 
@@ -30,38 +29,21 @@ export default function MobileSidebar({ onClose }: Props) {
         overscroll-contain
       "
     >
-      <div className="px-6 py-6 space-y-8">
-        {/* Home */}
-        <section className="font-bold">
-          <h3 className="text-sm mb-3 uppercase">Home</h3>
-          <ul className="space-y-3 text-[16px] ml-5">
-            {[
-              ['/', 'Home'],
-              ...Object.entries(CATEGORY_LABELS).map(([slug, label]) => [`/${slug}`, label]),
-            ].map(([href, label]) => (
-              <li key={href}>
-                <Link href={href} onClick={onClose}>
-                  {label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* About */}
-        <section className="font-bold">
-          <h3 className="text-sm mb-3 uppercase">About</h3>
-          <ul className="space-y-3 text-[16px] ml-5">
+      <div className="px-4 py-6 space-y-8">
+        {/* Company */}
+        <section>
+          <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Company</h3>
+          <ul className="space-y-2.5 text-[15px] font-semibold text-slate-900">
             {[
               ['/about', 'About Us'],
+              ['/authors', 'Authors & Contributors'],
               ['/contact', 'Contact'],
-              ['/editorial', 'Blog standards'],
-              ['/privacy-policy', 'Privacy Policy'],
-              ['/terms-and-conditions', 'Terms and Conditions'],
+              ['/ownership-and-funding', 'Ownership & Funding'],
+              ['/legal', 'Legal'],
               ['/faq', 'FAQ'],
             ].map(([href, label]) => (
               <li key={href}>
-                <Link href={href} onClick={onClose}>
+                <Link href={href} onClick={onClose} className="hover:underline decoration-1 underline-offset-4">
                   {label}
                 </Link>
               </li>
@@ -69,11 +51,32 @@ export default function MobileSidebar({ onClose }: Props) {
           </ul>
         </section>
 
-
-
-        {/* Latest News */}
+        {/* Editorial & Policies */}
         <section>
-          <CategorySectionHeader title="From the blog" />
+          <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Editorial &amp; Policies</h3>
+          <ul className="space-y-2.5 text-[15px] font-semibold text-slate-900">
+            {[
+              ['/editorial', 'Editorial Standards'],
+              ['/editorial-guidelines', 'Editorial Guidelines'],
+              ['/source-methodology', 'Source Methodology'],
+              ['/corrections', 'Corrections Policy'],
+              ['/right-of-reply-policy', 'Right of Reply Policy'],
+              ['/advertising-and-sponsored-content-policy', 'Advertising & Sponsored Policy'],
+              ['/privacy-policy', 'Privacy Policy'],
+              ['/terms-and-conditions', 'Terms & Conditions'],
+            ].map(([href, label]) => (
+              <li key={href}>
+                <Link href={href} onClick={onClose} className="hover:underline decoration-1 underline-offset-4">
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        {/* Latest Coverage */}
+        <section>
+          <CategorySectionHeader title="Latest Coverage" />
           <NewsCard data={latestNews} onClose={onClose} />
         </section>
 

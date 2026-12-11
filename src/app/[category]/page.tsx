@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import CategoryHeader from "@/component/CategoryHeader";
 import CategoryContent from "@/component/CategoryContent";
-import WhatsHotBar from "@/component/WhatsHotBar";
 import { allArticles, newsByCategory } from "@/utils/newsData";
 import { getSortedNews } from "@/utils/newsUtils";
 import { ALL_CATEGORY_LABELS, getCategoryLabel } from "@/utils/siteConfig";
@@ -88,7 +87,6 @@ export default async function CategoryPage({ params }: Props) {
   const popularNews = latest.filter(post => post.category !== category).slice(0, 4);
 
   return <main id="main-content">
-    <WhatsHotBar data={latest[0]} />
     <CategoryHeader category={category} />
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       {data.length === 0 && <p className="py-6 text-gray-600">There are no posts in this topic among the latest 40 articles.</p>}

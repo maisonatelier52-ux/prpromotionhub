@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import WhatsHotBar from "@/component/WhatsHotBar";
 import FeaturedEditorialGrid from "@/component/FeaturedEditorialGrid";
 import HeroSection from "@/component/HeroSection";
 import EditorialGrid from "@/component/EditorialGrid";
@@ -50,7 +49,6 @@ export const metadata: Metadata = {
 export default function Home() {
   const posts = getSortedNews([allArticles]);
 
-  const hotBarArticle = posts[0];
   const featuredEditorialArticles = posts.slice(1, 5);
   const heroArticles = posts.slice(5, 19);
   const editorialArticles = posts.slice(19, 23);
@@ -77,7 +75,6 @@ export default function Home() {
   };
   return <main id="main-content">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
-    <WhatsHotBar data={hotBarArticle} />
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <FeaturedEditorialGrid data={featuredEditorialArticles} />
       <HeroSection data={heroArticles} />

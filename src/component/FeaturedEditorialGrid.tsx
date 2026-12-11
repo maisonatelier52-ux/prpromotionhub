@@ -62,7 +62,7 @@ export default function FeaturedEditorialGrid({ data }: Props) {
                 </Link>
               </div>
               <div className="relative flex flex-col gap-2 overflow-hidden">
-                <span className="absolute top-3 right-0 text-[30px] md:text-[40px] lg:text-[60px] font-serif font-bold text-black opacity-[0.08] leading-none select-none ">
+                <span className="hidden md:block absolute top-3 right-0 text-[30px] md:text-[40px] lg:text-[60px] font-serif font-bold text-black opacity-[0.08] leading-none select-none ">
                   {String(index + 1).padStart(2, "0")}
                 </span>
 

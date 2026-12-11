@@ -1,16 +1,18 @@
 "use client"
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { useState } from 'react';
 import { CATEGORY_LABELS } from '@/utils/siteConfig';
 import MobileSidebar from './MobileSidebar';
 
 const categories = [
-  { link: "/", label: "Blog" },
+  { link: "/", label: "Home" },
   ...Object.entries(CATEGORY_LABELS).map(([slug, label]) => ({ link: "/" + slug, label })),
 ];
 
 export default function MobileHeader() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname().replace(/\/$/, "") || "/";
 
   return (
     <>
@@ -25,7 +27,7 @@ export default function MobileHeader() {
           <button
             onClick={() => setOpen(!open)}
             className="relative w-8 h-8 flex items-center justify-center text-black"
-            aria-label="Blog menu" aria-expanded={open}
+            aria-label="Main menu" aria-expanded={open}
           >
             {!open ? (
               <div className="flex flex-col items-end gap-1">
@@ -43,18 +45,26 @@ export default function MobileHeader() {
         </div>
 
         <div
-          className="no-scrollbar flex gap-5 px-4 py-2.5 text-[14px] font-semibold overflow-x-auto whitespace-nowrap bg-white text-slate-700"
+          className="no-scrollbar flex gap-5 px-4 py-2.5 text-[12px] uppercase tracking-wider overflow-x-auto whitespace-nowrap bg-white"
           style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
         >
-          {categories.map((item) => (
-            <Link
-              key={item.link}
-              href={item.link}
-              className="hover:underline decoration-1 underline-offset-4 transition-colors"
-            >
-              {item.label}
-            </Link>
-          ))}
+          {categories.map((item) => {
+            const isActive = pathname === item.link;
+            return (
+              <Link
+                key={item.link}
+                href={item.link}
+                aria-current={isActive ? "page" : undefined}
+                className={`transition-colors ${
+                  isActive
+                    ? "font-bold text-slate-950"
+                    : "font-semibold text-slate-500 hover:text-slate-950"
+                }`}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
         </div>
       </header>
 

@@ -5,6 +5,9 @@ import "./globals.css";
 import Header from "../component/Header";
 import Footer from "../component/Footer";
 import ScrollToTop from "@/component/ScrollToTop";
+import WhatsHotBar from "@/component/WhatsHotBar";
+import { allArticles } from "@/utils/newsData";
+import { getSortedNews } from "@/utils/newsUtils";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -39,6 +42,8 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const latestHot = getSortedNews([allArticles])[0];
+
   return (
     <html lang="en" suppressHydrationWarning className={inter.variable}>
       <body
@@ -46,6 +51,7 @@ export default function RootLayout({
         style={{ fontFamily: "var(--font-inter, var(--font-primary))" }}
       >
         <Header />
+        <WhatsHotBar data={latestHot} />
         {children}
         <Footer />
         <ScrollToTop />

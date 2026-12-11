@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import CategoryHeader from "@/component/CategoryHeader";
 import CategoryContent from "@/component/CategoryContent";
-import WhatsHotBar from "@/component/WhatsHotBar";
 import { allArticles, newsByCategory } from "@/utils/newsData";
 import { getSortedNews } from "@/utils/newsUtils";
 import { getCategoryLabel } from "@/utils/siteConfig";
@@ -29,7 +28,6 @@ export default function ResearchPage() {
 
   return (
     <main id="main-content">
-      <WhatsHotBar data={latest[0]} />
       <CategoryHeader category={category} />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {data.length === 0 && (
