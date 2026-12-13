@@ -1,6 +1,88 @@
 [
   {
     "category": "technology",
+    "title": "Cybersecurity Researcher Exposes Flaws in Immigration Databases That Left Global Leaders’ Passports Vulnerable",
+    "seoTitle": "Immigration Database Security Flaws Expose VIP Passport Data | Cybersecurity Analysis",
+    "slug": "cybersecurity-researcher-exposes-immigration-database-flaws-vip-passports",
+    "image": "/images/illustrations/immigration-database-flaws-vip-passports.webp",
+    "imageAlt": "Editorial illustration depicting cybersecurity vulnerabilities in international digital passport and immigration database systems",
+    "date": "Dec. 13, 2026",
+    "shortdescription": "Independent security researcher Eaton Zveare uncovered critical weaknesses across electronic migration systems in six countries, exposing passport photo pages and personal records of heads of state, royals, and technology executives.",
+    "description": "Independent security researcher Eaton Zveare uncovered critical weaknesses across electronic migration systems in six countries, exposing passport photo pages and personal records of heads of state, royals, and technology executives.",
+    "metaDescription": "An analysis of how security flaws in electronic immigration databases across six countries exposed passport data belonging to global political leaders, royals, and executives.",
+    "keywords": [
+      "immigration database breach",
+      "VIP passports exposed",
+      "Eaton Zveare",
+      "government cybersecurity flaws",
+      "passport data security",
+      "border control database vulnerability",
+      "digital identity protection"
+    ],
+    "primaryKeyword": "immigration database security flaws",
+    "source": "https://apnews.com/",
+    "author": {
+      "name": "Cole Ramsey",
+      "role": "Lead Technology & AI Systems Correspondent",
+      "bio": "Cole Ramsey covers artificial intelligence, cybersecurity, cloud infrastructure, and enterprise software engineering.",
+      "image": "",
+      "slug": "cole-ramsey",
+      "email": "cole.ramsey@prpromotionhub.com",
+      "twitter": "https://x.com/promotionh77500",
+      "facebook": "",
+      "instagram": ""
+    },
+    "contentType": "Cybersecurity Analysis",
+    "updatedAt": "2026-12-13",
+    "reportingAsOf": "2026-12-13",
+    "editorialNote": "",
+    "takeaways": [
+      "Independent cybersecurity researcher Eaton Zveare identified severe vulnerabilities in electronic migration databases across six countries: Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana.",
+      "Flaws in Nigeria’s immigration database specifically exposed passport photo pages and personal records belonging to prominent global figures.",
+      "Affected individuals named in public reporting included Prince Harry and Meghan Markle, Indian Prime Minister Narendra Modi, OpenAI CEO Sam Altman, French President Emmanuel Macron, and former British Prime Ministers Boris Johnson and Tony Blair.",
+      "Zveare blurred sensitive document numbers in his disclosure and stated the research aimed to draw attention to systemic security weaknesses in global visa and passport systems.",
+      "The incident underscores why governments and third-party e-visa vendors face mounting pressure to enforce strict access controls, independent penetration testing, and zero-trust data governance."
+    ],
+    "sections": [
+      {
+        "heading": "A Multi-Country Disclosure Highlights Fragile Border Tech",
+        "paragraphs": [
+          "Digital border-control and e-visa portals have become standard infrastructure for international travel, designed to streamline entry approvals for millions of passengers each year. Yet a disclosure by independent cybersecurity researcher Eaton Zveare illustrates how rapidly expanding government portals can leave sensitive identity records exposed when basic security controls fail.",
+          "According to Zveare’s report, probing weaknesses across electronic migration systems yielded access to infrastructure serving six countries: Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana. The findings raise uncomfortable questions about how sovereign agencies audit and maintain digital systems entrusted with passport scans, biometric identifiers, and travel histories."
+        ]
+      },
+      {
+        "heading": "High-Profile Passports Exposed Through System Weaknesses",
+        "paragraphs": [
+          "The most striking examples came from vulnerabilities identified in Nigeria’s immigration database, which allowed access to passport photo pages and personal details of internationally recognized political leaders, royals, and technology executives.",
+          "Among the prominent figures cited in reporting on the disclosure were Prince Harry and Meghan Markle, Indian Prime Minister Narendra Modi, OpenAI CEO Sam Altman, French President Emmanuel Macron, and former British Prime Ministers Boris Johnson and Tony Blair, along with other European and international officials. In publishing proof of the flaws, Zveare blurred sensitive passport numbers, stating his intent was to expose urgent security gaps rather than exploit the records."
+        ]
+      },
+      {
+        "heading": "Why Government Identity Portals Remain High-Value Targets",
+        "paragraphs": [
+          "Electronic visa and immigration systems aggregate some of the highest-sensitivity documents in circulation: full passport imagery, dates of birth, nationalities, official signatures, and travel itineraries. Unlike a leaked password that can be rotated in seconds, a passport number and biometric photo page remain tied to an individual’s legal identity for up to a decade.",
+          "Security analysts note that weaknesses in public-sector portals frequently stem from rushed modernization programs, underfunded third-party software vendors, weak authorization checks on API endpoints, and the absence of continuous independent security auditing. When a system fails to verify whether a requester is authorized to view a specific record, attackers—or curious researchers—can systematically enumerate records at scale."
+        ]
+      },
+      {
+        "heading": "Lessons for Governments and Enterprise Security Leaders",
+        "paragraphs": [
+          "The disclosure reinforces a foundational principle of modern cybersecurity: security through obscurity is not protection. Public-facing portals handling citizen or traveler identity documents require defense-in-depth engineering, including strict object-level access controls, multi-factor authentication for administrative consoles, encrypted document storage, and automated anomaly detection for unusual query volume.",
+          "For governments contracting external technology vendors to operate e-visa platforms, rigorous procurement standards matter just as much as technical fixes. Mandatory third-party penetration testing, clear vulnerability disclosure channels, and rapid patch timelines are essential to protect both everyday travelers and high-profile diplomats from silent identity exposure."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Associated Press — Technology & Cybersecurity Coverage",
+        "url": "https://apnews.com/hub/technology",
+        "publisher": "Associated Press"
+      }
+    ]
+  },
+  {
+    "category": "technology",
     "title": "Blockchain Intelligence Firms Link North Korea to $6.3B Hack on Binance",
     "slug": "blockchain-intelligence-firms-link-north-korea-6-3b-hack-binance",
     "image": "/images/binance-north-korea-blockchain-hack-investigation.webp",
