@@ -83,7 +83,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: seoTitle,
       description,
       url: canonicalUrl,
-      siteName: "International Banking & Finance Intelligence",
+      siteName: "PR Promotion Hub",
       locale: "en_US",
       type: "article",
       publishedTime: toISODate(article.date),

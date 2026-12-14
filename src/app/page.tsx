@@ -11,38 +11,35 @@ import { getSortedNews } from "@/utils/newsUtils";
 import { SITE_URL } from "@/utils/siteConfig";
 
 const HOME_DESCRIPTION =
-  "Expert analysis of international banking, private finance, wealth management, and global capital markets. In-depth profiles of leading finance figures including Julio Herrera Velutini, Britannia Financial Group, and the world's most influential banking dynasties.";
+  "Independent reporting, analysis, research, and executive profiles across public relations, finance, technology, and corporate leadership from PR Promotion Hub.";
 
 export const metadata: Metadata = {
-  title: "International Banking, Finance & Wealth Management News | Expert Analysis",
+  title: "PR Promotion Hub | Public Relations, Finance, Technology & Leadership",
   description: HOME_DESCRIPTION,
   keywords: [
-    "international banking",
-    "private banking",
-    "wealth management",
-    "finance news",
-    "banking news",
-    "Julio Herrera Velutini",
-    "Britannia Financial Group",
-    "Herrera Velutini",
-    "Venezuelan banker",
-    "banking dynasty",
-    "global capital markets",
-    "private wealth",
-    "family office",
-    "dynastic banking",
-    "financial intelligence",
+    "public relations",
+    "corporate communications",
+    "finance",
+    "technology",
+    "executive leadership",
+    "research and guides",
+    "business profiles",
+    "PR strategy",
+    "capital markets",
+    "AI governance",
+    "reputation management",
+    "PR Promotion Hub",
   ],
   alternates: { canonical: "/" },
   openGraph: {
-    title: "International Banking, Finance & Wealth Management News",
+    title: "PR Promotion Hub | Public Relations, Finance, Technology & Leadership",
     description: HOME_DESCRIPTION,
     url: SITE_URL,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "International Banking & Finance News | Expert Analysis",
+    title: "PR Promotion Hub | Public Relations, Finance, Technology & Leadership",
     description: HOME_DESCRIPTION,
   },
 };
@@ -64,7 +61,7 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
-    name: "International Banking & Finance Intelligence",
+    name: "PR Promotion Hub",
     url: SITE_URL,
     description: HOME_DESCRIPTION,
     potentialAction: {

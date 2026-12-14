@@ -12,8 +12,15 @@ export async function GET() {
     return parseDate(b.date).getTime() - parseDate(a.date).getTime();
   });
 
-  // Include the most recent articles for Google News crawler
-  const recentArticles = sorted.slice(0, 50);
+  // Google News sitemaps should only include articles published in the previous two days
+  const twoDaysMs = 2 * 24 * 60 * 60 * 1000;
+  const referenceTime = Date.now();
+  const recentArticles = sorted.filter((article) => {
+    const d = parseDate(article.date);
+    if (Number.isNaN(d.getTime())) return false;
+    const diff = referenceTime - d.getTime();
+    return diff >= -twoDaysMs && diff <= twoDaysMs;
+  });
 
   const xmlItems = recentArticles.map((article) => {
     const loc = articleUrl(article);

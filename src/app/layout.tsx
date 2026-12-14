@@ -18,7 +18,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Finance, Banking & Business Intelligence – News & Analysis", template: "%s" },
+  title: { default: "PR Promotion Hub | Public Relations, Finance, Technology & Leadership", template: "%s" },
   description: SITE_DESCRIPTION,
   verification: {
     google: "UgoR9dTSJNmoUi3Qa8k5P5TolstRHM_8B5G9iC8HHpY",

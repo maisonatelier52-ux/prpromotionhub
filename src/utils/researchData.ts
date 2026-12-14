@@ -33,7 +33,7 @@ export const RESEARCH_REPORTS: ResearchReport[] = [
     ],
     downloadUrl: "#download-report",
     coverImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800",
-    author: "Elena Rostova & The PR Promotion Hub Research Desk"
+    author: "Wesley Dean"
   },
   {
     id: "ai-impact-on-public-relations",
@@ -52,7 +52,7 @@ export const RESEARCH_REPORTS: ResearchReport[] = [
     ],
     downloadUrl: "#download-report",
     coverImage: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
-    author: "Marcus Vance"
+    author: "Connor Briggs"
   },
   {
     id: "reputation-defense-playbook-2026",
@@ -71,6 +71,6 @@ export const RESEARCH_REPORTS: ResearchReport[] = [
     ],
     downloadUrl: "#download-report",
     coverImage: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800",
-    author: "Sophia Sterling"
+    author: "Paige Kendall"
   }
 ];
