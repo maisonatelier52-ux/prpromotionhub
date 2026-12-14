@@ -30,7 +30,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: author.bio,
       url: pageUrl,
       type: "profile",
-      images: author.avatar ? [{ url: author.avatar, width: 400, height: 400, alt: author.name }] : undefined,
+      images: author.avatar
+        ? [{ url: `${SITE_URL}${author.avatar}`, width: 400, height: 400, alt: author.name }]
+        : undefined,
     },
     twitter: {
       card: "summary",
@@ -51,23 +53,29 @@ export default async function AuthorProfilePage({ params }: Props) {
     return art.author?.slug === author.slug || art.author?.name?.toLowerCase().includes(author.name.toLowerCase());
   }).slice(0, 12);
 
+  const pageUrl = `${SITE_URL}/authors/${author.slug}/`;
   const authorSchema = {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "@id": `${SITE_URL}/authors/${author.slug}/#person`,
-    name: author.name,
-    jobTitle: author.role,
-    description: author.bio,
-    image: author.avatar || undefined,
-    sameAs: [author.linkedin, author.twitter].filter(Boolean),
-    knowsAbout: author.expertise,
-    alumniOf: author.education,
-    worksFor: {
-      "@type": "NewsMediaOrganization",
-      "@id": `${SITE_URL}/#organization`,
-      name: BRAND_NAME,
-      url: `${SITE_URL}/`
-    }
+    "@type": "ProfilePage",
+    "@id": pageUrl,
+    url: pageUrl,
+    name: `${author.name} | ${BRAND_NAME}`,
+    mainEntity: {
+      "@type": "Person",
+      "@id": `${pageUrl}#person`,
+      name: author.name,
+      url: pageUrl,
+      jobTitle: author.role,
+      description: author.bio,
+      ...(author.avatar ? { image: `${SITE_URL}${author.avatar}` } : {}),
+      knowsAbout: author.expertise,
+      worksFor: {
+        "@type": "Organization",
+        "@id": `${SITE_URL}/#organization`,
+        name: BRAND_NAME,
+        url: `${SITE_URL}/`,
+      },
+    },
   };
 
   return (

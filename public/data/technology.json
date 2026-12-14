@@ -2,14 +2,14 @@
   {
     "category": "technology",
     "title": "Cybersecurity Researcher Exposes Flaws in Immigration Databases That Left Global Leaders’ Passports Vulnerable",
-    "seoTitle": "Immigration Database Security Flaws Expose VIP Passport Data | Cybersecurity Analysis",
+    "seoTitle": "Immigration Database Security Flaws Expose VIP Passport",
     "slug": "cybersecurity-researcher-exposes-immigration-database-flaws-vip-passports",
     "image": "/images/illustrations/immigration-database-flaws-vip-passports.webp",
     "imageAlt": "Editorial illustration depicting cybersecurity vulnerabilities in international digital passport and immigration database systems",
     "date": "Dec. 13, 2026",
     "shortdescription": "Independent security researcher Eaton Zveare uncovered critical weaknesses across electronic migration systems in six countries, exposing passport photo pages and personal records of heads of state, royals, and technology executives.",
     "description": "Independent security researcher Eaton Zveare uncovered critical weaknesses across electronic migration systems in six countries, exposing passport photo pages and personal records of heads of state, royals, and technology executives.",
-    "metaDescription": "An analysis of how security flaws in electronic immigration databases across six countries exposed passport data belonging to global political leaders, royals, and executives.",
+    "metaDescription": "An analysis of how security flaws in electronic immigration databases across six countries exposed passport data belonging to global political leaders...",
     "keywords": [
       "immigration database breach",
       "VIP passports exposed",
@@ -202,7 +202,9 @@
     ],
     "imageAlt": "Binance cryptocurrency exchange branding and logo displayed amidst global blockchain security investigations.",
     "imageCaption": "Binance cryptocurrency exchange logo, central to forensic on-chain investigations following the historic $6.3 billion cyber breach.",
-    "source": "https://apnews.com/"
+    "source": "https://apnews.com/",
+    "seoTitle": "Blockchain Intelligence Firms Link North Korea to $6.3B",
+    "metaDescription": "Forensic blockchain analytics firms have uncovered conclusive on-chain transaction patterns attributing the unprecedented $6.3 billion Binance exploit to..."
   },
   {
     "category": "technology",
@@ -258,7 +260,8 @@
     ],
     "imageAlt": "Illustration of a dancer performing in a plaza as another person watches.",
     "imageCaption": "AI-generated illustration.",
-    "source": "https://www.prnewswire.com/"
+    "source": "https://www.prnewswire.com/",
+    "seoTitle": "How ‘aura farming’ moved from online slang to public"
   },
   {
     "category": "technology",
@@ -320,7 +323,9 @@
     ],
     "imageAlt": "Illustration of a microphone, speaker and laptop linked by sound waves.",
     "imageCaption": "AI-generated illustration.",
-    "source": ""
+    "source": "",
+    "seoTitle": "OpenAI’s GPT-Live brings simultaneous listening and",
+    "metaDescription": "OpenAI’s July 2026 launch introduced simultaneous listening and speaking, with harder tasks delegated to another model. Language support and account access..."
   },
   {
     "category": "technology",
@@ -377,7 +382,9 @@
     ],
     "imageAlt": "Illustration of a foldable-phone concept beside shipping boxes and a calendar.",
     "imageCaption": "AI-generated illustration of a generic foldable-phone concept.",
-    "source": ""
+    "source": "",
+    "seoTitle": "Foldable iPhone supply forecast: what Ming-Chi Kuo",
+    "metaDescription": "Ming-Chi Kuo’s July 2026 estimate concerned assembly shipments and a possible later sales launch. Those measures do not establish retail stock or Apple’s..."
   },
   {
     "category": "technology",
@@ -436,7 +443,9 @@
     ],
     "imageAlt": "Illustration of a memoir book, case folder and legal scales.",
     "imageCaption": "AI-generated illustration.",
-    "source": ""
+    "source": "",
+    "seoTitle": "Wynn-Williams and Meta: what the September arbitration",
+    "metaDescription": "The September 4, 2026 order sent the Wynn-Williams dispute to arbitration. It addressed the legal forum and interim relief, rather than judging the memoir’s..."
   },
   {
     "category": "technology",
@@ -501,7 +510,9 @@
     ],
     "imageAlt": "Illustration of a laptop shield, software patch and magnifying glass.",
     "imageCaption": "AI-generated illustration.",
-    "source": ""
+    "source": "",
+    "seoTitle": "SoftBank announces AI-assisted vulnerability assessment",
+    "metaDescription": "SoftBank described an AI-assisted service for assessing vulnerabilities and planning remediation. A useful pilot tests findings, permissions, change..."
   },
   {
     "category": "technology",
@@ -557,7 +568,8 @@
     ],
     "imageAlt": "Illustration of a maple leaf, connected data centers and a cable.",
     "imageCaption": "AI-generated illustration.",
-    "source": ""
+    "source": "",
+    "seoTitle": "Carney’s AI warning puts technology dependence under"
   },
   {
     "category": "technology",
@@ -622,17 +634,19 @@
     ],
     "imageAlt": "Illustration of a desktop computer, processing chip, monitor and keyboard.",
     "imageCaption": "AI-generated illustration of a generic desktop computer.",
-    "source": "https://www.prnewswire.com/"
+    "source": "https://www.prnewswire.com/",
+    "seoTitle": "Nvidia’s RTX Spark proposal brings local AI workloads to",
+    "metaDescription": "Nvidia’s May 2026 announcement emphasized local AI and unified memory. Buyers need to compare complete systems using their own applications and power..."
   },
   {
     "category": "technology",
     "title": "US Hyperscale Data Centers Pivot to Dedicated Nuclear Microreactors as AI Compute Demand Strains Regional Power Grids",
-    "seoTitle": "AI Data Centers & Nuclear Microreactors: Solving the US Grid Power Bottleneck | Technology News",
+    "seoTitle": "AI Data Centers & Nuclear Microreactors: Solving the US",
     "slug": "us-hyperscale-data-centers-pivot-nuclear-microreactors-ai-compute-power-grid",
     "image": "/images/illustrations/technology-07.webp",
     "date": "Dec. 1, 2026",
     "shortdescription": "Facing multi-year transmission interconnection queues and surging gigawatt-scale artificial intelligence training loads, major US cloud and AI infrastructure operators are accelerating behind-the-meter nuclear microreactor and small modular reactor deployments.",
-    "metaDescription": "A deep-dive analysis into how US hyperscale AI data centers are turning to small modular reactors and nuclear microreactors to overcome regional electrical grid bottlenecks, thermal cooling challenges, and 24/7 baseload power deficits.",
+    "metaDescription": "A deep-dive analysis into how US hyperscale AI data centers are turning to small modular reactors and nuclear microreactors to overcome regional electrical...",
     "keywords": [
       "AI data centers nuclear power",
       "small modular reactors data centers",
@@ -764,12 +778,12 @@
   {
     "category": "technology",
     "title": "Post-Quantum Cryptography Migration Accelerates Across US Enterprise Networks as Harvest-Now, Decrypt-Later Threats Mount",
-    "seoTitle": "Post-Quantum Cryptography Migration 2026: Enterprise Security & Quantum-Resistant Encryption | Technology",
+    "seoTitle": "Post-Quantum Cryptography Migration 2026: Enterprise",
     "slug": "post-quantum-cryptography-migration-accelerates-us-enterprise-networks-2026",
     "image": "/images/illustrations/technology-08.webp",
     "date": "Dec. 2, 2026",
     "shortdescription": "With fault-tolerant quantum computing milestones approaching faster than legacy IT replacement cycles, US financial institutions, cloud providers, and federal contractors are overhauling TLS handshakes, hardware security modules, and public-key infrastructure.",
-    "metaDescription": "An in-depth look at how US enterprises are executing multi-year migrations to lattice-based post-quantum cryptography to neutralize harvest-now, decrypt-later espionage and protect long-lived sensitive data.",
+    "metaDescription": "An in-depth look at how US enterprises are executing multi-year migrations to lattice-based post-quantum cryptography to neutralize harvest-now...",
     "keywords": [
       "post-quantum cryptography",
       "quantum-resistant encryption",
@@ -901,12 +915,12 @@
   {
     "category": "technology",
     "title": "Siri: When Will Web Accessibility Be The Norm?",
-    "seoTitle": "Web Accessibility & Voice Assistants: Making Digital Inclusion the Default | Technology",
+    "seoTitle": "Web Accessibility & Voice Assistants: Making Digital",
     "slug": "siri-when-will-web-accessibility-be-the-norm",
     "image": "/images/illustrations/technology-09.webp",
     "date": "Dec. 10, 2026",
     "shortdescription": "Despite decades of technical standards like WCAG and rapid advances in voice assistants and AI screen readers, the vast majority of commercial websites still shut out millions of users with disabilities. Why the accessibility gap persists—and what it takes to make inclusive design standard practice.",
-    "metaDescription": "An in-depth look at why web accessibility remains an afterthought across digital products despite voice assistants, WCAG standards, and legal mandates—and how organizations can build accessibility in from day one.",
+    "metaDescription": "An in-depth look at why web accessibility remains an afterthought across digital products despite voice assistants, WCAG standards, and legal mandates—and...",
     "keywords": [
       "web accessibility",
       "WCAG compliance",

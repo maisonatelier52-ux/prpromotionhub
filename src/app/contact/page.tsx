@@ -55,7 +55,11 @@ export default function Contact() {
           </section>
         </div>
         <p className="text-sm leading-relaxed text-slate-600">
-          These addresses are retained from the supplied publication archive. Delivery, monitoring and response times were not verified in this review. The links open your email application; this site does not confirm that a message has been sent or received.
+          For correction requests, right-of-reply notices, or source documentation inquiries, email{" "}
+          <a className="underline decoration-1 underline-offset-4 text-slate-900" href="mailto:editorial@prpromotionhub.com">
+            editorial@prpromotionhub.com
+          </a>{" "}
+          with the article URL and supporting reference.
         </p>
       </div>
     </main>

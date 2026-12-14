@@ -11,10 +11,10 @@ import { getSortedNews } from "@/utils/newsUtils";
 import { SITE_URL } from "@/utils/siteConfig";
 
 const HOME_DESCRIPTION =
-  "Independent reporting, analysis, research, and executive profiles across public relations, finance, technology, and corporate leadership from PR Promotion Hub.";
+  "Independent analysis, guides, and profiles across public relations, finance, technology, leadership, and research from PR Promotion Hub.";
 
 export const metadata: Metadata = {
-  title: "PR Promotion Hub | Public Relations, Finance, Technology & Leadership",
+  title: "PR Promotion Hub | PR, Finance, Tech & Leadership",
   description: HOME_DESCRIPTION,
   keywords: [
     "public relations",
@@ -32,14 +32,14 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/" },
   openGraph: {
-    title: "PR Promotion Hub | Public Relations, Finance, Technology & Leadership",
+    title: "PR Promotion Hub | PR, Finance, Tech & Leadership",
     description: HOME_DESCRIPTION,
     url: SITE_URL,
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "PR Promotion Hub | Public Relations, Finance, Technology & Leadership",
+    title: "PR Promotion Hub | PR, Finance, Tech & Leadership",
     description: HOME_DESCRIPTION,
   },
 };
@@ -64,11 +64,6 @@ export default function Home() {
     name: "PR Promotion Hub",
     url: SITE_URL,
     description: HOME_DESCRIPTION,
-    potentialAction: {
-      "@type": "SearchAction",
-      target: { "@type": "EntryPoint", urlTemplate: `${SITE_URL}/?s={search_term_string}` },
-      "query-input": "required name=search_term_string",
-    },
   };
   return <main id="main-content">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />

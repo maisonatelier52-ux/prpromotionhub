@@ -329,8 +329,8 @@ export function buildArticleSchema(article: Article) {
     isPartOf: { "@id": WEBSITE["@id"] },
     primaryImageOfPage: { "@id": primaryImage["@id"] },
     breadcrumb: { "@id": breadcrumb["@id"] },
-    datePublished: toISODate(article.date),
-    dateModified: article.updatedAt ?? toISODate(article.date),
+    datePublished: `${toISODate(article.date)}T00:00:00Z`,
+    dateModified: `${toISODate(article.updatedAt ?? article.date)}T00:00:00Z`,
     inLanguage: "en",
   };
 
@@ -354,8 +354,8 @@ export function buildArticleSchema(article: Article) {
     articleSection: categoryLabel,
     inLanguage: "en",
     image: { "@id": primaryImage["@id"] },
-    datePublished: toISODate(article.date),
-    dateModified: article.updatedAt ?? toISODate(article.date),
+    datePublished: `${toISODate(article.date)}T00:00:00Z`,
+    dateModified: `${toISODate(article.updatedAt ?? article.date)}T00:00:00Z`,
     author: article.author?.name
       ? {
           "@type": "Person",

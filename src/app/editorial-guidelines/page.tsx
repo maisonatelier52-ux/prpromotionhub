@@ -87,12 +87,12 @@ export default function EditorialGuidelinesPage() {
                   desc: "Articles are structured with clear executive takeaways, factual background, balanced analysis, and explicit distinction between confirmed facts and interpretation.",
                 },
                 {
-                  stage: "Stage 4: Fact-Checking & Source Verification",
-                  desc: "Editorial review verifies every numerical figure, date, quotation, and outbound link against original primary documentation.",
+                  stage: "Stage 4: Source & Citation Check",
+                  desc: "Articles are checked to ensure cited figures, dates, and external links match the referenced public documents.",
                 },
                 {
-                  stage: "Stage 5: Final Sign-Off & Ongoing Updates",
-                  desc: "Before publication, a senior editor reviews tone, fairness, and disclosure compliance. Post-publication updates are dated and documented transparently.",
+                  stage: "Stage 5: Publication & Revision Dating",
+                  desc: "Published articles display original and updated dates. Material corrections are logged on the Corrections page.",
                 },
               ].map((item) => (
                 <div key={item.stage} className="p-4 bg-[#F8FAFC] border-l-2 border-[#041f4a] rounded-r">
@@ -164,10 +164,14 @@ export default function EditorialGuidelinesPage() {
                 <strong>Human Review &amp; Sign-Off:</strong> Every published article is reviewed, verified, and attributed to a named desk editor or contributor.
               </li>
               <li>
-                <strong>No Unverified Automation:</strong> Any draft summary or data extraction is treated as unverified until checked by a human editor against primary records.
+                <strong>Public Source Attribution:</strong> Claims and figures are linked to publicly accessible reports, filings, or news coverage where available, and speculative context is distinguished from established fact.
               </li>
               <li>
-                <strong>Byline Transparency:</strong> Author pages clearly identify each contributor’s desk, editorial scope, and published work.
+                <strong>Byline Transparency:</strong> Contributors listed on the Authors page serve as editorial desk bylines responsible for their respective coverage areas; see our{" "}
+                <Link href="/source-methodology" className="font-medium text-slate-900 underline decoration-1 underline-offset-4">
+                  Source Methodology
+                </Link>{" "}
+                page for full details on how articles are prepared.
               </li>
             </ul>
           </section>
