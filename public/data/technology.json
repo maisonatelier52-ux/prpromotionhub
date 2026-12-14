@@ -723,7 +723,20 @@
         "sourceIds": []
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "title": "Office of Nuclear Energy — Advanced Reactor Programs",
+        "url": "https://www.energy.gov/ne/nuclear-energy",
+        "publisher": "U.S. Department of Energy",
+        "note": "Federal research and policy updates on advanced nuclear power and grid reliability."
+      },
+      {
+        "title": "Electricity Data & Grid Demand Reports",
+        "url": "https://www.eia.gov/electricity/",
+        "publisher": "U.S. Energy Information Administration",
+        "note": "Official U.S. electricity generation and load growth statistics."
+      }
+    ],
     "description": "Facing multi-year transmission interconnection queues and surging gigawatt-scale artificial intelligence training loads, major US cloud and AI infrastructure operators are accelerating behind-the-meter nuclear microreactor and small modular reactor deployments. This in-depth technology analysis examines the electrical grid bottleneck, the shift to direct-to-chip liquid cooling, Generation IV reactor architectures, fuel supply constraints, and the regulatory battles shaping America's next-generation compute campuses.",
     "seoDescription": "Deep-dive analysis of how US hyperscale AI data centers are adopting nuclear microreactors and small modular reactors (SMRs) to solve regional electrical grid bottlenecks, thermal cooling limits, and 24/7 baseload power shortages.",
     "faq": [
@@ -847,7 +860,20 @@
         "sourceIds": []
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "title": "Post-Quantum Cryptography Standardization Project",
+        "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+        "publisher": "National Institute of Standards and Technology (NIST)",
+        "note": "Official federal cryptographic standards for quantum-resistant algorithms."
+      },
+      {
+        "title": "Quantum-Readiness Migration Guidance",
+        "url": "https://www.cisa.gov/quantum",
+        "publisher": "Cybersecurity and Infrastructure Security Agency (CISA)",
+        "note": "Federal roadmap for enterprise transition to post-quantum cryptography."
+      }
+    ],
     "description": "With fault-tolerant quantum computing milestones approaching faster than legacy IT replacement cycles, US financial institutions, cloud providers, and federal contractors are overhauling TLS handshakes, hardware security modules, and public-key infrastructure. This in-depth analysis examines harvest-now, decrypt-later threats, lattice-based post-quantum cryptography, hybrid TLS rollouts, embedded hardware constraints, and cryptographic agility.",
     "seoDescription": "Comprehensive technology analysis of the US enterprise migration to post-quantum cryptography (PQC), covering harvest-now decrypt-later risks, lattice-based algorithms, hybrid TLS handshakes, and cryptographic agility.",
     "faq": [
@@ -955,7 +981,20 @@
         "sourceIds": []
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+        "url": "https://www.w3.org/TR/WCAG22/",
+        "publisher": "World Wide Web Consortium (W3C)",
+        "note": "International standard for accessible web content and assistive technologies."
+      },
+      {
+        "title": "Guidance on Web Accessibility and the ADA",
+        "url": "https://www.ada.gov/resources/web-guidance/",
+        "publisher": "U.S. Department of Justice",
+        "note": "Official compliance guidance under the Americans with Disabilities Act."
+      }
+    ],
     "description": "Despite decades of technical standards like WCAG and rapid advances in voice assistants and AI screen readers, the vast majority of commercial websites still shut out millions of users with disabilities. This analysis examines why the accessibility gap persists and how engineering and design teams can make inclusive design standard practice.",
     "seoDescription": "Analysis of why web accessibility still lags behind modern voice assistants and AI tools, exploring common WCAG barriers, the limits of overlays, and how teams can make digital inclusion the norm.",
     "faq": [

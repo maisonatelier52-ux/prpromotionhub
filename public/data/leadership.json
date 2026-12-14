@@ -89,7 +89,13 @@
         "sourceIds": []
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "title": "Entrepreneur — Business & Technology Leadership",
+        "url": "https://www.entrepreneur.com/topic/technology",
+        "publisher": "Entrepreneur"
+      }
+    ],
     "description": "Acclaimed documentary filmmaker Ken Burns delivered a blunt indictment of Meta CEO Mark Zuckerberg's stewardship of social media, reigniting an intense national debate over executive responsibility, algorithmic amplification, Section 230, and corporate governance in Silicon Valley.",
     "seoDescription": "Analysis of Ken Burns's sharp critique of Meta CEO Mark Zuckerberg, examining the debate over algorithmic polarization, founder-led corporate governance, Section 230, and executive accountability in Big Tech.",
     "faq": [
@@ -193,7 +199,13 @@
         "sourceIds": []
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "title": "Entrepreneur — Media & Executive Leadership",
+        "url": "https://www.entrepreneur.com/leadership",
+        "publisher": "Entrepreneur"
+      }
+    ],
     "description": "In an era dominated by cord-cutting and fragmented streaming feeds, BET Media Group CEO Scott Mills has demonstrated how disciplined brand stewardship, cultural authority, and multi-platform distribution keep heritage media networks commercially vital.",
     "seoDescription": "Executive leadership analysis of BET CEO Scott Mills, exploring how strategic discipline, cultural brand equity, and BET+ streaming expansion proved legacy media brands still matter.",
     "faq": [
@@ -297,7 +309,13 @@
         "sourceIds": []
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "title": "Entrepreneur — Founder & Retail Leadership",
+        "url": "https://www.entrepreneur.com/leadership",
+        "publisher": "Entrepreneur"
+      }
+    ],
     "description": "Richard 'Dick' Schulze built Sound of Music—later Best Buy—into a Fortune 500 retail powerhouse without a university degree. Yet through his philanthropic foundation and entrepreneurship institutes, he argues that structured business education equips founders for modern complexity.",
     "seoDescription": "Best Buy founder Dick Schulze explains why he champions college and entrepreneurship education despite building his retail empire without a university degree.",
     "faq": [
@@ -401,7 +419,13 @@
         "sourceIds": []
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "title": "Entrepreneur — Entrepreneurship & Growth Strategy",
+        "url": "https://www.entrepreneur.com/starting-a-business",
+        "publisher": "Entrepreneur"
+      }
+    ],
     "description": "Veteran hospitality and live-music entrepreneur Michael Dorf rejects corporate buzzwords in favor of blunt survival discipline—explaining how City Winery navigated shuttered venues, rising operating costs, and shifting consumer habits by steering clear of irreversible mistakes.",
     "seoDescription": "Leadership profile of City Winery founder and CEO Michael Dorf, examining his pragmatic approach to crisis management, hospitality unit economics, and avoiding fatal business mistakes.",
     "faq": [
@@ -505,7 +529,13 @@
         "sourceIds": []
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "title": "Entrepreneur — Leadership & Venture Strategy",
+        "url": "https://www.entrepreneur.com/leadership",
+        "publisher": "Entrepreneur"
+      }
+    ],
     "description": "All-Pro linebacker Bobby Wagner has spent more than a decade studying defensive formations—and building a second career in venture capital, contract negotiation, and community philanthropy long before his playing days conclude.",
     "seoDescription": "Leadership profile of NFL star Bobby Wagner, exploring how he translates film-room preparation into venture investing, contract negotiation, and long-term business vision off the field.",
     "faq": [

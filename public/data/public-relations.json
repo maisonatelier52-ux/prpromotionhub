@@ -494,7 +494,7 @@
     "contentType": "Industry standards & ethics analysis",
     "updatedAt": "2026-11-30",
     "reportingAsOf": "2026-11-30",
-    "editorialNote": "Technical specifications and governance charters reflect official documentation released by the PRSA National Board, the Coalition for Content Provenance and Authenticity (C2PA), and the National Corporate Communications Authenticity Council.",
+    "editorialNote": "References linked below point to official open-standards specifications (C2PA), professional ethics codes (PRSA), and federal disclosure guidance (FTC).",
     "takeaways": [
       "Leading US PR holding groups and PRSA have ratified mandatory cryptographic provenance standards for all corporate communications.",
       "All official media releases, executive video briefings, and audio files will embed tamper-evident C2PA metadata manifests.",
@@ -552,7 +552,26 @@
         "sourceIds": []
       }
     ],
-    "sources": [],
+    "sources": [
+      {
+        "title": "Coalition for Content Provenance and Authenticity (C2PA)",
+        "url": "https://c2pa.org/",
+        "publisher": "C2PA Technical Standards Body",
+        "note": "Open technical standard for verifying media provenance and authenticity."
+      },
+      {
+        "title": "PRSA Code of Ethics",
+        "url": "https://www.prsa.org/about/ethics/prsa-code-of-ethics",
+        "publisher": "Public Relations Society of America",
+        "note": "Core ethical guidelines for public relations practitioners regarding honesty and disclosure."
+      },
+      {
+        "title": "Advertising & Marketing Guidance",
+        "url": "https://www.ftc.gov/business-guidance/advertising-marketing",
+        "publisher": "Federal Trade Commission (FTC)",
+        "note": "Official federal guidance on truthful disclosures in commercial communications."
+      }
+    ],
     "imageAlt": "Illustration of a high-tech corporate communications studio desk with digital holographic verification shield, C2PA content authenticity credentials, microphone, secure media tablet, and newsroom transmission waves.",
     "imageCaption": "AI-generated illustration depicting cryptographic content provenance and authenticity standards in corporate public relations.",
     "source": "https://www.prnewswire.com/"
