@@ -1,6 +1,93 @@
 [
   {
     "category": "finance",
+    "title": "BP Exits UK North Sea Oil and Gas in $3.6 Billion Sale to Serica Energy",
+    "seoTitle": "BP Sells UK North Sea Operations to Serica for $3.6B",
+    "slug": "bp-exits-uk-north-sea-oil-and-gas-in-3-6-billion-sale-to-serica-energy",
+    "image": "/images/illustrations/bp-north-sea-sale-deal.webp",
+    "imageAlt": "Editorial illustration depicting North Sea offshore energy infrastructure and corporate divestment finance",
+    "date": "Dec. 14, 2026",
+    "shortdescription": "BP has agreed to divest its remaining UK North Sea oil and gas operations to British producer Serica Energy in a transaction valued at up to $3.6 billion, marking a major portfolio shift for the energy major.",
+    "description": "BP has agreed to divest its remaining UK North Sea oil and gas operations to British producer Serica Energy in a transaction valued at up to $3.6 billion, transferring 13 offshore fields and more than 1,000 employees.",
+    "metaDescription": "BP agrees to sell its remaining UK North Sea oil and gas operations to Serica Energy for up to $3.6 billion, transferring 13 fields and ~1,000 staff.",
+    "keywords": [
+      "BP North Sea sale",
+      "Serica Energy acquisition",
+      "BP $3.6 billion deal",
+      "UK North Sea oil and gas",
+      "energy M&A 2026",
+      "Meg O'Neill BP strategy",
+      "offshore energy divestment"
+    ],
+    "primaryKeyword": "BP North Sea sale Serica Energy",
+    "source": "https://apnews.com/",
+    "author": {
+      "name": "Stella Vaughn",
+      "role": "Senior Banking & Capital Markets Analyst",
+      "bio": "Stella Vaughn reports on institutional banking, global capital markets, private wealth governance, and financial regulation.",
+      "image": "",
+      "slug": "stella-vaughn",
+      "email": "stella.vaughn@prpromotionhub.com",
+      "twitter": "https://x.com/promotionh77500",
+      "facebook": "",
+      "instagram": ""
+    },
+    "contentType": "M&A & Markets Analysis",
+    "updatedAt": "2026-12-14",
+    "reportingAsOf": "2026-12-14",
+    "editorialNote": "",
+    "takeaways": [
+      "BP agreed to sell its remaining UK North Sea oil and gas assets to Serica Energy in a deal worth up to $3.6 billion.",
+      "The structure includes $2.45 billion in base consideration at completion plus up to $1.15 billion in contingent payments.",
+      "The transaction covers 13 offshore fields—including ETAP, Glen Lyon (Schiehallion), Clair, and Clair Ridge—and transfers decommissioning liabilities to Serica.",
+      "Roughly 1,000 to 1,100 BP employees associated with the North Sea operations are expected to transfer to Serica Energy by completion in late 2027.",
+      "The acquisition triples Serica Energy’s production to approximately 120,000 barrels of oil equivalent per day while allowing BP to reallocate capital globally."
+    ],
+    "sections": [
+      {
+        "heading": "Deal Structure: $2.45 Billion Base Plus Contingent Upside",
+        "paragraphs": [
+          "BP has reached an agreement to sell its remaining oil and gas operations in the UK North Sea to British independent producer Serica Energy in a transaction valued at up to $3.6 billion. Under the terms announced, BP will receive $2.45 billion in base consideration upon completion, subject to customary closing adjustments, alongside up to $1.15 billion in contingent payments tied to future production, project milestones, and commodity prices.",
+          "The transaction—expected to close by the end of 2027 subject to regulatory and government approvals—also shifts associated decommissioning liabilities from BP to Serica Energy, reducing long-term balance-sheet obligations for the London-headquartered major."
+        ]
+      },
+      {
+        "heading": "Offshore Assets and Workforce Transition",
+        "paragraphs": [
+          "The divestment encompasses BP’s interests across 13 offshore fields and linked infrastructure spanning major UK production hubs, including the Eastern Trough Area Project (ETAP) in the Central North Sea as well as Glen Lyon (Schiehallion), Clair, and Clair Ridge west of Shetland.",
+          "Alongside the physical assets, between 1,000 and 1,100 BP employees working across the North Sea portfolio are expected to transfer to Serica Energy upon completion, preserving operational continuity across the mature basin."
+        ]
+      },
+      {
+        "heading": "Capital Allocation: Why BP Is Stepping Back From the Basin",
+        "paragraphs": [
+          "BP chief executive Meg O’Neill noted that while the North Sea continues to play an important role in the United Kingdom’s energy mix, the basin’s assets no longer competed effectively for capital within BP’s broader global portfolio following years of UK tax and regulatory changes.",
+          "For global energy majors, mature basins with higher fiscal burdens and rising maintenance costs have increasingly lost out in internal capital-allocation rankings to lower-cost, higher-margin upstream projects elsewhere in the world."
+        ]
+      },
+      {
+        "heading": "What the Acquisition Means for Serica Energy",
+        "paragraphs": [
+          "For Serica Energy, the transaction represents a transformative step in scale. Acquiring BP’s North Sea portfolio is projected to triple Serica’s daily output to roughly 120,000 barrels of oil equivalent per day, cementing its position as one of the UK continental shelf’s leading independent operators.",
+          "As major international oil companies continue streamlining mature European holdings, mid-cap specialists focused on late-life asset efficiency and domestic energy security are stepping in to consolidate UK North Sea production."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "BP — Corporate Press Releases & Announcements",
+        "url": "https://www.bp.com/en/global/corporate/news-and-insights/press-releases.html",
+        "publisher": "BP p.l.c."
+      },
+      {
+        "title": "Associated Press — Business & Energy News",
+        "url": "https://apnews.com/hub/business",
+        "publisher": "Associated Press"
+      }
+    ]
+  },
+  {
+    "category": "finance",
     "title": "Julio Herrera Velutini — Banker, Dynastic Custodian & International Finance Leader",
     "seoTitle": "Julio Herrera Velutini — Venezuelan Banker, Britannia",
     "slug": "julio-herrera-velutini-banker-dynastic-custodian-international-finance-leader",
