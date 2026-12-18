@@ -19,10 +19,9 @@ function SectionHeading({ id, children }: { id: string; children: React.ReactNod
     <h2
       id={id}
       style={{ fontFamily: "Georgia, 'Times New Roman', Times, Cambria, serif" }}
-      className="mt-6! mb-2! pt-4 border-t border-slate-200 border-b-0! pb-0! text-[20px]! sm:text-[22px]! font-bold tracking-tight text-[#041f4a]! flex items-center gap-2.5"
+      className="mt-6! mb-2! pt-4 border-t border-slate-200 border-b-0! pb-0! text-[20px]! sm:text-[22px]! font-bold tracking-tight text-[#041f4a]!"
     >
-      <span className="w-1 h-4 bg-[#041f4a] inline-block shrink-0" aria-hidden="true" />
-      <span>{children}</span>
+      {children}
     </h2>
   );
 }
