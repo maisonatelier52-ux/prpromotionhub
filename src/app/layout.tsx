@@ -42,7 +42,9 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const latestHot = getSortedNews([allArticles])[0];
+  const sortedHot = getSortedNews([allArticles]);
+  const latestHot = sortedHot[0];
+  const fallbackHot = sortedHot[1];
 
   return (
     <html lang="en" suppressHydrationWarning className={inter.variable}>
@@ -51,7 +53,7 @@ export default function RootLayout({
         style={{ fontFamily: "var(--font-inter, var(--font-primary))" }}
       >
         <Header />
-        <WhatsHotBar data={latestHot} />
+        <WhatsHotBar data={latestHot} fallback={fallbackHot} />
         {children}
         <Footer />
         <ScrollToTop />
