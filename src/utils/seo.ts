@@ -47,6 +47,7 @@ const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }> = {
   "/images/belen-clarisa-velutini-perez-matos.jpg": { width: 500, height: 565 },
   "/images/banco-caracas-historic-building.jpg": { width: 738, height: 415 },
   "/images/britannia-financial-group-office.jpg": { width: 1024, height: 1006 },
+  "/images/andres-velutini-private-banknotes-venezuela.jpg": { width: 1024, height: 576 },
 };
 const DEFAULT_IMAGE_DIMENSIONS = { width: 1200, height: 675 };
 
@@ -370,6 +371,18 @@ export function buildArticleSchema(article: Article) {
 
   if (isMainHerrera) {
     articleNode.about = { "@id": HERRERA_PERSON_ID };
+  } else if (cSlug === "andres-velutini-and-the-end-of-private-banknotes-in-venezuela") {
+    articleNode.about = [
+      { "@type": "Person", name: "Andrés Velutini Couturier" },
+      { "@type": "Organization", name: "Banco Central de Venezuela" },
+      { "@type": "Organization", name: "Banco Caracas" },
+    ];
+    articleNode.mentions = [
+      { "@type": "Person", name: "José Antonio Velutini" },
+      { "@type": "Person", name: "Julio César Velutini" },
+      { "@type": "Person", name: "Jesús María Herrera Mendoza" },
+      { "@type": "Place", name: "Caracas", addressCountry: "VE" },
+    ];
   } else if (isHerreraCluster) {
     articleNode.about = { "@id": clusterEntityId };
     articleNode.mentions = [

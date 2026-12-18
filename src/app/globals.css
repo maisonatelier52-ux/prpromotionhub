@@ -34,6 +34,36 @@ p:not(.site-logo), a:not(.site-logo), span:not(.site-logo):not(.site-logo *), li
 .article-copy { max-width: 72ch; font-size: 0.925rem; line-height: 1.65; color: #172537; overflow-wrap: anywhere; }
 .article-copy h2 { font-size: 1.375rem; font-weight: 700; letter-spacing: -0.015em; line-height: 1.3; margin: 2.25rem 0 0.85rem; padding-bottom: 0.45rem; border-bottom: 1px solid #e2e8f0; color: #111827; }
 .article-copy section:first-of-type h2 { margin-top: 0.5rem; }
+
+/* Scoped editorial serif styling for the Andrés Velutini banknotes feature */
+.velutini-editorial-body,
+.velutini-editorial-body p,
+.velutini-editorial-body a,
+.velutini-editorial-body em,
+.velutini-editorial-body h2 {
+  font-family: Georgia, 'Times New Roman', Times, Cambria, serif !important;
+}
+.velutini-editorial-body p {
+  font-size: 1.03rem;
+  line-height: 1.68;
+  margin-bottom: 0.7rem;
+  color: #1e293b;
+}
+.velutini-editorial-body h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #041f4a;
+  margin: 1.5rem 0 0.45rem;
+  padding: 0 0 0 0.75rem;
+  border-bottom: none;
+  border-left: 3px solid #041f4a;
+  line-height: 1.25;
+}
+.velutini-editorial-body .article-sources,
+.velutini-editorial-body .article-sources h3,
+.velutini-editorial-body .article-sources a {
+  font-family: var(--font-primary) !important;
+}
 .article-copy p { margin-bottom: 0.5rem; }
 .article-copy a { color: #2563eb; text-decoration: none; font-weight: 500; transition: color 0.2s ease; }
 .article-copy a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ArticleHeader from "./ArticleHeader";
 import SocialShare from "./SocialShare";
 import ArticleImage from "./ArticleImage";
@@ -7,6 +8,8 @@ import SocialShareList from "./SocialShareList";
 import ShareComponent from "./ShareComponent";
 import ArticleCard from "./ArticleCard";
 import type { Article as Post } from "@/utils/newsUtils";
+import { toISODate } from "@/utils/newsUtils";
+import { getCategoryLabel } from "@/utils/siteConfig";
 import { getCustomArticleComponent } from "./customArticleRegistry";
 import AuthorBox from "./article/AuthorBox";
 import RelatedArticlesBlock from "./article/RelatedArticlesBlock";
@@ -45,10 +48,69 @@ export default function Article({
 
   const CustomArticle = getCustomArticleComponent(article.slug);
   const isHerreraCluster = HERRERA_CLUSTER_SLUGS.has(article.slug);
+  const isVelutiniBanknotes =
+    article.slug === "andres-velutini-and-the-end-of-private-banknotes-in-venezuela";
 
   return (
     <div>
-      <ArticleHeader article={article} />
+      {isVelutiniBanknotes ? (
+        <header className="mx-auto mt-3 mb-5 pb-5 border-b border-slate-200">
+          <nav aria-label="Breadcrumb" className="mb-3 text-xs text-slate-500">
+            <ol className="flex items-center flex-wrap gap-1.5">
+              <li>
+                <Link href="/" className="hover:underline decoration-1 underline-offset-4">
+                  Home
+                </Link>
+              </li>
+              <li className="text-slate-300">/</li>
+              <li>
+                <Link href={`/${article.category}`} className="hover:underline decoration-1 underline-offset-4">
+                  {getCategoryLabel(article.category)}
+                </Link>
+              </li>
+              <li className="text-slate-300">/</li>
+              <li className="text-slate-800 font-medium truncate max-w-[220px] sm:max-w-md" aria-current="page">
+                {article.title}
+              </li>
+            </ol>
+          </nav>
+
+          <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#041f4a] mb-2">
+            {getCategoryLabel(article.category)} · Banking History
+          </p>
+
+          <h1
+            style={{ fontFamily: "Georgia, 'Times New Roman', Times, Cambria, serif" }}
+            className="text-[28px] sm:text-[38px] lg:text-[42px] font-bold tracking-tight leading-[1.14] text-slate-950 mb-3 max-w-4xl"
+          >
+            {article.title}
+          </h1>
+
+          <p
+            style={{ fontFamily: "Georgia, 'Times New Roman', Times, Cambria, serif" }}
+            className="text-[16px] sm:text-[18px] italic text-slate-600 leading-relaxed max-w-3xl mb-4"
+          >
+            {article.shortdescription}
+          </p>
+
+          <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-slate-500">
+            <span className="font-semibold text-[#041f4a]">
+              By {article.author?.name || "Stella Vaughn"}
+            </span>
+            <span className="text-slate-300">·</span>
+            <span>
+              Published{" "}
+              <time dateTime={toISODate(article.date)} className="font-medium text-slate-800">
+                December 18, 2026
+              </time>
+            </span>
+            <span className="text-slate-300">·</span>
+            <span>4 min read</span>
+          </div>
+        </header>
+      ) : (
+        <ArticleHeader article={article} />
+      )}
       <div className="flex flex-col lg:flex-row mt-2 md:gap-8 lg:gap-8 lg:items-start">
         <div className="w-full lg:flex-1 min-w-0 mb-6 md:mb-0">
           <ArticleImage src={article.image} alt={article.imageAlt ?? article.title} caption={article.imageCaption} />
