@@ -1,6 +1,86 @@
 [
   {
     "category": "leadership",
+    "title": "The Day I Stopped Auditioning for My Own Job, I Stopped Being a Weak Leader",
+    "seoTitle": "Stop Auditioning for Your Own Job to Lead With Conviction",
+    "slug": "stopped-auditioning-for-my-own-job-stopped-being-a-weak-leader",
+    "image": "",
+    "imageAlt": "Editorial illustration depicting executive leadership, decisive strategy, and organizational confidence",
+    "date": "Dec. 20, 2026",
+    "shortdescription": "Constant approval-seeking and performative busyness quietly erode executive authority. Real leadership begins when you stop trying to prove you belong in the seat and start owning hard decisions.",
+    "description": "Constant approval-seeking and performative busyness quietly erode executive authority. Real leadership begins when you stop trying to prove you belong in the seat and start owning hard decisions.",
+    "metaDescription": "How letting go of constant approval-seeking and imposter syndrome transforms hesitant managers into decisive, respected leaders.",
+    "keywords": [
+      "executive leadership",
+      "imposter syndrome management",
+      "decisive leadership",
+      "management mindset",
+      "corporate governance",
+      "executive authority"
+    ],
+    "primaryKeyword": "leadership confidence and decision making",
+    "source": "https://www.entrepreneur.com/",
+    "author": {
+      "name": "Paige Kendall",
+      "role": "Executive Leadership & Governance Editor",
+      "bio": "Paige Kendall writes on C-suite decision-making, boardroom governance, corporate succession, and organizational strategy.",
+      "image": "",
+      "slug": "paige-kendall",
+      "email": "paige.kendall@prpromotionhub.com",
+      "twitter": "https://x.com/promotionh77500",
+      "facebook": "",
+      "instagram": ""
+    },
+    "contentType": "Leadership Essay",
+    "updatedAt": "2026-12-20",
+    "reportingAsOf": "2026-12-20",
+    "editorialNote": "",
+    "takeaways": [
+      "Leaders who constantly \"audition\" for their own role over-explain decisions, chase unanimous approval, and avoid necessary friction.",
+      "Performative competence—appearing busy in every room—often replaces actual strategic clarity.",
+      "Teams trust leaders who state clear standards, own difficult trade-offs, and invite honest dissent without taking it personally.",
+      "Shifting from self-protection to outcome ownership frees up energy for coaching, prioritization, and long-term execution."
+    ],
+    "sections": [
+      {
+        "heading": "The Hidden Cost of Trying to Prove You Belong",
+        "paragraphs": [
+          "Many newly promoted executives and founders share an unspoken habit: even after earning the title, they keep acting as though they are still interviewing for the role. Every meeting becomes a subtle performance designed to prove intelligence, justify past choices, or win universal approval from peers and direct reports.",
+          "At first glance, that posture looks like diligence. In practice, it creates hesitation. A leader who is preoccupied with how they are perceived delays unpopular calls, softens clear feedback until it loses meaning, and turns routine alignment meetings into defensive exercises."
+        ]
+      },
+      {
+        "heading": "How Approval-Seeking Weakens Organizational Clarity",
+        "paragraphs": [
+          "Teams read uncertainty faster than most executives realize. When a manager hedges on priorities to avoid offending anyone, direct reports are left guessing which initiatives actually matter. Ambiguity multiplies work, slows execution, and breeds quiet cynicism among high performers.",
+          "Strong leadership does not require pretending to have every answer. On the contrary, the moment a leader stops trying to look infallible, they can ask sharper questions, elevate subject-matter experts on their team, and make decisions grounded in facts rather than ego."
+        ]
+      },
+      {
+        "heading": "The Shift From Performing Authority to Owning Outcomes",
+        "paragraphs": [
+          "Stopping the internal audition means accepting that the role is already yours—and that the job is judged by organizational outcomes, not personal popularity. That mindset shift changes three daily behaviors immediately:",
+          "First, feedback becomes direct and respectful rather than coded. Second, strategy narrows to a few measurable commitments instead of an exhausting list of compromises. Third, disagreement in the room is welcomed as useful data rather than treated as a threat to authority."
+        ]
+      },
+      {
+        "heading": "Building Trust Through Calm Conviction",
+        "paragraphs": [
+          "The most respected executives are rarely the loudest voices in the boardroom. Their credibility comes from consistency: saying what the goal is, explaining the trade-offs plainly, backing their team when plans hit turbulence, and taking responsibility when a call misses the mark.",
+          "Once you stop spending energy defending your right to sit at the table, you finally have the clarity required to lead the work happening around it."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Entrepreneur — Leadership & Executive Strategy",
+        "url": "https://www.entrepreneur.com/leadership",
+        "publisher": "Entrepreneur"
+      }
+    ]
+  },
+  {
+    "category": "leadership",
     "title": "Ken Burns: ‘Mark Zuckerberg Should Be in Jail’ — Inside the Escalating Debate Over Big Tech Accountability",
     "seoTitle": "Ken Burns on Mark Zuckerberg: Tech Leadership",
     "slug": "ken-burns-mark-zuckerberg-should-be-in-jail-big-tech-accountability-debate",

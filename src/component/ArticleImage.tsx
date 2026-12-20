@@ -17,7 +17,8 @@ export default function ArticleImage({
   aspectClass,
   objectPosition = "object-cover",
 }: ArticleImageProps) {
-  const cleanedSrc = src.trimEnd();
+  const cleanedSrc = (src || '').trim();
+  if (!cleanedSrc) return null;
   const isPortrait = cleanedSrc.includes("julio-herrera-velutini-defense");
   const heightClass = aspectClass || (isPortrait ? "h-[380px] sm:h-[480px] md:h-[540px]" : "aspect-video");
   const imgPositionClass = isPortrait ? "object-cover object-top" : objectPosition;

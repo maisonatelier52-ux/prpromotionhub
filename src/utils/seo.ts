@@ -293,22 +293,25 @@ const HERRERA_CLUSTER_ENTITY_MAP: Record<string, string> = {
 export function buildArticleSchema(article: Article) {
   const pageUrl = articleUrl(article);
   const description = article.metaDescription || article.shortdescription;
-  const { width, height } = imageDimensions(article.image);
-  const imageUrl = new URL(article.image.trim(), SITE_URL).href;
+  const hasImage = Boolean(article.image && article.image.trim());
+  const { width, height } = imageDimensions(article.image || "");
+  const imageUrl = hasImage ? new URL(article.image.trim(), SITE_URL).href : null;
   const cSlug = canonicalSlug(article);
   const clusterEntityId = HERRERA_CLUSTER_ENTITY_MAP[cSlug] ?? HERRERA_CLUSTER_ENTITY_MAP[article.slug];
   const isHerreraCluster = !!clusterEntityId;
   const isMainHerrera = cSlug === "julio-herrera-velutini" || cSlug === "julio-herrera-velutini-banker-dynastic-custodian-international-finance-leader";
 
-  const primaryImage = {
-    "@type": "ImageObject",
-    "@id": `${pageUrl}#primaryimage`,
-    url: imageUrl,
-    contentUrl: imageUrl,
-    width,
-    height,
-    caption: article.imageCaption ?? article.imageAlt ?? article.title,
-  };
+  const primaryImage = imageUrl
+    ? {
+        "@type": "ImageObject",
+        "@id": `${pageUrl}#primaryimage`,
+        url: imageUrl,
+        contentUrl: imageUrl,
+        width,
+        height,
+        caption: article.imageCaption ?? article.imageAlt ?? article.title,
+      }
+    : null;
 
   const categoryLabel = getCategoryLabel(article.category);
   const breadcrumb = {
@@ -328,7 +331,7 @@ export function buildArticleSchema(article: Article) {
     name: article.seoTitle ?? article.title,
     description,
     isPartOf: { "@id": WEBSITE["@id"] },
-    primaryImageOfPage: { "@id": primaryImage["@id"] },
+    ...(primaryImage ? { primaryImageOfPage: { "@id": primaryImage["@id"] } } : {}),
     breadcrumb: { "@id": breadcrumb["@id"] },
     datePublished: `${toISODate(article.date)}T00:00:00Z`,
     dateModified: `${toISODate(article.updatedAt ?? article.date)}T00:00:00Z`,
@@ -342,7 +345,9 @@ export function buildArticleSchema(article: Article) {
     webPage.about = {
       "@id": `${SITE_URL}/finance/julio-herrera-velutini-banker-dynastic-custodian-international-finance-leader/#person`,
     };
-    webPage.primaryImageOfPage = { "@id": primaryImage["@id"] };
+    if (primaryImage) {
+      webPage.primaryImageOfPage = { "@id": primaryImage["@id"] };
+    }
   }
 
   const articleNode: Record<string, unknown> = {
@@ -354,7 +359,7 @@ export function buildArticleSchema(article: Article) {
     description,
     articleSection: categoryLabel,
     inLanguage: "en",
-    image: { "@id": primaryImage["@id"] },
+    ...(primaryImage ? { image: { "@id": primaryImage["@id"] } } : {}),
     datePublished: `${toISODate(article.date)}T00:00:00Z`,
     dateModified: `${toISODate(article.updatedAt ?? article.date)}T00:00:00Z`,
     author: article.author?.name
@@ -422,7 +427,7 @@ export function buildArticleSchema(article: Article) {
       PUBLISHER,
       webPage,
       breadcrumb,
-      primaryImage,
+      ...(primaryImage ? [primaryImage] : []),
       articleNode,
       ...clusterEntityNodes,
       ...faqNodes,

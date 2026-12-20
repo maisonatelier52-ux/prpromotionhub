@@ -47,15 +47,17 @@ export default function RelatedArticlesBlock({ relatedArticles, isHerreraCluster
                 href={`/${art.category}/${art.slug}/`}
                 className="flex items-start gap-4 sm:gap-5"
               >
-                <div className="relative w-28 h-20 sm:w-40 sm:h-26 shrink-0 overflow-hidden rounded-sm bg-slate-100">
-                  <Image
-                    src={art.image}
-                    alt={art.imageAlt ?? art.title}
-                    fill
-                    sizes="(max-width: 640px) 112px, 160px"
-                    className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
-                  />
-                </div>
+                {art.image && (
+                  <div className="relative w-28 h-20 sm:w-40 sm:h-26 shrink-0 overflow-hidden rounded-sm bg-slate-100">
+                    <Image
+                      src={art.image}
+                      alt={art.imageAlt ?? art.title}
+                      fill
+                      sizes="(max-width: 640px) 112px, 160px"
+                      className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
+                    />
+                  </div>
+                )}
 
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-2 text-[11px] text-slate-500 mb-1">

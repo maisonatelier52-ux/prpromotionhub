@@ -54,16 +54,18 @@ export default function CategoryContent({ data, popularNews }: Props) {
                     title={firstArticle.title}
                     className="flex flex-col h-full"
                   >
-                    <div className="relative w-full aspect-[16/10] overflow-hidden rounded-sm bg-slate-100 mb-3.5">
-                      <Image
-                        src={firstArticle.image}
-                        alt={firstArticle.imageAlt ?? firstArticle.title}
-                        fill
-                        priority
-                        sizes="(max-width: 640px) 100vw, 33vw"
-                        className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
-                      />
-                    </div>
+                    {firstArticle.image && (
+                      <div className="relative w-full aspect-[16/10] overflow-hidden rounded-sm bg-slate-100 mb-3.5">
+                        <Image
+                          src={firstArticle.image}
+                          alt={firstArticle.imageAlt ?? firstArticle.title}
+                          fill
+                          priority
+                          sizes="(max-width: 640px) 100vw, 33vw"
+                          className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
+                        />
+                      </div>
+                    )}
 
                     <h2 className="text-[19px] sm:text-[21px] font-bold tracking-tight leading-snug text-slate-950 group-hover:underline decoration-1 underline-offset-4">
                       {firstArticle.title}
@@ -115,16 +117,18 @@ export default function CategoryContent({ data, popularNews }: Props) {
                         </div>
                       </div>
 
-                      <div className="relative w-full aspect-[16/10] overflow-hidden rounded-sm bg-slate-100">
-                        <Image
-                          src={secondArticle.image}
-                          alt={secondArticle.imageAlt ?? secondArticle.title}
-                          fill
-                          priority
-                          sizes="(max-width: 640px) 100vw, 33vw"
-                          className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
-                        />
-                      </div>
+                      {secondArticle.image && (
+                        <div className="relative w-full aspect-[16/10] overflow-hidden rounded-sm bg-slate-100">
+                          <Image
+                            src={secondArticle.image}
+                            alt={secondArticle.imageAlt ?? secondArticle.title}
+                            fill
+                            priority
+                            sizes="(max-width: 640px) 100vw, 33vw"
+                            className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
+                          />
+                        </div>
+                      )}
                     </Link>
                   </article>
                 )}

@@ -66,8 +66,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   // Always the single canonical URL, whichever alias path was requested.
   const canonicalUrl = articleUrl(article);
-  const image = new URL(article.image.trim(), SITE_URL).href;
-  const { width, height } = imageDimensions(article.image);
+  const hasImage = Boolean(article.image && article.image.trim());
+  const image = hasImage ? new URL(article.image.trim(), SITE_URL).href : undefined;
+  const { width, height } = imageDimensions(article.image || "");
   const description = article.metaDescription || article.shortdescription;
   // seoTitle is keyword-optimised for Google (browser tab / SERP); article.title is the visible H1/headline
   const seoTitle = article.seoTitle ?? article.title;
@@ -88,9 +89,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "article",
       publishedTime: toISODate(article.date),
       modifiedTime: article.updatedAt,
-      images: [{ url: image, width, height, alt: article.imageAlt ?? article.title }],
+      ...(image ? { images: [{ url: image, width, height, alt: article.imageAlt ?? article.title }] } : {}),
     },
-    twitter: { card: "summary_large_image", title: seoTitle, description, images: [image] },
+    twitter: {
+      card: image ? "summary_large_image" : "summary",
+      title: seoTitle,
+      description,
+      ...(image ? { images: [image] } : {}),
+    },
   };
 }
 export default async function DetailPage({ params }: Props) {

@@ -51,19 +51,21 @@ export default function ArticleCard({ data, title = "MORE TO READ" }: Props) {
               className="flex gap-3.5 w-full items-start"
             >
               {/* Thumbnail with rounded corners and subtle shadow */}
-              <div className="relative w-20 h-20 sm:w-[88px] sm:h-[84px] shrink-0 rounded-lg overflow-hidden bg-slate-100 border border-slate-200/80 shadow-2xs">
-                <Image
-                  src={item.image}
-                  alt={item.imageAlt ?? item.title}
-                  fill
-                  sizes="(max-width: 640px) 80px, 88px"
-                  className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
-                />
-                {/* Index tag badge overlay */}
-                <span className="absolute top-1 left-1 min-w-[18px] h-[18px] px-1 rounded bg-black/65 backdrop-blur-xs text-white text-[9px] font-bold flex items-center justify-center font-sans tracking-tight">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-              </div>
+              {item.image && (
+                <div className="relative w-20 h-20 sm:w-[88px] sm:h-[84px] shrink-0 rounded-lg overflow-hidden bg-slate-100 border border-slate-200/80 shadow-2xs">
+                  <Image
+                    src={item.image}
+                    alt={item.imageAlt ?? item.title}
+                    fill
+                    sizes="(max-width: 640px) 80px, 88px"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
+                  />
+                  {/* Index tag badge overlay */}
+                  <span className="absolute top-1 left-1 min-w-[18px] h-[18px] px-1 rounded bg-black/65 backdrop-blur-xs text-white text-[9px] font-bold flex items-center justify-center font-sans tracking-tight">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                </div>
+              )}
 
               {/* Content text */}
               <div className="flex-1 min-w-0 flex flex-col gap-1.5">

@@ -113,8 +113,10 @@ export default function Article({
       )}
       <div className="flex flex-col lg:flex-row mt-2 md:gap-8 lg:gap-8 lg:items-start">
         <div className="w-full lg:flex-1 min-w-0 mb-6 md:mb-0">
-          <ArticleImage src={article.image} alt={article.imageAlt ?? article.title} caption={article.imageCaption} />
-          <div className="flex flex-col md:flex-row mt-8 gap-8 md:gap-12">
+          {article.image?.trim() && (
+            <ArticleImage src={article.image} alt={article.imageAlt ?? article.title} caption={article.imageCaption} />
+          )}
+          <div className={`flex flex-col md:flex-row ${article.image?.trim() ? "mt-8" : "mt-4"} gap-8 md:gap-12`}>
             <div className="hidden md:block sticky top-8 self-start">
               <SocialShareList title={article.title} />
             </div>
