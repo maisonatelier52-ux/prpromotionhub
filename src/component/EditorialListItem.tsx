@@ -1,5 +1,5 @@
 interface EditorialListItemProps {
-  image: string;
+  image?: string;
   category: string;
   title: string;
   index?: number;

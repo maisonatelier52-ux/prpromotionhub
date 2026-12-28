@@ -67,7 +67,7 @@ export default function LeadEditorialHero({ leadStory, secondaryStories }: Props
           {/* Lead Image */}
           <div className="relative aspect-[16/9] w-full rounded overflow-hidden border border-slate-200 mt-2 shadow-xs">
             <Image
-              src={leadStory.image}
+              src={leadStory.image || "/images/prpromotionhub-logo.webp"}
               alt={leadStory.imageAlt ?? leadStory.title}
               fill
               sizes="(max-width: 1024px) 100vw, 66vw"

@@ -67,7 +67,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Always the single canonical URL, whichever alias path was requested.
   const canonicalUrl = articleUrl(article);
   const hasImage = Boolean(article.image && article.image.trim());
-  const image = hasImage ? new URL(article.image.trim(), SITE_URL).href : undefined;
+  const image = hasImage && article.image ? new URL(article.image.trim(), SITE_URL).href : undefined;
   const { width, height } = imageDimensions(article.image || "");
   const description = article.metaDescription || article.shortdescription;
   // seoTitle is keyword-optimised for Google (browser tab / SERP); article.title is the visible H1/headline

@@ -1,5 +1,5 @@
 interface EditorialItem {
-  image: string;
+  image?: string;
   category: string;
   title: string;
   index: number;

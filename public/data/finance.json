@@ -147,7 +147,6 @@
       "offshore energy divestment"
     ],
     "primaryKeyword": "BP North Sea sale Serica Energy",
-    "source": "https://apnews.com/",
     "author": {
       "name": "Stella Vaughn",
       "role": "Senior Banking & Capital Markets Analyst",
@@ -202,14 +201,9 @@
     ],
     "sources": [
       {
-        "title": "BP — Corporate Press Releases & Announcements",
-        "url": "https://www.bp.com/en/global/corporate/news-and-insights/press-releases.html",
-        "publisher": "BP p.l.c."
-      },
-      {
-        "title": "Associated Press — Business & Energy News",
-        "url": "https://apnews.com/hub/business",
-        "publisher": "Associated Press"
+        "title": "bp Agrees Sale of North Sea Business to Serica Energy",
+        "url": "https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy",
+        "publisher": "bp plc"
       }
     ]
   },
@@ -341,8 +335,7 @@
         "question": "Who is Julio Cesar Herrera?",
         "answer": "Julio Cesar Herrera is the Chief Executive Officer of Britannia Financial Group and the next-generation leader of the Herrera Velutini banking dynasty. His appointment represents an active succession strategy — placing the next generation inside the operational and regulatory demands of modern international finance."
       }
-    ],
-    "source": "https://apnews.com/"
+    ]
   },
   {
     "category": "finance",
@@ -412,8 +405,7 @@
         "note": "",
         "accessedAt": ""
       }
-    ],
-    "source": "https://www.prnewswire.com/"
+    ]
   },
   {
     "category": "people",
@@ -527,11 +519,9 @@
         "accessedAt": "2026-09-22"
       },
       {
-        "title": "Britannia Financial Group Corporate Overview",
-        "url": "https://www.britannia.com",
-        "publisher": "Britannia Financial Group",
-        "note": "Corporate history, international regulatory status, and operational executive structure.",
-        "accessedAt": "2026-09-22"
+        "title": "FCA Register — Britannia Global Markets Limited (FRN 114159)",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfGv2AAF",
+        "publisher": "UK Financial Conduct Authority"
       },
       {
         "title": "Family Office - Multi-Generational Wealth Governance",
@@ -547,8 +537,7 @@
         "note": "History and patrons of the Caracas cultural and performing arts center.",
         "accessedAt": "2026-09-22"
       }
-    ],
-    "source": "https://apnews.com/"
+    ]
   },
   {
     "category": "people",
@@ -635,18 +624,14 @@
     "description": "An examination of Julio Cesar Herrera's appointment as CEO of Britannia Financial Group, navigating modern international banking compliance and next-generation capital stewardship.",
     "sources": [
       {
-        "title": "Britannia Financial Group Executive Board",
-        "url": "https://www.britannia.com",
-        "publisher": "Britannia Financial Group",
-        "note": "Official corporate leadership profiles and executive management disclosures.",
-        "accessedAt": "2026-09-22"
+        "title": "FCA Register — Britannia Global Markets Limited (FRN 114159)",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfGv2AAF",
+        "publisher": "UK Financial Conduct Authority"
       },
       {
-        "title": "Financial Conduct Authority (FCA) Register - Britannia",
-        "url": "https://register.fca.org.uk",
-        "publisher": "Financial Conduct Authority",
-        "note": "Regulatory registration and authorized corporate activities.",
-        "accessedAt": "2026-09-22"
+        "title": "FCA Register — Britannia Global Markets Limited (FRN 114159)",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfGv2AAF",
+        "publisher": "UK Financial Conduct Authority"
       },
       {
         "title": "Julio Herrera Velutini - Wikipedia",
@@ -655,8 +640,7 @@
         "note": "Historical context on the founding of Britannia and family succession.",
         "accessedAt": "2026-09-22"
       }
-    ],
-    "source": "https://www.prnewswire.com/"
+    ]
   },
   {
     "category": "people",
@@ -856,14 +840,11 @@
         "accessedAt": "2026-09-22"
       },
       {
-        "title": "Banco Central de Venezuela - History of Banknotes",
-        "url": "http://www.bcv.org.ve",
-        "publisher": "Banco Central de Venezuela",
-        "note": "Historical records on private issuing banks including Banco Caracas.",
-        "accessedAt": "2026-09-22"
+        "title": "Historia del Banco Central de Venezuela (1940–2010)",
+        "url": "https://ks7000.net.ve/wp-content/uploads/2019/09/BCV_historia_1940_2010.pdf#page=48",
+        "publisher": "Banco Central de Venezuela (Archival)"
       }
-    ],
-    "source": "https://www.prnewswire.com/"
+    ]
   },
   {
     "category": "organisation",
@@ -952,11 +933,9 @@
     "description": "A comprehensive overview of Britannia Financial Group: its London headquarters, institutional investment services, wealth preservation philosophy, and multi-jurisdictional reach.",
     "sources": [
       {
-        "title": "Britannia Financial Group Corporate Portal",
-        "url": "https://www.britannia.com",
-        "publisher": "Britannia Financial Group",
-        "note": "Official documentation of corporate divisions, executive bios, and global operations.",
-        "accessedAt": "2026-09-22"
+        "title": "FCA Register — Britannia Global Markets Limited (FRN 114159)",
+        "url": "https://register.fca.org.uk/s/firm?id=001b000000MfGv2AAF",
+        "publisher": "UK Financial Conduct Authority"
       },
       {
         "title": "Julio Herrera Velutini - Wikipedia",
@@ -966,14 +945,11 @@
         "accessedAt": "2026-09-22"
       },
       {
-        "title": "Family Office Governance - Financial Times",
-        "url": "https://www.ft.com",
-        "publisher": "Financial Times",
-        "note": "Studies on family office architecture, fiduciary stewardship, and multi-jurisdictional wealth.",
-        "accessedAt": "2026-09-22"
+        "title": "Companies House — Britannia Global Markets Limited (Company No. 01969442)",
+        "url": "https://find-and-update.company-information.service.gov.uk/company/01969442",
+        "publisher": "UK Companies House"
       }
-    ],
-    "source": "https://www.prnewswire.com/"
+    ]
   },
   {
     "category": "organisation",
@@ -1285,392 +1261,6 @@
   },
   {
     "category": "finance",
-    "title": "AI stocks lift Wall Street on July 21 as the rebound continues",
-    "slug": "wall-street-steady-ai-stocks-recover-after-market-losses",
-    "image": "/images/illustrations/finance-00.webp",
-    "date": "July. 21, 2026",
-    "shortdescription": "AI-linked shares helped Wall Street rebound on July 21, 2026. Revenue, margins and capital spending provide a longer-term test of the expectations behind the rally.",
-    "description": "Associated Press reported that the S&P 500 gained 0.9%, the Dow 0.7% and the Nasdaq composite 1.3% on July 21. AI-related shares rose for a second day after the previous week’s decline. The report also noted Brent oil above $91 a barrel.\n\nThe figures describe one U.S. trading session. They do not represent current quotes or establish that every company linked to AI recovered equally.\n\nA rising share price reflects trading at a particular valuation, not proof that a company’s planned investment will earn its expected return. Compare subsequent revenue, margins and capital spending with the expectations embedded in the price.\n\nEnergy costs are a separate business pressure and can move differently from technology shares. A useful market account retains both developments without assigning every price change to a single cause. Investors should assess a diversified plan and their own time horizon rather than infer a durable trend from two positive sessions.",
-    "author": {
-      "name": "Stella Vaughn",
-      "role": "Senior Banking & Capital Markets Analyst",
-      "bio": "Stella Vaughn reports on institutional banking, global capital markets, private wealth governance, and financial regulation.",
-      "image": "",
-      "slug": "stella-vaughn",
-      "email": "stella.vaughn@prpromotionhub.com",
-      "twitter": "https://x.com/promotionh77500",
-      "facebook": "",
-      "instagram": ""
-    },
-    "contentType": "Market briefing",
-    "updatedAt": "2026-09-11",
-    "reportingAsOf": "2026-07-21",
-    "editorialNote": "Updated to the reported closing session rather than an undated ‘holds steady’ snapshot. Prices are historical.",
-    "takeaways": [],
-    "sections": [
-      {
-        "heading": "The closing picture",
-        "paragraphs": [
-          "Associated Press reported that the S&P 500 gained 0.9%, the Dow 0.7% and the Nasdaq composite 1.3% on July 21. AI-related shares rose for a second day after the previous week’s decline. The report also noted Brent oil above $91 a barrel.",
-          "The figures describe one U.S. trading session. They do not represent current quotes or establish that every company linked to AI recovered equally."
-        ],
-        "sourceIds": [
-          1
-        ]
-      },
-      {
-        "heading": "What the rebound leaves unresolved",
-        "paragraphs": [
-          "A rising share price reflects trading at a particular valuation, not proof that a company’s planned investment will earn its expected return. Compare subsequent revenue, margins and capital spending with the expectations embedded in the price.",
-          "Energy costs are a separate business pressure and can move differently from technology shares. A useful market account retains both developments without assigning every price change to a single cause. Investors should assess a diversified plan and their own time horizon rather than infer a durable trend from two positive sessions.",
-          "For broader perspectives on international banking governance and long-term capital stewardship, explore our profile of international banker <a href=\"/finance/julio-herrera-velutini\" class=\"text-blue-600 no-underline hover:text-blue-800\">Julio Herrera Velutini</a>."
-        ],
-        "sourceIds": []
-      }
-    ],
-    "sources": [
-      {
-        "title": "AP closing-market report, July 21",
-        "url": "https://www.inquirer.com/business/ai-stocks-wall-street-higher-20260721.html",
-        "publisher": "Associated Press, via The Philadelphia Inquirer",
-        "note": "Dated closing moves and reported market context.",
-        "accessedAt": "2026-09-09"
-      }
-    ],
-    "imageAlt": "Illustration of a microchip beside a market screen and coin stack.",
-    "imageCaption": "AI-generated illustration with conceptual chart shapes.",
-    "source": "",
-    "seoTitle": "AI stocks lift Wall Street on July 21 as the rebound",
-    "metaDescription": "AI-linked shares helped Wall Street rebound on July 21, 2026. Revenue, margins and capital spending provide a longer-term test of the expectations behind..."
-  },
-  {
-    "category": "technology",
-    "title": "Kansas City’s bus facial-recognition plan raises questions about oversight",
-    "slug": "facial-recognition-public-buses-privacy-debate",
-    "image": "/images/illustrations/finance-01.webp",
-    "date": "June. 18, 2026",
-    "shortdescription": "Kansas City’s proposed bus cameras raised questions about watchlists and mistaken matches. Oversight depends on who controls the lists and what happens after an alert.",
-    "description": "Associated Press reported that officials in Kansas City, Missouri, were preparing facial-recognition capabilities for cameras on some public buses, intended to identify people on specified lists such as banned riders or missing persons.\n\nA proposed deployment should not be described as a proven reduction in crime. The report documents the plan and the debate around it, not an independent evaluation of its results.\n\nWho can add someone to a list, how is an erroneous entry corrected, how long is information retained, and what must a human verify before taking action? Those rules affect the consequences of an alert.\n\nNIST’s research shows that face-recognition performance depends on the algorithm, application and data, with demographic differences in many tested systems. A laboratory result is not a direct measurement of a particular bus installation. Public evaluation should therefore examine the actual system and its operating conditions, along with the procedure for challenging a mistaken match.",
-    "author": {
-      "name": "Stella Vaughn",
-      "role": "Senior Banking & Capital Markets Analyst",
-      "bio": "Stella Vaughn reports on institutional banking, global capital markets, private wealth governance, and financial regulation.",
-      "image": "",
-      "slug": "stella-vaughn",
-      "email": "stella.vaughn@prpromotionhub.com",
-      "twitter": "https://x.com/promotionh77500",
-      "facebook": "",
-      "instagram": ""
-    },
-    "contentType": "Technology and policy explainer",
-    "updatedAt": "2026-09-11",
-    "reportingAsOf": "2026-06-18",
-    "editorialNote": "",
-    "takeaways": [],
-    "sections": [
-      {
-        "heading": "The reported proposal",
-        "paragraphs": [
-          "Associated Press reported that officials in Kansas City, Missouri, were preparing facial-recognition capabilities for cameras on some public buses, intended to identify people on specified lists such as banned riders or missing persons.",
-          "A proposed deployment should not be described as a proven reduction in crime. The report documents the plan and the debate around it, not an independent evaluation of its results."
-        ],
-        "sourceIds": [
-          1
-        ]
-      },
-      {
-        "heading": "Four questions for public oversight",
-        "paragraphs": [
-          "Who can add someone to a list, how is an erroneous entry corrected, how long is information retained, and what must a human verify before taking action? Those rules affect the consequences of an alert.",
-          "NIST’s research shows that face-recognition performance depends on the algorithm, application and data, with demographic differences in many tested systems. A laboratory result is not a direct measurement of a particular bus installation. Public evaluation should therefore examine the actual system and its operating conditions, along with the procedure for challenging a mistaken match."
-        ],
-        "sourceIds": [
-          2
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Kansas City bus facial-recognition proposal",
-        "url": "https://www.ksl.com/article/51513072/a-citys-push-for-facial-recognition-on-public-buses-ignites-debate-over-security-and-privacy",
-        "publisher": "Associated Press, via KSL",
-        "note": "Reporting on the proposal and privacy debate.",
-        "accessedAt": "2026-09-09"
-      },
-      {
-        "title": "NIST study of demographic effects in face recognition",
-        "url": "https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software",
-        "publisher": "NIST",
-        "note": "Primary research summary; does not test the specific Kansas City deployment.",
-        "accessedAt": "2026-09-09"
-      }
-    ],
-    "imageAlt": "Illustration of a city bus beside a facial-scan symbol and privacy lock.",
-    "imageCaption": "AI-generated illustration.",
-    "source": "",
-    "seoTitle": "Kansas City’s bus facial-recognition plan raises",
-    "metaDescription": "Kansas City’s proposed bus cameras raised questions about watchlists and mistaken matches. Oversight depends on who controls the lists and what happens..."
-  },
-  {
-    "category": "finance",
-    "title": "Nikkei closes above 68,000 on June 3 as AI-linked shares advance",
-    "slug": "tokyo-nikkei-225-tops-68000-wall-street-record-rally",
-    "image": "/images/illustrations/finance-02.webp",
-    "date": "June. 3, 2026",
-    "shortdescription": "The Nikkei closed above 68,000 for the first time on June 3, 2026. Sector concentration and currency movements help put the record in perspective.",
-    "description": "Qatar News Agency reported that Japan’s Nikkei rose 2.5% to close at 68,402.13 on June 3, its first close above 68,000. The broader Topix finished 1.8% higher at 3,996.2. The report linked the session’s strength to AI-related shares.\n\nBoth the date and the choice of benchmark matter. A record level in one index is not automatically a record in another, and these are historical closing prices.\n\nCheck whether gains extend across industries or are concentrated in a few influential companies. Compare earnings expectations and the currency basis of any return calculation. A yen-denominated index gain can differ from the return received by an investor measuring wealth in another currency.\n\nThe same caution applies to economic interpretation. Listed-company valuations respond to many expectations and do not directly measure wages, household confidence or small-business conditions. The session is evidence of strong market demand for shares at that time, not a guarantee of future returns.",
-    "author": {
-      "name": "Stella Vaughn",
-      "role": "Senior Banking & Capital Markets Analyst",
-      "bio": "Stella Vaughn reports on institutional banking, global capital markets, private wealth governance, and financial regulation.",
-      "image": "",
-      "slug": "stella-vaughn",
-      "email": "stella.vaughn@prpromotionhub.com",
-      "twitter": "https://x.com/promotionh77500",
-      "facebook": "",
-      "instagram": ""
-    },
-    "contentType": "Market briefing",
-    "updatedAt": "2026-09-11",
-    "reportingAsOf": "2026-06-03",
-    "editorialNote": "",
-    "takeaways": [],
-    "sections": [
-      {
-        "heading": "The dated result",
-        "paragraphs": [
-          "Qatar News Agency reported that Japan’s Nikkei rose 2.5% to close at 68,402.13 on June 3, its first close above 68,000. The broader Topix finished 1.8% higher at 3,996.2. The report linked the session’s strength to AI-related shares.",
-          "Both the date and the choice of benchmark matter. A record level in one index is not automatically a record in another, and these are historical closing prices."
-        ],
-        "sourceIds": [
-          1
-        ]
-      },
-      {
-        "heading": "What to compare next",
-        "paragraphs": [
-          "Check whether gains extend across industries or are concentrated in a few influential companies. Compare earnings expectations and the currency basis of any return calculation. A yen-denominated index gain can differ from the return received by an investor measuring wealth in another currency.",
-          "The same caution applies to economic interpretation. Listed-company valuations respond to many expectations and do not directly measure wages, household confidence or small-business conditions. The session is evidence of strong market demand for shares at that time, not a guarantee of future returns."
-        ],
-        "sourceIds": []
-      }
-    ],
-    "sources": [
-      {
-        "title": "Japan’s Nikkei closes above 68,000",
-        "url": "https://qna.org.qa/en/news-bulletins-details?date=3%2F06%2F2026&id=0030-japans-nikkei-tops-68000-as-ai-stocks-rally",
-        "publisher": "Qatar News Agency",
-        "note": "June 3 report with Nikkei and Topix closing figures.",
-        "accessedAt": "2026-09-09"
-      }
-    ],
-    "imageAlt": "Illustration of Tokyo buildings beside a microchip and rising market line.",
-    "imageCaption": "AI-generated illustration with conceptual chart shapes.",
-    "source": "",
-    "seoTitle": "Nikkei closes above 68,000 on June 3 as AI-linked shares"
-  },
-  {
-    "category": "finance",
-    "title": "Federal Reserve Holds Benchmark Rates Steady as Treasury Yields Stabilize",
-    "slug": "fed-interest-rates-treasury-yields-inflation-outlook-2026",
-    "image": "/images/illustrations/finance-03.webp",
-    "date": "October. 20, 2026",
-    "shortdescription": "The Federal Open Market Committee maintained benchmark interest rates in October 2026, pointing to balanced employment indicators and stabilizing sovereign bond yields.",
-    "description": "The Federal Open Market Committee concluded its policy review by holding the federal funds target range steady, as 10-year Treasury yields consolidated following months of interest rate recalibration. Policymakers noted that core inflation measures continued their gradual normalization while labor market participation maintained resilient baseline levels.\n\nMarket participants closely monitored the central bank's updated balance sheet commentary. Quantitative tightening operations proceeded at the established pace, reflecting continued institutional confidence in commercial banking system reserves and liquidity distribution across federal depository institutions.\n\nInstitutional bond portfolios responded with measured adjustments across the yield curve. Fixed income analysts emphasize that duration management remains central to institutional risk mitigation as sovereign borrowing schedules adapt to broader macroeconomic realities.",
-    "author": {
-      "name": "Stella Vaughn",
-      "role": "Senior Banking & Capital Markets Analyst",
-      "bio": "Stella Vaughn reports on institutional banking, global capital markets, private wealth governance, and financial regulation.",
-      "image": "",
-      "slug": "stella-vaughn",
-      "email": "stella.vaughn@prpromotionhub.com",
-      "twitter": "https://x.com/promotionh77500",
-      "facebook": "",
-      "instagram": ""
-    },
-    "contentType": "Monetary policy analysis",
-    "updatedAt": "2026-10-20",
-    "reportingAsOf": "2026-10-20",
-    "editorialNote": "",
-    "takeaways": [],
-    "sections": [
-      {
-        "heading": "Policy Determination and Rate Trajectory",
-        "paragraphs": [
-          "The Federal Open Market Committee concluded its policy review by holding the federal funds target range steady, as 10-year Treasury yields consolidated following months of interest rate recalibration. Policymakers noted that core inflation measures continued their gradual normalization while labor market participation maintained resilient baseline levels."
-        ],
-        "sourceIds": [
-          1
-        ]
-      },
-      {
-        "heading": "Reserve Architecture and Fixed Income Dynamics",
-        "paragraphs": [
-          "Market participants closely monitored the central bank's updated balance sheet commentary. Quantitative tightening operations proceeded at the established pace, reflecting continued institutional confidence in commercial banking system reserves and liquidity distribution across federal depository institutions.",
-          "Institutional bond portfolios responded with measured adjustments across the yield curve. Fixed income analysts emphasize that duration management remains central to institutional risk mitigation as sovereign borrowing schedules adapt to broader macroeconomic realities."
-        ],
-        "sourceIds": [
-          2
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Federal Reserve Monetary Policy Implementation Review",
-        "url": "https://www.federalreserve.gov/monetarypolicy.htm",
-        "publisher": "Federal Reserve Board",
-        "note": "Official policy statement and rate range documentation.",
-        "accessedAt": "2026-10-20"
-      },
-      {
-        "title": "U.S. Department of the Treasury Daily Yield Curve Rates",
-        "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics",
-        "publisher": "U.S. Department of the Treasury",
-        "note": "Benchmark Treasury yields and maturity spread tables.",
-        "accessedAt": "2026-10-20"
-      }
-    ],
-    "imageAlt": "Illustration of financial architecture, central banking vaults, and treasury yield graphs.",
-    "imageCaption": "AI-generated illustration depicting central bank policy and sovereign debt metrics.",
-    "source": "",
-    "seoTitle": "Federal Reserve Holds Benchmark Rates Steady as Treasury",
-    "metaDescription": "The Federal Open Market Committee maintained benchmark interest rates in October 2026, pointing to balanced employment indicators and stabilizing sovereign..."
-  },
-  {
-    "category": "finance",
-    "title": "Global Banking Liquidity and Corporate Bond Spreads: Navigating 2026 Credit Markets",
-    "slug": "global-banking-liquidity-corporate-bonds-credit-markets",
-    "image": "/images/illustrations/finance-04.webp",
-    "date": "September. 18, 2026",
-    "shortdescription": "Investment-grade corporate bond spreads showed tight trading ranges across major financial hubs as institutional lenders emphasized high-tier liquidity buffers.",
-    "description": "International credit markets demonstrated sustained stability as investment-grade corporate bond spreads compressed across London, New York, and Tokyo exchanges. Tier-one commercial banks reported healthy capital adequacy ratios well above statutory Basel III requirements, preserving ample credit headroom for high-rated enterprise borrowers.\n\nSyndicated lending activity picked up noticeably across infrastructure, manufacturing, and energy transition sectors. Credit risk officers, however, cautioned that refinancing maturities scheduled for late 2026 and 2027 require proactive debt structuring to hedge against sudden rate fluctuations.\n\nInstitutional asset managers maintain an overweight stance in high-quality paper, balancing solid coupon returns against disciplined risk underwriting standards in secondary market transactions.",
-    "author": {
-      "name": "Stella Vaughn",
-      "role": "Senior Banking & Capital Markets Analyst",
-      "bio": "Stella Vaughn reports on institutional banking, global capital markets, private wealth governance, and financial regulation.",
-      "image": "",
-      "slug": "stella-vaughn",
-      "email": "stella.vaughn@prpromotionhub.com",
-      "twitter": "https://x.com/promotionh77500",
-      "facebook": "",
-      "instagram": ""
-    },
-    "contentType": "Credit markets briefing",
-    "updatedAt": "2026-09-18",
-    "reportingAsOf": "2026-09-18",
-    "editorialNote": "",
-    "takeaways": [],
-    "sections": [
-      {
-        "heading": "Credit Spread Compression and Banking Capital",
-        "paragraphs": [
-          "International credit markets demonstrated sustained stability as investment-grade corporate bond spreads compressed across London, New York, and Tokyo exchanges. Tier-one commercial banks reported healthy capital adequacy ratios well above statutory Basel III requirements, preserving ample credit headroom for high-rated enterprise borrowers."
-        ],
-        "sourceIds": [
-          1
-        ]
-      },
-      {
-        "heading": "Syndicated Financing and Maturity Horizons",
-        "paragraphs": [
-          "Syndicated lending activity picked up noticeably across infrastructure, manufacturing, and energy transition sectors. Credit risk officers, however, cautioned that refinancing maturities scheduled for late 2026 and 2027 require proactive debt structuring to hedge against sudden rate fluctuations.",
-          "Institutional asset managers maintain an overweight stance in high-quality paper, balancing solid coupon returns against disciplined risk underwriting standards in secondary market transactions."
-        ],
-        "sourceIds": [
-          2
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "Bank for International Settlements Quarterly Review on Credit Markets",
-        "url": "https://www.bis.org/publ/quarterly.htm",
-        "publisher": "Bank for International Settlements",
-        "note": "Global debt issuance, syndicated loans, and corporate credit analysis.",
-        "accessedAt": "2026-09-18"
-      },
-      {
-        "title": "Financial Stability Board Monitoring of Global Capital Buffers",
-        "url": "https://www.fsb.org/work-of-the-fsb/financial-stability-surveillance/",
-        "publisher": "Financial Stability Board",
-        "note": "Banking liquidity metrics and systemic risk reports.",
-        "accessedAt": "2026-09-18"
-      }
-    ],
-    "imageAlt": "Illustration of global banking institutions, corporate credit tickers, and liquidity bars.",
-    "imageCaption": "AI-generated illustration representing global debt markets and capital flows.",
-    "source": "https://www.prnewswire.com/",
-    "seoTitle": "Global Banking Liquidity and Corporate Bond Spreads"
-  },
-  {
-    "category": "finance",
-    "title": "European Central Bank Signals Cautious Monetary Path Amid Currency Volatility",
-    "slug": "ecb-monetary-policy-inflation-eurozone-banking-forecast",
-    "image": "/images/illustrations/finance-05.webp",
-    "date": "August. 29, 2026",
-    "shortdescription": "The ECB governing council reaffirmed a data-dependent monetary stance, assessing Eurozone productivity indices and foreign exchange movements against the U.S. dollar.",
-    "description": "Meeting in Frankfurt, the European Central Bank governing council reiterated its commitment to a flexible, data-driven monetary framework, weighing stable regional growth against external currency headwinds. Governing members affirmed that key deposit facility rates would be maintained at levels sufficient to safeguard long-term monetary equilibrium.\n\nCross-border capital allocations within the Eurozone indicated strong sovereign debt absorption by institutional funds, avoiding fragmentation across peripheral debt instruments. German bund yields and French OAT spreads reflected steady investor confidence throughout recent sessions.\n\nCentral bankers emphasized that future policy adjustments will remain strictly calibrated to verified headline and core inflation statistics, ensuring sustainable financing conditions across member states.",
-    "author": {
-      "name": "Stella Vaughn",
-      "role": "Senior Banking & Capital Markets Analyst",
-      "bio": "Stella Vaughn reports on institutional banking, global capital markets, private wealth governance, and financial regulation.",
-      "image": "",
-      "slug": "stella-vaughn",
-      "email": "stella.vaughn@prpromotionhub.com",
-      "twitter": "https://x.com/promotionh77500",
-      "facebook": "",
-      "instagram": ""
-    },
-    "contentType": "Economic outlook analysis",
-    "updatedAt": "2026-08-29",
-    "reportingAsOf": "2026-08-29",
-    "editorialNote": "",
-    "takeaways": [],
-    "sections": [
-      {
-        "heading": "Frankfurt Policy Assessment",
-        "paragraphs": [
-          "Meeting in Frankfurt, the European Central Bank governing council reiterated its commitment to a flexible, data-driven monetary framework, weighing stable regional growth against external currency headwinds. Governing members affirmed that key deposit facility rates would be maintained at levels sufficient to safeguard long-term monetary equilibrium."
-        ],
-        "sourceIds": [
-          1
-        ]
-      },
-      {
-        "heading": "Sovereign Debt Integration and Yield Dynamics",
-        "paragraphs": [
-          "Cross-border capital allocations within the Eurozone indicated strong sovereign debt absorption by institutional funds, avoiding fragmentation across peripheral debt instruments. German bund yields and French OAT spreads reflected steady investor confidence throughout recent sessions.",
-          "Central bankers emphasized that future policy adjustments will remain strictly calibrated to verified headline and core inflation statistics, ensuring sustainable financing conditions across member states."
-        ],
-        "sourceIds": [
-          2
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "title": "European Central Bank Monetary Policy Decisions and Accounts",
-        "url": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html",
-        "publisher": "European Central Bank",
-        "note": "Official policy statements and macroeconomic projection records.",
-        "accessedAt": "2026-08-29"
-      },
-      {
-        "title": "Eurostat Harmonised Index of Consumer Prices and Economic Indicators",
-        "url": "https://ec.europa.eu/eurostat/web/hicp",
-        "publisher": "Eurostat",
-        "note": "Comparative inflation metrics across the euro area.",
-        "accessedAt": "2026-08-29"
-      }
-    ],
-    "imageAlt": "Illustration of European financial capitals, currency exchange symbols, and central bank charts.",
-    "imageCaption": "AI-generated illustration depicting Eurozone monetary governance.",
-    "source": "",
-    "seoTitle": "European Central Bank Signals Cautious Monetary Path Amid",
-    "metaDescription": "The ECB governing council reaffirmed a data-dependent monetary stance, assessing Eurozone productivity indices and foreign exchange movements against the..."
-  },
-  {
-    "category": "finance",
     "title": "UK Seeks to Give Households 'Breathing Space' This Winter Over Iran War Energy Price Spike",
     "seoTitle": "UK Households Energy Price Spike: Government Breathing",
     "slug": "uk-households-breathing-space-iran-war-energy-price-spike",
@@ -1856,33 +1446,12 @@
   },
   {
     "category": "finance",
-    "title": "Asian Shares Retreat Across Major Bourses Following Tech-Led Wall Street Sell-Off",
-    "seoTitle": "Asian Stock Markets Slump Following Wall Street Tech",
-    "slug": "asian-shares-decline-following-wall-street-stocks-tumble-global-markets",
-    "image": "/images/illustrations/finance-08.webp",
-    "imageAlt": "Illustration of global financial trading screens displaying descending market candlestick charts, stock market indices, and Asian financial skyline.",
-    "imageCaption": "Asian benchmark indices registered broad declines as risk-off sentiment spread from overnight Wall Street equity sell-offs.",
-    "date": "Nov. 17, 2026",
-    "shortdescription": "Benchmark indices across Tokyo, Hong Kong, Seoul, and Sydney traded sharply lower on Tuesday as international investors reacted to an overnight tech-driven retreat across US stock markets.",
-    "metaDescription": "Asian stock markets registered broad declines on Tuesday, tracking heavy losses on Wall Street triggered by rising Treasury yields and valuation pullbacks...",
-    "keywords": [
-      "Asian shares tumble",
-      "Wall Street sell-off",
-      "Nikkei 225 decline",
-      "Hang Seng index drop",
-      "Kospi market losses",
-      "global equity sell-off",
-      "tech stock valuation pullback",
-      "US Treasury yield impact",
-      "semiconductor equities retreat",
-      "global market risk-off sentiment",
-      "Asia-Pacific trading session",
-      "overnight Wall Street contagion"
-    ],
-    "primaryKeyword": "Asian shares tumble Wall Street sell-off",
-    "contentType": "Market Analysis",
-    "updatedAt": "2026-11-17",
-    "reportingAsOf": "2026-11-17",
+    "title": "Global Central Bank Policy, Treasury Yields, and Corporate Liquidity Outlook",
+    "slug": "global-central-bank-policy-liquidity-credit-markets-2026",
+    "image": "/images/illustrations/finance-03.webp",
+    "date": "October. 20, 2026",
+    "shortdescription": "How Federal Reserve rate expectations, ECB inflation guidance, and BIS global liquidity metrics are reshaping corporate borrowing and capital communications.",
+    "description": "The Federal Open Market Committee concluded its policy review by holding the federal funds target range steady, as 10-year Treasury yields consolidated following months of interest rate recalibration. Policymakers noted that core inflation measures continued their gradual normalization while labor market participation maintained resilient baseline levels.\n\nMarket participants closely monitored the central bank's updated balance sheet commentary. Quantitative tightening operations proceeded at the established pace, reflecting continued institutional confidence in commercial banking system reserves and liquidity distribution across federal depository institutions.\n\nInstitutional bond portfolios responded with measured adjustments across the yield curve. Fixed income analysts emphasize that duration management remains central to institutional risk mitigation as sovereign borrowing schedules adapt to broader macroeconomic realities. Meeting in Frankfurt, the European Central Bank governing council reiterated its commitment to a flexible, data-driven monetary framework, weighing stable regional growth against external currency headwinds. Governing members affirmed that key deposit facility rates would be maintained at levels sufficient to safeguard long-term monetary equilibrium.\n\nCross-border capital allocations within the Eurozone indicated strong sovereign debt absorption by institutional funds, avoiding fragmentation across peripheral debt instruments. German bund yields and French OAT spreads reflected steady investor confidence throughout recent sessions.\n\nCentral bankers emphasized that future policy adjustments will remain strictly calibrated to verified headline and core inflation statistics, ensuring sustainable financing conditions across member states.",
     "author": {
       "name": "Stella Vaughn",
       "role": "Senior Banking & Capital Markets Analyst",
@@ -1894,103 +1463,105 @@
       "facebook": "",
       "instagram": ""
     },
-    "takeaways": [
-      "Asian equity benchmarks dropped across the board, led by sharp contractions in technology and export-heavy manufacturing shares.",
-      "Tokyo's Nikkei 225, Hong Kong's Hang Seng, and South Korea's Kospi registered concurrent declines tracking overnight weakness in the Nasdaq and S&P 500.",
-      "A rebound in long-term US Treasury yields and elevated crude prices revived market anxiety regarding prolonged interest rate plateauing.",
-      "Semiconductor foundries and hardware component suppliers bore the brunt of portfolio de-risking following guidance downgrades in the US tech sector.",
-      "Currency volatility intensified as the US dollar strengthened against the Japanese yen and regional emerging market currencies."
-    ],
+    "contentType": "Monetary policy analysis",
+    "updatedAt": "2026-10-20",
+    "reportingAsOf": "2026-10-20",
+    "editorialNote": "",
+    "takeaways": [],
     "sections": [
       {
-        "heading": "Broad-Based Selling Across Regional Bourses",
+        "heading": "Policy Determination and Rate Trajectory",
         "paragraphs": [
-          "Equity markets across the Asia-Pacific basin endured steep selling pressure during Tuesday's trading cycle, as regional market participants responded to a turbulent overnight session on Wall Street that saw major US indices tumble under the weight of technology de-risking and firming sovereign bond yields.",
-          "Tokyo's Nikkei 225 dropped over 2.1 percent in morning trade, dragged down by heavyweights in the electronic component and industrial robotics sectors. In Hong Kong, the Hang Seng Index surrendered early ground to trade 1.8 percent lower, while South Korea's tech-weighted Kospi index retreated 1.9 percent as memory chip manufacturers faced sustained institutional selling."
+          "The Federal Open Market Committee concluded its policy review by holding the federal funds target range steady, as 10-year Treasury yields consolidated following months of interest rate recalibration. Policymakers noted that core inflation measures continued their gradual normalization while labor market participation maintained resilient baseline levels."
         ],
         "sourceIds": [
-          1,
+          1
+        ]
+      },
+      {
+        "heading": "Reserve Architecture and Fixed Income Dynamics",
+        "paragraphs": [
+          "Market participants closely monitored the central bank's updated balance sheet commentary. Quantitative tightening operations proceeded at the established pace, reflecting continued institutional confidence in commercial banking system reserves and liquidity distribution across federal depository institutions.",
+          "Institutional bond portfolios responded with measured adjustments across the yield curve. Fixed income analysts emphasize that duration management remains central to institutional risk mitigation as sovereign borrowing schedules adapt to broader macroeconomic realities."
+        ],
+        "sourceIds": [
           2
         ]
       },
       {
-        "heading": "The Transmission Channel: Wall Street's Tech De-Rating",
+        "heading": "Frankfurt Policy Assessment",
         "paragraphs": [
-          "The regional slide mirrors the abrupt retreat seen on Wall Street, where the Nasdaq Composite recorded its sharpest single-day decline in over two months. Lofty enterprise valuations among artificial intelligence hardware providers and mega-cap software conglomerates have come under intense scrutiny as quarterly corporate forecasts failed to outpace historically aggressive consensus targets.",
-          "Because Asian supply chains produce the physical silicon, packaging substrates, and specialized assembly machinery that underpin global tech infrastructure, shifts in sentiment among Silicon Valley capital allocators translate almost instantaneously into trading desks across Taipei, Seoul, and Tokyo."
+          "Meeting in Frankfurt, the European Central Bank governing council reiterated its commitment to a flexible, data-driven monetary framework, weighing stable regional growth against external currency headwinds. Governing members affirmed that key deposit facility rates would be maintained at levels sufficient to safeguard long-term monetary equilibrium."
         ],
         "sourceIds": [
-          1,
-          3
+          1
         ]
       },
       {
-        "heading": "Macro Pressures: Yield Spikes and Currency Headwinds",
+        "heading": "Sovereign Debt Integration and Yield Dynamics",
         "paragraphs": [
-          "Compounding equity market fragility, benchmark 10-year US Treasury yields pushed back toward cycle highs, tightening global liquidity conditions and dampening appetite for emerging-market risk assets. Stronger-than-expected economic indicators in the US have led money markets to trim expectations for aggressive policy rate cuts from the Federal Reserve over the coming quarters.",
-          "The surging US dollar exerted renewed downward pressure on regional foreign exchange pairs, particularly the Japanese yen and offshore yuan. While a weakened domestic currency traditionally bolsters the repatriation earnings of Japanese export conglomerates, sharp currency depreciation also inflates imported fuel and raw material input costs, squeezing corporate operating margins."
+          "Cross-border capital allocations within the Eurozone indicated strong sovereign debt absorption by institutional funds, avoiding fragmentation across peripheral debt instruments. German bund yields and French OAT spreads reflected steady investor confidence throughout recent sessions.",
+          "Central bankers emphasized that future policy adjustments will remain strictly calibrated to verified headline and core inflation statistics, ensuring sustainable financing conditions across member states."
         ],
         "sourceIds": [
-          2,
-          3
+          2
         ]
       },
       {
-        "heading": "Investor Outlook and Capital Preservation Strategies",
+        "heading": "Credit Spread Compression and Banking Capital",
         "paragraphs": [
-          "Portfolio managers across regional family offices and institutional wealth desks have adopted a defensive posture, rotating capital out of high-beta growth equities into short-duration sovereign instruments, utility dividend stocks, and physical gold hedges.",
-          "Market analysts stress that while periodic corrective pullbacks are standard following prolonged equity rallies, the confluence of elevated geopolitical risk premiums, commodity volatility, and sticky interest rate structures warrants strict portfolio risk calibration across cross-border holdings in the sessions ahead."
+          "International credit markets demonstrated sustained stability as investment-grade corporate bond spreads compressed across London, New York, and Tokyo exchanges. Tier-one commercial banks reported healthy capital adequacy ratios well above statutory Basel III requirements, preserving ample credit headroom for high-rated enterprise borrowers."
         ],
         "sourceIds": [
-          1,
-          2,
-          3
+          1
+        ]
+      },
+      {
+        "heading": "Syndicated Financing and Maturity Horizons",
+        "paragraphs": [
+          "Syndicated lending activity picked up noticeably across infrastructure, manufacturing, and energy transition sectors. Credit risk officers, however, cautioned that refinancing maturities scheduled for late 2026 and 2027 require proactive debt structuring to hedge against sudden rate fluctuations.",
+          "Institutional asset managers maintain an overweight stance in high-quality paper, balancing solid coupon returns against disciplined risk underwriting standards in secondary market transactions."
+        ],
+        "sourceIds": [
+          2
         ]
       }
     ],
-    "description": "Asian shares experienced widespread declines on Tuesday, mirroring a steep overnight retreat across Wall Street bourses. High-beta semiconductor and electronics manufacturers in Tokyo, Seoul, and Hong Kong faced concentrated selling amid rising US Treasury yields and valuation concerns across global technology equities. This financial analysis examines market contagion dynamics, macroeconomic drivers, and portfolio positioning across Asia-Pacific capital markets.",
     "sources": [
       {
-        "title": "Bloomberg Markets: Asia-Pacific Equity Indexes and Trading Session Disclosures",
-        "url": "https://www.bloomberg.com/markets/stocks",
-        "publisher": "Bloomberg",
-        "note": "Documented performance metrics across Nikkei 225, Hang Seng, Kospi, and ASX 200 benchmarks.",
-        "accessedAt": "2026-11-17"
+        "title": "Federal Reserve Monetary Policy Releases",
+        "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "publisher": "Board of Governors of the Federal Reserve System"
       },
       {
-        "title": "Reuters Financial News: Global Market Wrap and US Treasury Yield Movements",
-        "url": "https://www.reuters.com/markets",
-        "publisher": "Reuters",
-        "note": "Comprehensive reporting on Wall Street technology sell-offs and cross-border currency pressures.",
-        "accessedAt": "2026-11-17"
+        "title": "U.S. Treasury Daily Treasury Par Yield Curve Rates",
+        "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+        "publisher": "U.S. Department of the Treasury"
       },
       {
-        "title": "Nikkei Asian Review: Asian Technology Supply Chain Equities and Global Demand Indicators",
-        "url": "https://asia.nikkei.com",
-        "publisher": "Nikkei Asia",
-        "note": "Industry analysis on semiconductor foundry valuations, capital expenditures, and foreign institutional flows.",
-        "accessedAt": "2026-11-17"
+        "title": "ECB Governing Council Monetary Policy Decisions",
+        "url": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html",
+        "publisher": "European Central Bank"
+      },
+      {
+        "title": "Eurostat Harmonised Index of Consumer Prices (HICP)",
+        "url": "https://ec.europa.eu/eurostat/web/hicp",
+        "publisher": "Eurostat"
+      },
+      {
+        "title": "BIS Quarterly Review — International Banking and Financial Market Developments",
+        "url": "https://www.bis.org/publ/quarterly.htm",
+        "publisher": "Bank for International Settlements"
+      },
+      {
+        "title": "FSB Financial Stability Surveillance",
+        "url": "https://www.fsb.org/work-of-the-fsb/financial-stability-surveillance/",
+        "publisher": "Financial Stability Board"
       }
     ],
-    "seoDescription": "Asian shares suffered widespread declines on Tuesday following an overnight retreat on Wall Street. Explore in-depth analysis of the Nikkei 225, Hang Seng, and Kospi drops, rising US Treasury yields, and technology sector valuation re-ratings.",
-    "faq": [
-      {
-        "question": "Why did Asian shares decline on Tuesday?",
-        "answer": "Asian equities fell broadly tracking an overnight sell-off on Wall Street, where the Nasdaq and S&P 500 dropped sharply due to technology valuation pullbacks, climbing US Treasury yields, and reduced expectations for near-term interest rate cuts."
-      },
-      {
-        "question": "Which Asian bourses experienced the largest drops?",
-        "answer": "Export- and technology-sensitive benchmark indices suffered the heaviest declines, including Tokyo's Nikkei 225, South Korea's Kospi, Taiwan's Taiex, and Hong Kong's Hang Seng Index."
-      },
-      {
-        "question": "How are rising US Treasury yields impacting global stock markets?",
-        "answer": "Climbing yields on sovereign debt increase the cost of capital globally and reduce the discounted present value of future corporate earnings, triggering portfolio de-risking out of high-growth technology shares into safer fixed-income instruments."
-      },
-      {
-        "question": "How does currency movement affect Asian stock valuations?",
-        "answer": "A strengthening US dollar places downward pressure on Asian currencies like the yen, won, and yuan. While it can enhance export competitiveness, it significantly increases imported energy and raw material costs, tightening operating margins."
-      }
-    ],
-    "source": ""
+    "imageAlt": "Illustration of financial architecture, central banking vaults, and treasury yield graphs.",
+    "imageCaption": "AI-generated illustration depicting central bank policy and sovereign debt metrics.",
+    "seoTitle": "Global Central Bank Policy, Yields & Corporate Liquidity",
+    "metaDescription": "The Federal Open Market Committee maintained benchmark interest rates in October 2026, pointing to balanced employment indicators and stabilizing sovereign..."
   }
 ]

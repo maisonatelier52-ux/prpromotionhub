@@ -4,8 +4,8 @@
     "title": "The Day I Stopped Auditioning for My Own Job, I Stopped Being a Weak Leader",
     "seoTitle": "Stop Auditioning for Your Own Job to Lead With Conviction",
     "slug": "stopped-auditioning-for-my-own-job-stopped-being-a-weak-leader",
-    "image": "",
-    "imageAlt": "Editorial illustration depicting executive leadership, decisive strategy, and organizational confidence",
+    "image": "/images/illustrations/stopped-auditioning-for-my-own-job-leadership.webp",
+    "imageAlt": "Editorial illustration depicting a poised executive standing calmly at a strategy table, symbolizing leadership confidence",
     "date": "Dec. 20, 2026",
     "shortdescription": "Constant approval-seeking and performative busyness quietly erode executive authority. Real leadership begins when you stop trying to prove you belong in the seat and start owning hard decisions.",
     "description": "Constant approval-seeking and performative busyness quietly erode executive authority. Real leadership begins when you stop trying to prove you belong in the seat and start owning hard decisions.",
@@ -19,7 +19,6 @@
       "executive authority"
     ],
     "primaryKeyword": "leadership confidence and decision making",
-    "source": "https://www.entrepreneur.com/",
     "author": {
       "name": "Paige Kendall",
       "role": "Executive Leadership & Governance Editor",
@@ -73,9 +72,14 @@
     ],
     "sources": [
       {
-        "title": "Entrepreneur — Leadership & Executive Strategy",
-        "url": "https://www.entrepreneur.com/leadership",
-        "publisher": "Entrepreneur"
+        "title": "Workshop: 7 Internal Comms Trends Every Communicator Should Know in 2027",
+        "url": "https://useworkshop.com/blog/7-internal-comms-trends-every-communicator-should-know-in-2027/",
+        "publisher": "Workshop"
+      },
+      {
+        "title": "Ragan Communications: Internal Communications Trends and Opportunities",
+        "url": "https://www.ragan.com/white-papers/internal-communications-trends-and-opportunities-for-2026/",
+        "publisher": "Ragan Communications"
       }
     ]
   },
@@ -171,9 +175,14 @@
     ],
     "sources": [
       {
-        "title": "Entrepreneur — Business & Technology Leadership",
-        "url": "https://www.entrepreneur.com/topic/technology",
-        "publisher": "Entrepreneur"
+        "title": "FTC Endorsement Guides: What People Are Asking",
+        "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+        "publisher": "Federal Trade Commission"
+      },
+      {
+        "title": "Pew Research Center: Americans’ Views of AI Turned More Negative in 2026",
+        "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PI_2026.12.09_AI-Attitudes_REPORT.pdf",
+        "publisher": "Pew Research Center"
       }
     ],
     "description": "Acclaimed documentary filmmaker Ken Burns delivered a blunt indictment of Meta CEO Mark Zuckerberg's stewardship of social media, reigniting an intense national debate over executive responsibility, algorithmic amplification, Section 230, and corporate governance in Silicon Valley.",
@@ -193,8 +202,7 @@
       }
     ],
     "imageAlt": "Ken Burns seated on stage holding a microphone during a discussion.",
-    "imageCaption": "Documentary filmmaker Ken Burns speaking on stage.",
-    "source": "https://www.entrepreneur.com/"
+    "imageCaption": "Documentary filmmaker Ken Burns speaking on stage."
   },
   {
     "category": "leadership",
@@ -281,9 +289,14 @@
     ],
     "sources": [
       {
-        "title": "Entrepreneur — Media & Executive Leadership",
-        "url": "https://www.entrepreneur.com/leadership",
-        "publisher": "Entrepreneur"
+        "title": "Pew Research Center: How Americans Use Search Engines to Get News",
+        "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PJ_26.12.07_search-news_report.pdf",
+        "publisher": "Pew Research Center"
+      },
+      {
+        "title": "PRSA Code of Ethics",
+        "url": "https://www.prsa.org/about/ethics/prsa-code-of-ethics",
+        "publisher": "PRSA"
       }
     ],
     "description": "In an era dominated by cord-cutting and fragmented streaming feeds, BET Media Group CEO Scott Mills has demonstrated how disciplined brand stewardship, cultural authority, and multi-platform distribution keep heritage media networks commercially vital.",
@@ -304,226 +317,6 @@
     ],
     "imageAlt": "BET CEO Scott Mills seated on a cream sofa in a high-rise office overlooking city skyscrapers.",
     "imageCaption": "BET Media Group CEO Scott Mills in his New York office.",
-    "source": ""
-  },
-  {
-    "category": "leadership",
-    "title": "Best Buy Founder Dick Schulze Didn’t Attend College But He Thinks You Should",
-    "seoTitle": "Best Buy Founder Dick Schulze on Entrepreneurship",
-    "slug": "best-buy-founder-dick-schulze-didnt-attend-college-but-thinks-you-should",
-    "image": "/images/illustrations/leadership-02.webp",
-    "date": "Dec. 10, 2026",
-    "shortdescription": "Richard 'Dick' Schulze built Sound of Music—later Best Buy—into a Fortune 500 retail powerhouse without a university degree. Yet through his philanthropic foundation and entrepreneurship institutes, he argues that structured business education equips founders for modern complexity.",
-    "metaDescription": "Best Buy founder Dick Schulze shares why, despite launching a retail empire straight out of high school and military service, he champions college...",
-    "keywords": [
-      "Dick Schulze Best Buy",
-      "Richard Schulze leadership",
-      "Best Buy founder education",
-      "entrepreneurship without college",
-      "retail founder profile",
-      "business leadership lessons",
-      "Schulze Family Foundation",
-      "entrepreneurial education",
-      "Sound of Music Best Buy",
-      "executive philanthropy"
-    ],
-    "primaryKeyword": "Dick Schulze Best Buy founder",
-    "author": {
-      "name": "Paige Kendall",
-      "role": "Executive Leadership & Governance Editor",
-      "bio": "Paige Kendall writes on C-suite decision-making, boardroom governance, corporate succession, and organizational strategy.",
-      "image": "",
-      "slug": "paige-kendall",
-      "email": "paige.kendall@prpromotionhub.com",
-      "twitter": "https://x.com/promotionh77500",
-      "facebook": "",
-      "instagram": ""
-    },
-    "contentType": "Founder & Leadership Perspective",
-    "updatedAt": "2026-12-10",
-    "reportingAsOf": "2026-12-10",
-    "editorialNote": "",
-    "takeaways": [
-      "Best Buy founder Dick Schulze launched his first electronics store in 1966 without a college degree, learning retail operations firsthand on the sales floor.",
-      "Despite his own non-traditional path, Schulze has invested heavily in university entrepreneurship programs and scholarships.",
-      "He contends that modern digital competition, global supply chains, and capital markets make formal analytical training far more valuable today than in the 1960s.",
-      "Combining classroom financial literacy with real-world customer instincts helps aspiring founders avoid costly early scaling mistakes.",
-      "Schulze's career underscores that grit and adaptability remain irreplaceable, whether inside or outside a university."
-    ],
-    "sections": [
-      {
-        "heading": "From St. Paul Sales Floor to Fortune 500 Retail Giant",
-        "paragraphs": [
-          "In 1966, after serving in the Air National Guard and working as a commission salesperson, Richard 'Dick' Schulze mortgaged his home and opened a modest audio equipment shop in St. Paul, Minnesota, called Sound of Music. He held no MBA, no undergraduate business degree, and no institutional venture backing—just relentless customer focus and an instinct for merchandising.",
-          "When a tornado damaged one of his early locations in 1981, Schulze turned the crisis into a promotional turning point, hosting a massive parking-lot 'Tornado Sale' that moved damaged and surplus inventory at unprecedented volume. Two years later, the company rebranded as Best Buy and pioneered the superstore electronics format with transparent pricing and commission-free floor staff.",
-          "Across decades of expansion, Schulze steered Best Buy into the largest consumer electronics retailer in the United States, cementing his place among the country's most consequential retail entrepreneurs."
-        ],
-        "sourceIds": []
-      },
-      {
-        "heading": "Why a Self-Taught Founder Champions Higher Education",
-        "paragraphs": [
-          "Given his own trajectory, outsiders are often surprised to learn that Schulze is one of the most committed philanthropic backers of university business and entrepreneurship programs in the Midwest—most notably endowing the Schulze School of Entrepreneurship at the University of St. Thomas.",
-          "Schulze's reasoning is rooted in realism rather than nostalgia. Launching a regional retail business in the 1960s allowed founders to learn accounting, inventory turnover, and personnel management through slow, forgiving trial and error. In today's hyper-competitive economy, global e-commerce giants, algorithmic pricing, and tight capital markets punish operational blind spots almost immediately.",
-          "Formal college coursework, Schulze argues, compresses that learning curve—giving young builders fluency in financial statements, market research, legal structures, and organizational leadership before they risk their own savings."
-        ],
-        "sourceIds": []
-      },
-      {
-        "heading": "Bridging Theory and Street-Smart Execution",
-        "paragraphs": [
-          "At the same time, Schulze warns against treating a diploma as a substitute for entrepreneurial hustle. In his view, the best business education pairs classroom frameworks with real customer contact—encouraging students to pitch prototypes, test unit economics, and experience rejection early.",
-          "Through mentorship networks, pitch competitions, and tuition scholarships supported by his foundation, Schulze aims to ensure that driven students from working-class backgrounds can access both the analytical tools of higher education and the practical instincts of a storefront operator.",
-          "That synthesis—respecting academic rigor while honoring hands-on grit—explains why a founder who never walked across a college graduation stage has spent his post-executive career building pathways onto campus for the next generation."
-        ],
-        "sourceIds": []
-      },
-      {
-        "heading": "Key Leadership Takeaways for Aspiring Founders",
-        "paragraphs": [
-          "Schulze's perspective offers three enduring principles for emerging business leaders:",
-          "<strong>Invest in foundational literacy:</strong> Understanding balance sheets, cash conversion cycles, and customer acquisition costs prevents avoidable early-stage failures.",
-          "<strong>Stay close to the customer:</strong> No spreadsheet replaces watching how real buyers respond on the sales floor or in product onboarding.",
-          "<strong>Treat setbacks as strategic pivots:</strong> From storm-damaged storefronts to disruptive retail cycles, resilient leaders look for opportunity inside disruption."
-        ],
-        "sourceIds": []
-      }
-    ],
-    "sources": [
-      {
-        "title": "Entrepreneur — Founder & Retail Leadership",
-        "url": "https://www.entrepreneur.com/leadership",
-        "publisher": "Entrepreneur"
-      }
-    ],
-    "description": "Richard 'Dick' Schulze built Sound of Music—later Best Buy—into a Fortune 500 retail powerhouse without a university degree. Yet through his philanthropic foundation and entrepreneurship institutes, he argues that structured business education equips founders for modern complexity.",
-    "seoDescription": "Best Buy founder Dick Schulze explains why he champions college and entrepreneurship education despite building his retail empire without a university degree.",
-    "faq": [
-      {
-        "question": "Did Best Buy founder Dick Schulze go to college?",
-        "answer": "No. Dick Schulze entered the workforce and Air National Guard after high school before founding Sound of Music (later Best Buy) in 1966."
-      },
-      {
-        "question": "Why does Schulze encourage students to attend college today?",
-        "answer": "He believes modern business competition, finance, and global supply chains are far more complex than in the 1960s, making formal analytical and financial training a major advantage for new founders."
-      },
-      {
-        "question": "How does Schulze support entrepreneurship education?",
-        "answer": "Through the Richard M. Schulze Family Foundation, he has funded major entrepreneurship schools, scholarships, and startup pitch programs for aspiring founders."
-      }
-    ],
-    "imageAlt": "Best Buy founder Dick Schulze smiling outdoors in a plaid blazer and purple shirt.",
-    "imageCaption": "Best Buy founder Richard 'Dick' Schulze.",
-    "source": "https://www.entrepreneur.com/"
-  },
-  {
-    "category": "leadership",
-    "title": "City Winery Founder and CEO Michael Dorf Doesn’t ‘Pivot’; He Avoids ‘Fatal Crashes’",
-    "seoTitle": "City Winery CEO Michael Dorf on Crisis Leadership &",
-    "slug": "city-winery-founder-ceo-michael-dorf-doesnt-pivot-avoids-fatal-crashes",
-    "image": "/images/illustrations/leadership-03.webp",
-    "date": "Dec. 10, 2026",
-    "shortdescription": "Veteran hospitality and live-music entrepreneur Michael Dorf rejects corporate buzzwords in favor of blunt survival discipline—explaining how City Winery navigated shuttered venues, rising operating costs, and shifting consumer habits by steering clear of irreversible mistakes.",
-    "metaDescription": "City Winery founder and CEO Michael Dorf shares his candid philosophy on crisis leadership, cash-flow discipline, and why avoiding fatal operational errors...",
-    "keywords": [
-      "Michael Dorf City Winery",
-      "City Winery CEO",
-      "hospitality leadership",
-      "crisis management hospitality",
-      "avoiding fatal crashes business",
-      "live music venue business",
-      "entrepreneurial resilience",
-      "experiential dining strategy",
-      "cash flow discipline",
-      "founder CEO lessons"
-    ],
-    "primaryKeyword": "Michael Dorf City Winery",
-    "author": {
-      "name": "Paige Kendall",
-      "role": "Executive Leadership & Governance Editor",
-      "bio": "Paige Kendall writes on C-suite decision-making, boardroom governance, corporate succession, and organizational strategy.",
-      "image": "",
-      "slug": "paige-kendall",
-      "email": "paige.kendall@prpromotionhub.com",
-      "twitter": "https://x.com/promotionh77500",
-      "facebook": "",
-      "instagram": ""
-    },
-    "contentType": "Founder & Crisis Leadership Profile",
-    "updatedAt": "2026-12-10",
-    "reportingAsOf": "2026-12-10",
-    "editorialNote": "",
-    "takeaways": [
-      "City Winery founder Michael Dorf prefers practical risk avoidance over trendy business jargon like 'pivoting.'",
-      "Hospitality and live-entertainment operators survive downturns by protecting liquidity and cutting fixed-cost exposure early.",
-      "Combining culinary dining, working urban wineries, and intimate concert venues creates multiple revenue streams under one roof.",
-      "Transparent communication with landlords, artists, and loyal members preserves goodwill when external shocks hit.",
-      "Long-term durability in experiential businesses depends on knowing which bets could sink the entire enterprise—and refusing to take them."
-    ],
-    "sections": [
-      {
-        "heading": "Why 'Avoiding Fatal Crashes' Beats Corporate Buzzwords",
-        "paragraphs": [
-          "In Silicon Valley boardrooms, 'pivoting' is celebrated as a badge of strategic agility. For Michael Dorf—the veteran live-music impresario who founded New York's iconic Knitting Factory before launching the national urban winery and concert-venue chain City Winery—the word misses the brutal reality of operating brick-and-mortar hospitality businesses.",
-          "When you sign multi-year commercial leases in Manhattan, Chicago, Nashville, and Boston, employ hundreds of kitchen and production staff, and carry aging barrels of wine in climate-controlled cellars, you cannot reinvent your business model overnight with a software update. For Dorf, survival and longevity come down to a far simpler rule: avoid fatal crashes.",
-          "That mindset treats leadership like defensive driving on icy pavement. Instead of chasing speculative reinventions during moments of stress, executives must identify the few irreversible missteps—over-leveraged debt, toxic lease obligations, or uncontrolled cash burn—that can permanently wreck an otherwise sound brand."
-        ],
-        "sourceIds": []
-      },
-      {
-        "heading": "Building a Hybrid Model That Spreads Risk",
-        "paragraphs": [
-          "City Winery's core concept—blending a fully functioning urban winemaking facility, an upscale restaurant, private event spaces, and an intimate listening-room concert hall—was itself designed to insulate the business against single-point revenue shocks.",
-          "Traditional music clubs rely heavily on ticket volume and late-night bar tabs, leaving margins thin when touring schedules slow. By anchoring the venue around seated dining, proprietary house-made wine barrels, and high-margin private corporate events, City Winery built multiple complementary cash-flow engines inside the same square footage.",
-          "When live entertainment slows in a particular season, culinary traffic, wine club memberships, and private bookings continue generating revenue—turning fixed real estate overhead into a shared asset across four distinct customer experiences."
-        ],
-        "sourceIds": []
-      },
-      {
-        "heading": "Navigating Shocks Through Stakeholder Transparency",
-        "paragraphs": [
-          "When unprecedented industry disruptions halted live concerts and indoor dining across major American cities, hospitality founders faced immediate existential pressure. Dorf's response prioritized radical candor with every stakeholder group: landlords, lenders, touring artists, and wine club members.",
-          "Rather than hiding behind vague corporate statements, City Winery maintained direct, human communication—renegotiating lease structures, launching direct-to-consumer wine shipments, and keeping its community engaged with virtual performances until doors could safely reopen.",
-          "That openness preserved hard-earned institutional trust. Artists returned to City Winery stages, loyal patrons renewed memberships, and the brand emerged from industry turmoil with its core identity intact."
-        ],
-        "sourceIds": []
-      },
-      {
-        "heading": "Lessons for Founders in Capital-Intensive Industries",
-        "paragraphs": [
-          "Dorf's pragmatic leadership philosophy offers sharp guidance for executives running real-world, asset-heavy businesses:",
-          "<strong>Protect liquidity before you need it:</strong> Cash reserves and flexible lease terms buy the time required to outlast external storms.",
-          "<strong>Diversify revenue inside existing fixed costs:</strong> Layering complementary offerings—such as memberships, events, and proprietary products—strengthens unit economics.",
-          "<strong>Respect downside risk:</strong> Great entrepreneurs do not just swing for upside; they relentlessly guard against the single bad bet that ends the game."
-        ],
-        "sourceIds": []
-      }
-    ],
-    "sources": [
-      {
-        "title": "Entrepreneur — Entrepreneurship & Growth Strategy",
-        "url": "https://www.entrepreneur.com/starting-a-business",
-        "publisher": "Entrepreneur"
-      }
-    ],
-    "description": "Veteran hospitality and live-music entrepreneur Michael Dorf rejects corporate buzzwords in favor of blunt survival discipline—explaining how City Winery navigated shuttered venues, rising operating costs, and shifting consumer habits by steering clear of irreversible mistakes.",
-    "seoDescription": "Leadership profile of City Winery founder and CEO Michael Dorf, examining his pragmatic approach to crisis management, hospitality unit economics, and avoiding fatal business mistakes.",
-    "faq": [
-      {
-        "question": "Who is Michael Dorf?",
-        "answer": "Michael Dorf is an American music and hospitality entrepreneur who founded the Knitting Factory and later launched City Winery, a national chain of urban wineries, restaurants, and intimate concert venues."
-      },
-      {
-        "question": "What does Dorf mean by avoiding 'fatal crashes' instead of pivoting?",
-        "answer": "In lease-heavy, capital-intensive businesses like hospitality and live music, sudden reinventions are rarely realistic. Leaders must focus on preventing irreversible financial mistakes like excessive debt or unsustainable fixed overhead."
-      },
-      {
-        "question": "How does City Winery's business model manage risk?",
-        "answer": "It combines four revenue streams—live concerts, dining, proprietary winemaking, and private events—within one venue, reducing dependence on any single source of income."
-      }
-    ],
-    "imageAlt": "City Winery founder and CEO Michael Dorf crouching between rows of oak wine barrels in a winery cellar.",
-    "imageCaption": "City Winery founder and CEO Michael Dorf inside the barrel room.",
     "source": ""
   },
   {
@@ -611,9 +404,14 @@
     ],
     "sources": [
       {
-        "title": "Entrepreneur — Leadership & Venture Strategy",
-        "url": "https://www.entrepreneur.com/leadership",
-        "publisher": "Entrepreneur"
+        "title": "PRSA Measurement and Analytics Standards",
+        "url": "https://www.prsa.org/professional-development/on-demand/measurement-and-analytics-certificate-program",
+        "publisher": "PRSA"
+      },
+      {
+        "title": "FTC Endorsement Guides: What People Are Asking",
+        "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+        "publisher": "Federal Trade Commission"
       }
     ],
     "description": "All-Pro linebacker Bobby Wagner has spent more than a decade studying defensive formations—and building a second career in venture capital, contract negotiation, and community philanthropy long before his playing days conclude.",
@@ -633,7 +431,6 @@
       }
     ],
     "imageAlt": "Portrait of NFL linebacker Bobby Wagner in a black textured jacket against a dark studio background.",
-    "imageCaption": "NFL All-Pro linebacker and investor Bobby Wagner.",
-    "source": "https://www.entrepreneur.com/"
+    "imageCaption": "NFL All-Pro linebacker and investor Bobby Wagner."
   }
 ]

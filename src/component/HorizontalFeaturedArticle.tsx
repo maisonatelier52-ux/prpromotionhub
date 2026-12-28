@@ -6,7 +6,7 @@ interface Author {
   name: string;
   role: string;
   bio: string;
-  image: string;
+  image?: string;
   email: string;
   twitter: string;
   facebook: string;
@@ -22,7 +22,7 @@ interface NewsData {
   shortdescription: string;
   description: string;
   date: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
   author: Author;
 }
@@ -62,7 +62,7 @@ export default function HorizontalFeaturedArticle({ data }: Props) {
           {/* Image */}
           <div className="relative w-[110px] md:w-[160px] h-[90px] md:h-[110px] flex-shrink-0">
             <Image
-              src={data.image}
+              src={data.image || "/images/prpromotionhub-logo.webp"}
               alt={data.imageAlt ?? data.title}
               title={data.title}
               fill
@@ -81,7 +81,7 @@ export default function HorizontalFeaturedArticle({ data }: Props) {
           {/* Image */}
           <div className="relative w-full h-66">
             <Image
-              src={data.image}
+              src={data.image || "/images/prpromotionhub-logo.webp"}
               alt={data.imageAlt ?? data.title}
               title={data.title}
               fill

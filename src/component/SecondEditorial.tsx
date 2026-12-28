@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export type EditorialCardProps = {
   title: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
   date: string;
   author: string;
@@ -50,7 +50,7 @@ export default function SecondEditorial({
           {/* Image */}
           <div className="relative w-[110px] md:w-[160px] h-[90px] md:h-[110px] flex-shrink-0">
             <Image
-              src={image}
+              src={image || "/images/prpromotionhub-logo.webp"}
               alt={imageAlt ?? title}
               title={title}
               fill
@@ -69,7 +69,7 @@ export default function SecondEditorial({
           {/* Image */}
           <div className="relative w-full h-60 mb-3 overflow-hidden">
             <Image
-              src={image}
+              src={image || "/images/prpromotionhub-logo.webp"}
               alt={imageAlt ?? title}
               title={title}
               fill

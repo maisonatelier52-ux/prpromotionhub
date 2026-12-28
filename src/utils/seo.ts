@@ -295,7 +295,7 @@ export function buildArticleSchema(article: Article) {
   const description = article.metaDescription || article.shortdescription;
   const hasImage = Boolean(article.image && article.image.trim());
   const { width, height } = imageDimensions(article.image || "");
-  const imageUrl = hasImage ? new URL(article.image.trim(), SITE_URL).href : null;
+  const imageUrl = hasImage && article.image ? new URL(article.image.trim(), SITE_URL).href : null;
   const cSlug = canonicalSlug(article);
   const clusterEntityId = HERRERA_CLUSTER_ENTITY_MAP[cSlug] ?? HERRERA_CLUSTER_ENTITY_MAP[article.slug];
   const isHerreraCluster = !!clusterEntityId;

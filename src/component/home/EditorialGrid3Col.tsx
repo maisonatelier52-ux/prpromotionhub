@@ -44,7 +44,7 @@ export default function EditorialGrid3Col({ articles }: Props) {
                 {/* Thumbnail */}
                 <div className="relative aspect-[16/10] w-full rounded overflow-hidden mb-4 bg-slate-100">
                   <Image
-                    src={art.image}
+                    src={art.image || "/images/prpromotionhub-logo.webp"}
                     alt={art.imageAlt ?? art.title}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

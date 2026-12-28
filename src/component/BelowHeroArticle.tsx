@@ -5,7 +5,7 @@ interface Author {
   name: string;
   role: string;
   bio: string;
-  image: string;
+  image?: string;
   email: string;
   twitter: string;
   facebook: string;
@@ -21,7 +21,7 @@ interface NewsData {
   shortdescription: string;
   description: string;
   date: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
   author:Author;
 }
@@ -68,7 +68,7 @@ export default function BelowHeroArticle({ data }: Props) {
       {/* IMAGE */}
       <div className="relative w-[110px] md:w-[160px] h-[90px] md:h-[110px] flex-shrink-0">
         <Image
-          src={item.image}
+          src={item.image || "/images/prpromotionhub-logo.webp"}
           alt={item.imageAlt ?? item.title}
           fill
           sizes="(max-width: 768px) 110px, 160px"
@@ -96,7 +96,7 @@ export default function BelowHeroArticle({ data }: Props) {
 
             <div className="relative w-full h-36 mb-3">
               <Image
-                src={item.image}
+                src={item.image || "/images/prpromotionhub-logo.webp"}
                 alt={item.imageAlt ?? item.title}
                 fill
                 sizes="(max-width: 1024px) 100vw, 33vw"

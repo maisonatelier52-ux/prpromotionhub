@@ -6,7 +6,7 @@ interface Author {
   name: string;
   role: string;
   bio: string;
-  image: string;
+  image?: string;
   email: string;
   twitter: string;
   facebook: string;
@@ -23,7 +23,7 @@ interface NewsData {
   shortdescription: string;
   description: string;
   date: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
   author:Author;
 }

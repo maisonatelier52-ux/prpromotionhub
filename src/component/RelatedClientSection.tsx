@@ -5,7 +5,7 @@ interface Author {
   name: string;
   role: string;
   bio: string;
-  image: string;
+  image?: string;
   email: string;
   twitter: string;
   facebook: string;
@@ -17,7 +17,7 @@ interface Author {
 
 interface NewsData {
   title: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
   date: string;
   category: string;

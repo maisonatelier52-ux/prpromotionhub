@@ -5,7 +5,7 @@ interface Author {
   name: string;
   role: string;
   bio: string;
-  image: string;
+  image?: string;
   email: string;
   twitter: string;
   facebook: string;
@@ -22,7 +22,7 @@ interface NewsData {
   shortdescription: string;
   description: string;
   date: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
   author: Author;
 }
@@ -51,7 +51,7 @@ export default function FeaturedEditorialGrid({ data }: Props) {
                   className="flex items-center gap-2 py-3 truncate"
                 >
                   <Image
-                    src={item.image}
+                    src={item.image || "/images/prpromotionhub-logo.webp"}
                     alt={item.imageAlt ?? item.title}
                     title={item.title}
                     fill

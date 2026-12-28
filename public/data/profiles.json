@@ -100,9 +100,14 @@
     ],
     "sources": [
       {
-        "title": "Entrepreneur — Founder Growth Case Studies",
-        "url": "https://www.entrepreneur.com/growing-a-business",
-        "publisher": "Entrepreneur"
+        "title": "FTC Business Guidance: Advertising and Marketing",
+        "url": "https://www.ftc.gov/business-guidance/advertising-marketing",
+        "publisher": "Federal Trade Commission"
+      },
+      {
+        "title": "NRF 2026 Holiday Shopping Trends: What Consumers Are Planning",
+        "url": "https://nrf.com/blog/2026-holiday-shopping-trends-what-consumers-are-planning",
+        "publisher": "National Retail Federation"
       }
     ],
     "description": "Walking away from a guaranteed seven-figure executive compensation package is a bet few professionals are willing to make. This in-depth founder profile examines the strategic conviction, early commercial validation discipline, wedge product positioning, and operational scaling systems that turned a novel idea into a $22 million business in three years.",
@@ -214,9 +219,14 @@
     ],
     "sources": [
       {
-        "title": "Entrepreneur — Brand Strategy & Workplace Culture",
-        "url": "https://www.entrepreneur.com/leadership",
-        "publisher": "Entrepreneur"
+        "title": "PRSA Code of Ethics",
+        "url": "https://www.prsa.org/about/ethics/prsa-code-of-ethics",
+        "publisher": "Public Relations Society of America"
+      },
+      {
+        "title": "Target Corporate Feature: Black Designers and Founders Spotlight",
+        "url": "https://corporate.target.com/news-features/article/2026/02/black-designers",
+        "publisher": "Target Corporation"
       }
     ],
     "description": "Illustrator and visual communicator Danielle Coke has turned warm, approachable graphic storytelling into a blueprint for how corporations can communicate diversity, equity, and inclusion with authenticity rather than performative jargon.",
@@ -324,9 +334,14 @@
     ],
     "sources": [
       {
-        "title": "Entrepreneur — Retail Partnerships & Founder Profiles",
-        "url": "https://www.entrepreneur.com/growing-a-business",
-        "publisher": "Entrepreneur"
+        "title": "Target Provides Update on Commitment to Spend  Billion with Black-Owned Businesses",
+        "url": "https://www.prnewswire.com/news-releases/target-provides-update-on-commitment-to-spend-2-billion-with-black-owned-businesses-and-announces-new-media-fund-initiative-301543242.html",
+        "publisher": "Target Corporation / PR Newswire"
+      },
+      {
+        "title": "Target Corporate Feature: Black Designers and Founders Spotlight",
+        "url": "https://corporate.target.com/news-features/article/2026/02/black-designers",
+        "publisher": "Target Corporation"
       }
     ],
     "description": "Founder Jasmin Foster built Be Rooted to address a glaring representation gap on mainstream retail stationery shelves—turning culturally resonant journals, planners, and greeting cards into a nationwide retail growth story at Target.",
@@ -433,8 +448,13 @@
     ],
     "sources": [
       {
-        "title": "Federal Trade Commission — Endorsement Guides",
+        "title": "FTC Endorsement Guides: What People Are Asking",
         "url": "https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+        "publisher": "Federal Trade Commission"
+      },
+      {
+        "title": "FTC Final Rule Banning Fake Reviews and Testimonials",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
         "publisher": "Federal Trade Commission"
       }
     ],
@@ -455,8 +475,7 @@
       }
     ],
     "imageAlt": "Smiling creator holding up a chilled beverage with a reusable straw and lime wedge.",
-    "imageCaption": "Creator sharing a casual, natural lifestyle moment.",
-    "source": "https://www.entrepreneur.com/"
+    "imageCaption": "Creator sharing a casual, natural lifestyle moment."
   },
   {
     "category": "profiles",
@@ -534,9 +553,14 @@
     ],
     "sources": [
       {
-        "title": "PRSA — Earned Media & Brand Positioning",
-        "url": "https://www.prsa.org/",
-        "publisher": "Public Relations Society of America"
+        "title": "NRF Forecasts 2026 Holiday Sales Growth as Consumers Remain Resilient",
+        "url": "https://nrf.com/media-center/press-releases/nrf-forecasts-2026-holiday-sales-growth-as-consumers-remain-resilient",
+        "publisher": "National Retail Federation"
+      },
+      {
+        "title": "NRF 2026 Holiday Shopping Trends: What Consumers Are Planning",
+        "url": "https://nrf.com/blog/2026-holiday-shopping-trends-what-consumers-are-planning",
+        "publisher": "National Retail Federation"
       }
     ],
     "description": "Peak-season digital ad auctions routinely price out independent brands. By leaning on earned media placements, founder storytelling, strategic gift-guide pitching, and community partnerships, challenger businesses can capture holiday demand without burning marketing budgets.",

@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const pageUrl = `${SITE_URL}/authors/${author.slug}/`;
 
   return {
-    title: `${author.name} - ${author.role} | ${BRAND_NAME}`,
+    title: `${author.name} | ${BRAND_NAME}`,
     description: author.bio,
     alternates: { canonical: pageUrl },
     openGraph: {

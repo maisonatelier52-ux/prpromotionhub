@@ -97,7 +97,7 @@ export default function DedicatedLawyersClassicArticle({ article, clusterArticle
         <div className="relative w-full rounded-2xl overflow-hidden border border-slate-200/90 bg-slate-900 shadow-md group-hover:shadow-xl transition-all duration-700">
           <div className="relative w-full h-[400px] sm:h-[480px] md:h-[540px] overflow-hidden">
             <Image
-              src={article.image}
+              src={article.image || "/images/prpromotionhub-logo.webp"}
               alt={article.imageAlt ?? article.title}
               fill
               sizes="(max-width: 768px) 100vw, 920px"
@@ -307,7 +307,7 @@ export default function DedicatedLawyersClassicArticle({ article, clusterArticle
                 <Link href={`/${item.category}/${item.slug}`} className="flex flex-col h-full">
                   <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
                     <Image
-                      src={item.image}
+                      src={item.image || "/images/prpromotionhub-logo.webp"}
                       alt={item.imageAlt ?? item.title}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"

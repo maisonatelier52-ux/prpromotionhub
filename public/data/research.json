@@ -74,14 +74,14 @@
     ],
     "sources": [
       {
-        "title": "Pew Research Center — Religion & Public Life",
-        "url": "https://www.pewresearch.org/religion/",
+        "title": "Pew Research Center: The Future of World Religions: Population Growth Projections, 2010–2050",
+        "url": "https://www.pewresearch.org/religion/2015/04/02/religious-projections-2010-2050/",
         "publisher": "Pew Research Center"
       },
       {
-        "title": "United Nations — World Population Prospects",
-        "url": "https://population.un.org/wpp/",
-        "publisher": "United Nations Department of Economic and Social Affairs"
+        "title": "Pew Research Center: Religion Weekly Update (Dec. 3, 2026)",
+        "url": "https://www.pewresearch.org/newsletter/religion-weekly/religion-weekly-update-dec-3-2026/",
+        "publisher": "Pew Research Center"
       }
     ],
     "source": ""
@@ -160,12 +160,16 @@
     ],
     "sources": [
       {
-        "title": "Pew Research Center — Social & Demographic Trends",
-        "url": "https://www.pewresearch.org/social-trends/",
+        "title": "Pew Research Center: How Americans Feel About the Holidays (Report PDF)",
+        "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PR_26.12.03_holidays_report.pdf",
         "publisher": "Pew Research Center"
+      },
+      {
+        "title": "NRF 2026 Holiday Shopping Trends: What Consumers Are Planning",
+        "url": "https://nrf.com/blog/2026-holiday-shopping-trends-what-consumers-are-planning",
+        "publisher": "National Retail Federation"
       }
-    ],
-    "source": "https://www.entrepreneur.com/"
+    ]
   },
   {
     "category": "research",
@@ -241,8 +245,8 @@
     ],
     "sources": [
       {
-        "title": "Pew Research Center — Global Attitudes & Trends",
-        "url": "https://www.pewresearch.org/global/",
+        "title": "Pew Research Center: Americans Like Other Countries’ Food, Athletes and Music More Than Their Politics",
+        "url": "https://www.pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics/",
         "publisher": "Pew Research Center"
       }
     ],
@@ -323,8 +327,8 @@
     ],
     "sources": [
       {
-        "title": "Pew Research Center — Public Attitudes Toward Artificial Intelligence",
-        "url": "https://www.pewresearch.org/topic/internet-technology/emerging-technology/artificial-intelligence/",
+        "title": "Pew Research Center: Americans’ Views of AI Turned More Negative in 2026 (Report PDF)",
+        "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PI_2026.12.09_AI-Attitudes_REPORT.pdf",
         "publisher": "Pew Research Center"
       }
     ],
@@ -406,16 +410,15 @@
     ],
     "sources": [
       {
-        "title": "Pew Research Center — News Platform Fact Sheet",
-        "url": "https://www.pewresearch.org/journalism/fact-sheet/news-platform-fact-sheet/",
+        "title": "Pew Research Center: How Americans Use Search Engines to Get News (Report PDF)",
+        "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PJ_26.12.07_search-news_report.pdf",
         "publisher": "Pew Research Center"
       },
       {
-        "title": "Reuters Institute Digital News Report",
-        "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report",
-        "publisher": "Reuters Institute for the Study of Journalism"
+        "title": "Pew Research Center: News Platform Fact Sheet",
+        "url": "https://www.pewresearch.org/journalism/fact-sheet/news-platform-fact-sheet/",
+        "publisher": "Pew Research Center"
       }
-    ],
-    "source": "https://apnews.com/"
+    ]
   }
 ]

@@ -9,7 +9,7 @@ interface NewsData {
   shortdescription?: string;
   description?: string;
   date?: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
 }
 

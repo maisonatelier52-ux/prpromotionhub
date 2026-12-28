@@ -7,7 +7,30 @@ import Footer from "../component/Footer";
 import ScrollToTop from "@/component/ScrollToTop";
 import WhatsHotBar from "@/component/WhatsHotBar";
 import { allArticles } from "@/utils/newsData";
-import { getSortedNews } from "@/utils/newsUtils";
+import { getSortedNews, type Article } from "@/utils/newsUtils";
+
+function toHotBarSummary(article: Article): Article {
+  return {
+    category: article.category,
+    title: article.title,
+    slug: article.slug,
+    ...(article.image ? { image: article.image } : {}),
+    date: article.date,
+    shortdescription: article.shortdescription,
+    description: article.shortdescription,
+    author: {
+      name: article.author.name,
+      role: article.author.role,
+      bio: "",
+      image: article.author.image,
+      slug: article.author.slug,
+      email: "",
+      twitter: "",
+      facebook: "",
+      instagram: "",
+    },
+  };
+}
 
 const inter = Inter({
   subsets: ["latin"],
@@ -43,8 +66,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const sortedHot = getSortedNews([allArticles]);
-  const latestHot = sortedHot[0];
-  const fallbackHot = sortedHot[1];
+  const latestHot = toHotBarSummary(sortedHot[0]);
+  const fallbackHot = toHotBarSummary(sortedHot[1]);
 
   return (
     <html lang="en" suppressHydrationWarning className={inter.variable}>

@@ -5,7 +5,7 @@ interface Author {
   name: string;
   role: string;
   bio: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
   email: string;
   twitter: string;
@@ -16,7 +16,7 @@ interface Author {
 }
 
 interface HeroArticleProps {
-  image: string;
+  image?: string;
   imageAlt?: string;
   category: string;
   title: string;
@@ -48,7 +48,7 @@ export default function SecondArticle({
       {/* Image */}
      <div className="relative w-full h-72 sm:h-96 md:h-[420px] lg:h-[510px]">
             <Image
-              src={image}
+              src={image || "/images/prpromotionhub-logo.webp"}
               alt={imageAlt ?? title}
                    title={title}
               fill

@@ -12,26 +12,40 @@ export async function GET() {
     return parseDate(b.date).getTime() - parseDate(a.date).getTime();
   });
 
-  // Google News sitemaps should only include articles published in the previous two days
-  const twoDaysMs = 2 * 24 * 60 * 60 * 1000;
+  // Google News sitemaps must only include articles published within the last 48 hours
+  const fortyEightHoursMs = 48 * 60 * 60 * 1000;
+  const timezoneBufferMs = 24 * 60 * 60 * 1000;
   const referenceTime = Date.now();
+  const seen = new Set<string>();
   const recentArticles = sorted.filter((article) => {
     const d = parseDate(article.date);
     if (Number.isNaN(d.getTime())) return false;
     const diff = referenceTime - d.getTime();
-    return diff >= -twoDaysMs && diff <= twoDaysMs;
+    if (diff < -timezoneBufferMs || diff > fortyEightHoursMs) return false;
+    const loc = articleUrl(article);
+    if (seen.has(loc)) return false;
+    seen.add(loc);
+    return true;
   });
+
+  const escapeXml = (str: string) =>
+    str
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&apos;");
 
   const xmlItems = recentArticles.map((article) => {
     const loc = articleUrl(article);
-    const pubDate = toISODate(article.updatedAt || article.date);
-    const titleClean = (article.title || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const pubDate = toISODate(article.date);
+    const titleClean = escapeXml(article.title || "");
 
     return `  <url>
     <loc>${loc}</loc>
     <news:news>
       <news:publication>
-        <news:name>${BRAND_NAME}</news:name>
+        <news:name>${escapeXml(BRAND_NAME)}</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>${pubDate}T00:00:00Z</news:publication_date>

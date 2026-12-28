@@ -145,15 +145,17 @@ export default function CategoryContent({ data, popularNews }: Props) {
                     title={rightTop.title}
                     className="block"
                   >
-                    <div className="relative w-full h-[170px] overflow-hidden rounded-sm bg-slate-100 mb-3">
-                      <Image
-                        src={rightTop.image}
-                        alt={rightTop.imageAlt ?? rightTop.title}
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 30vw"
-                        className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
-                      />
-                    </div>
+                    {rightTop.image && (
+                      <div className="relative w-full h-[170px] overflow-hidden rounded-sm bg-slate-100 mb-3">
+                        <Image
+                          src={rightTop.image}
+                          alt={rightTop.imageAlt ?? rightTop.title}
+                          fill
+                          sizes="(max-width: 1024px) 100vw, 30vw"
+                          className="object-cover object-top group-hover:scale-[1.02] transition-transform duration-300"
+                        />
+                      </div>
+                    )}
                     <h3 className="text-[17px] font-semibold tracking-tight leading-snug text-slate-950 group-hover:underline decoration-1 underline-offset-4 line-clamp-3">
                       {rightTop.title}
                     </h3>
@@ -190,15 +192,17 @@ export default function CategoryContent({ data, popularNews }: Props) {
                           </span>
                         </div>
                       </div>
-                      <div className="relative w-24 h-18 shrink-0 overflow-hidden rounded-sm bg-slate-100">
-                        <Image
-                          src={item.image}
-                          alt={item.imageAlt ?? item.title}
-                          fill
-                          sizes="96px"
-                          className="object-cover object-top group-hover:scale-[1.03] transition-transform duration-300"
-                        />
-                      </div>
+                      {item.image && (
+                        <div className="relative w-24 h-18 shrink-0 overflow-hidden rounded-sm bg-slate-100">
+                          <Image
+                            src={item.image}
+                            alt={item.imageAlt ?? item.title}
+                            fill
+                            sizes="96px"
+                            className="object-cover object-top group-hover:scale-[1.03] transition-transform duration-300"
+                          />
+                        </div>
+                      )}
                     </Link>
                   </article>
                 ))}

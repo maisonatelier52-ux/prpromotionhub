@@ -5,7 +5,7 @@ export interface Article {
   seoTitle?: string;
   h1?: string;
   slug: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
   imageCaption?: string;
   date: string;

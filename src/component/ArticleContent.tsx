@@ -7,7 +7,7 @@ interface NewsData {
   slug:string;
   category:string;
   title: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
   shortdescription:string;
   description:string;
@@ -24,7 +24,7 @@ data
 
   return (
     <div className="w-full">
-    <ArticleImage src={data.image} alt={data.imageAlt ?? data.title} />
+    <ArticleImage src={data.image || "/images/prpromotionhub-logo.webp"} alt={data.imageAlt ?? data.title} />
     <SocialShareList title={data.title}/>
     </div>
   );

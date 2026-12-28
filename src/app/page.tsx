@@ -7,8 +7,36 @@ import TravelSectionWithSubscribe from "@/component/TravelSectionWithSubscribe";
 import LatestNewsWithStickyPromo from "@/component/LatestNewsWithStickyPromo";
 import CategorySectionHeader from "@/component/CategorySectionHeader";
 import { allArticles } from "@/utils/newsData";
-import { getSortedNews } from "@/utils/newsUtils";
+import { getSortedNews, type Article } from "@/utils/newsUtils";
 import { SITE_URL } from "@/utils/siteConfig";
+
+/** Strip heavy body/source/section fields before passing articles to homepage Client Components. */
+function toHomepageSummary(article: Article): Article {
+  const teaser =
+    article.shortdescription ||
+    (article.description ? article.description.slice(0, 220).trimEnd() : "");
+  return {
+    category: article.category,
+    title: article.title,
+    slug: article.slug,
+    ...(article.image ? { image: article.image } : {}),
+    ...(article.imageAlt ? { imageAlt: article.imageAlt } : {}),
+    date: article.date,
+    shortdescription: teaser,
+    description: teaser,
+    author: {
+      name: article.author.name,
+      role: article.author.role,
+      bio: "",
+      image: article.author.image,
+      slug: article.author.slug,
+      email: "",
+      twitter: "",
+      facebook: "",
+      instagram: "",
+    },
+  };
+}
 
 const HOME_DESCRIPTION =
   "Independent analysis, guides, and profiles across public relations, finance, technology, leadership, and research from PR Promotion Hub.";
@@ -44,7 +72,7 @@ export const metadata: Metadata = {
   },
 };
 export default function Home() {
-  const posts = getSortedNews([allArticles]);
+  const posts = getSortedNews([allArticles]).map(toHomepageSummary);
 
   const featuredEditorialArticles = posts.slice(1, 5);
   const heroArticles = posts.slice(5, 19);

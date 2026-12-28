@@ -6,7 +6,7 @@ interface Author {
   name: string;
   role: string;
   bio: string;
-  image: string;
+  image?: string;
   email: string;
   twitter: string;
   facebook: string;
@@ -22,7 +22,7 @@ interface NewsData {
   shortdescription: string;
   description: string;
   date: string;
-  image: string;
+  image?: string;
   imageAlt?: string;
   author:Author;
 }
@@ -44,7 +44,7 @@ export default function HeroArticle({
 
         <div className="relative w-full h-48 sm:h-64 md:h-80 lg:h-100">
           <Image
-            src={data[0].image}
+            src={data[0].image || "/images/prpromotionhub-logo.webp"}
             alt={data[0].imageAlt ?? data[0].title}
             title={data[0].title}
             fill
